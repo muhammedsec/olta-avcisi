@@ -1,0 +1,4 @@
+# Test ve dokümantasyon üretimi için Python bağımlılıkları.
+# Runtime (eklenti) Python kullanmaz.
+playwright>=1.40
+matplotlib>=3.8

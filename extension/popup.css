@@ -1,0 +1,80 @@
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  width: 360px;
+  margin: 0;
+  background: #f7f9fb;
+  color: #16202a;
+}
+header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 14px; background: #0d1b2a; color: #fff;
+}
+header img { width: 28px; height: 28px; }
+header .titles { flex: 1; min-width: 0; }
+header h1 { font-size: 15px; margin: 0; }
+.muted { color: #6b7684; font-size: 12px; }
+header .muted { color: #c9d3dd; display: block; font-size: 11px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; }
+.dot.on { background: #35c46a; box-shadow: 0 0 0 3px rgba(53, 196, 106, 0.18); }
+.dot.off { background: #dc3545; box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.18); }
+
+.row {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 9px 14px; background: #fff; border-bottom: 1px solid #e8edf2;
+}
+.row .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: #7a8694; }
+.row-actions { display: flex; gap: 6px; }
+.muted.ok { color: #198754; }
+
+main { padding: 12px 14px; }
+.card { background: #fff; border: 1px solid #e8edf2; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+.band { padding: 9px 11px; border-radius: 8px; color: #fff; font-weight: 700; font-size: 13px; }
+.score { font-size: 12px; color: #33404f; margin: 8px 0 2px; }
+#reasons { margin: 6px 0 4px 16px; padding: 0; font-size: 12px; }
+#reasons li { margin: 3px 0; }
+#top-url { word-break: break-all; margin-top: 4px; }
+.small { font-size: 12px; }
+
+.buttons { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+button {
+  padding: 10px; border: 0; border-radius: 8px; background: #0d6efd; color: #fff;
+  font-size: 13px; font-weight: 600; cursor: pointer;
+}
+button:hover { filter: brightness(0.95); }
+button:disabled { opacity: 0.6; cursor: default; }
+button.secondary { background: #e8eefc; color: #1442a8; }
+button.small { padding: 6px 10px; font-size: 12px; border-radius: 7px; }
+button.primary { background: #0d6efd; }
+button.danger { background: #fde8e8; color: #b42318; }
+
+.fetch-box { margin-top: 12px; background: #fff; border: 1px solid #e8edf2; border-radius: 10px; padding: 10px 12px; }
+.fetch-box .label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #7a8694; margin-bottom: 6px; }
+.fetch-row { display: flex; gap: 6px; }
+.fetch-row input { flex: 1; min-width: 0; padding: 8px; border: 1px solid #d6dee7; border-radius: 7px; font-size: 12px; }
+.fetch-result { white-space: pre-wrap; word-break: break-all; background: #f7f9fb; border: 1px solid #e8edf2; border-radius: 7px; padding: 8px; font-size: 11px; line-height: 1.4; max-height: 220px; overflow: auto; }
+#scan-box { margin-top: 12px; background: #fff; border: 1px solid #e8edf2; border-radius: 10px; padding: 10px 12px; }
+.scan-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+#scan-list { list-style: none; margin: 0; padding: 0; }
+#scan-list li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-top: 1px solid #f0f3f6; }
+#scan-list li:first-child { border-top: 0; }
+#scan-list li.clickable { cursor: pointer; }
+#scan-list li.clickable:hover { background: #f6f9fc; }
+.chip { min-width: 30px; text-align: center; color: #fff; border-radius: 999px; font-size: 11px; font-weight: 700; padding: 2px 6px; }
+.scan-subject { font-size: 12px; }
+
+footer { display: flex; justify-content: space-between; padding: 10px 14px 12px; }
+footer a { color: #0d6efd; text-decoration: none; }
+.hidden { display: none !important; }
+
+/* Tarama ayarları */
+.scan-settings { margin-top: 10px; background: #fff; border: 1px solid #e8edf2; border-radius: 10px; padding: 10px 12px; }
+.scan-settings summary { cursor: pointer; font-weight: 700; font-size: 12.5px; color: #33404f; }
+.scan-settings .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.scan-settings label { display: flex; flex-direction: column; gap: 4px; font-size: 11.5px; color: #4b5867; }
+.scan-settings input, .scan-settings select { padding: 7px 8px; border: 1px solid #d6dee7; border-radius: 7px; font-size: 12px; background: #fff; }
+footer { gap: 10px; flex-wrap: wrap; }
+/* Tarama sonuç sayfalama */
+#scan-list { max-height: 230px; overflow-y: auto; }
+.scan-pager { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.scan-pager button { min-width: 30px; padding: 4px 8px; }
+.scan-pager button:disabled { opacity: .4; cursor: default; }

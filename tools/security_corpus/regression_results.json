@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-19T13:09:11.926Z",
+  "scope": "static regression; no malware execution; not population accuracy",
+  "results": [
+    {
+      "name": "plain DOCX",
+      "pass": true,
+      "ms": 45
+    },
+    {
+      "name": "PowerShell education TXT",
+      "pass": true,
+      "ms": 4
+    },
+    {
+      "name": "base64 image HTML report",
+      "pass": true,
+      "ms": 4
+    },
+    {
+      "name": "inert nested archive/script extension evidence",
+      "sha256": "c034058dbf83490950e5f567ff0472c1fc73535e137b195c7bd30caeaf70e3de",
+      "risk": 95,
+      "band": "quarantine",
+      "type": "inert transport fixture; not malware"
+    },
+    {
+      "name": "inert nested archive/script extension",
+      "pass": true,
+      "ms": 4
+    },
+    {
+      "name": "inert remote-template relationship evidence",
+      "sha256": "ec0695ac02f61acebf4ee0e9e78eff49a5b51952b77ef9e88af3a6a771c6b800",
+      "risk": 75,
+      "band": "warning",
+      "type": "inert transport fixture; not malware"
+    },
+    {
+      "name": "inert remote-template relationship",
+      "pass": true,
+      "ms": 9
+    },
+    {
+      "name": "inert active SVG evidence",
+      "sha256": "630a880ec451b8733f1279f44e33c4e535217214d8961a89c398442b6140266a",
+      "risk": 55,
+      "band": "warning",
+      "type": "inert transport fixture; not malware"
+    },
+    {
+      "name": "inert active SVG",
+      "pass": true,
+      "ms": 2
+    },
+    {
+      "name": "missing bytes never clean",
+      "pass": true,
+      "ms": 0
+    },
+    {
+      "name": "benign.pdf",
+      "risk": 0,
+      "status": "complete",
+      "sha256": "ae592c752e5937477e24b67eba0e61b375c2ef341aa221375182e4c47a906e6b"
+    },
+    {
+      "name": "real benign PDF: benign.pdf",
+      "pass": true,
+      "ms": 66
+    },
+    {
+      "name": "additional benign format notes.xlsx",
+      "pass": true,
+      "ms": 4
+    },
+    {
+      "name": "additional benign format slides.pptx",
+      "pass": true,
+      "ms": 2
+    },
+    {
+      "name": "additional benign format logo.svg",
+      "pass": true,
+      "ms": 0
+    },
+    {
+      "name": "RFQ evidence",
+      "risk": 90,
+      "status": "partial",
+      "band": "quarantine",
+      "files": [
+        {
+          "filename": "481980c9.png",
+          "risk": null,
+          "status": "unsupported"
+        },
+        {
+          "filename": "a56f461e.png",
+          "risk": null,
+          "status": "unsupported"
+        },
+        {
+          "filename": "23c9dd9c.png",
+          "risk": null,
+          "status": "unsupported"
+        },
+        {
+          "filename": "726fab95.png",
+          "risk": null,
+          "status": "unsupported"
+        },
+        {
+          "filename": "32a6e564.png",
+          "risk": null,
+          "status": "unsupported"
+        },
+        {
+          "filename": "b3120174.png",
+          "risk": null,
+          "status": "unsupported"
+        },
+        {
+          "filename": "RFQ-TM262581 HIDAYATH.docx",
+          "risk": 90,
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "name": "real RFQ EML static regression",
+      "pass": true,
+      "ms": 2238
+    }
+  ]
+}

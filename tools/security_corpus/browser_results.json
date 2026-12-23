@@ -1,0 +1,208 @@
+{
+  "results": [
+    {
+      "case": "neutral EML",
+      "band": "safe",
+      "status": "complete"
+    },
+    {
+      "case": "real RFQ EML static bytes",
+      "band": "quarantine",
+      "risk": 90,
+      "status": "partial",
+      "yara": {
+        "status": "partial",
+        "matches": [],
+        "errors": [
+          "Artifact exceeds 16777216 bytes"
+        ],
+        "artifacts": 27,
+        "engine": "@virustotal/yara-x",
+        "version": "1.25.0",
+        "bundleVersion": "reviewed_1795792172681_ae020907",
+        "ruleCount": 79
+      },
+      "errors": [
+        "Object group recovered from nominally ignored destination; reader interpretations may differ",
+        "Nonhex objdata character ignored",
+        "Nonhex objdata character ignored",
+        "Unmatched RTF closing brace",
+        "Truncated or invalid OLE1 header/native size",
+        "Invalid CFB directory record",
+        "CFB streams extracted; Office binary/VBA semantics not fully parsed",
+        "OLE1 trailing presentation data not separately decoded",
+        "Object group recovered from nominally ignored destination; reader interpretations may differ",
+        "Nonhex objdata character ignored",
+        "Nonhex objdata character ignored",
+        "Unmatched RTF closing brace",
+        "Truncated or invalid OLE1 header/native size",
+        "Invalid CFB directory record",
+        "CFB streams extracted; Office binary/VBA semantics not fully parsed",
+        "OLE1 trailing presentation data not separately decoded",
+        "Artifact exceeds 16777216 bytes"
+      ]
+    },
+    {
+      "case": "Hepsiburada display-name spoof + ZIP link (no attachment)",
+      "band": "quarantine",
+      "score": 85,
+      "policy": "display-name marka taklidi + arşiv indirme + yüksek metin kanıtı",
+      "attachment_status": "complete",
+      "attachments": 0
+    },
+    {
+      "case": "real benign PDF with YARA: benign.pdf",
+      "band": "safe",
+      "risk": 0,
+      "status": "complete",
+      "yara": {
+        "status": "complete",
+        "matches": [],
+        "errors": [],
+        "artifacts": 14,
+        "engine": "@virustotal/yara-x",
+        "version": "1.25.0",
+        "bundleVersion": "reviewed_1795792172681_ae020907",
+        "ruleCount": 79
+      }
+    },
+    {
+      "case": "HalkBank JS bytes; never executed",
+      "band": "quarantine",
+      "status": "partial",
+      "yara": {
+        "status": "complete",
+        "matches": [
+          {
+            "identifier": "Olta_Script_Encoded_Persistence",
+            "namespace": "olta",
+            "tags": [
+              "structural",
+              "script"
+            ],
+            "metadata": {
+              "severity": "medium",
+              "category": "script_persistence",
+              "author": "OltaAvcisi",
+              "description": "Encoded string reconstruction with filesystem and scheduled-task persistence primitives",
+              "confidence": "medium",
+              "license": "MIT"
+            },
+            "classification": "structural",
+            "type": "hunting",
+            "verdict": "suspicious",
+            "family": null,
+            "confidence": "medium",
+            "severity": "medium",
+            "category": "script_persistence",
+            "confidenceBasis": "Static combination of primitives; benign use is possible",
+            "author": "OltaAvcisi",
+            "attribution": "OltaAvcisi — MIT — data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_Script_Encoded_Persistence_6d2eceb459.yar",
+            "source": {
+              "id": "olta",
+              "name": "OltaAvcisi structural attachment rules",
+              "url": null,
+              "revision": "20261127-v1",
+              "rulePath": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_Script_Encoded_Persistence_6d2eceb459.yar",
+              "sha256": "eff29f2adf69ad8330558375c0a1113892b0b535f453eed42819cd53648e0bb8",
+              "license": "MIT",
+              "upstreamSha256": "eff29f2adf69ad8330558375c0a1113892b0b535f453eed42819cd53648e0bb8",
+              "transform": "none"
+            },
+            "license": "MIT",
+            "cves": [],
+            "confirmedExploitation": false,
+            "cveStatus": "not_assessed",
+            "patterns": [
+              {
+                "identifier": "$decode",
+                "kind": "text",
+                "matches": [
+                  {
+                    "offset": 87726,
+                    "length": 12
+                  }
+                ]
+              },
+              {
+                "identifier": "$env",
+                "kind": "text",
+                "matches": [
+                  {
+                    "offset": 88301,
+                    "length": 24
+                  },
+                  {
+                    "offset": 115682,
+                    "length": 24
+                  },
+                  {
+                    "offset": 116254,
+                    "length": 24
+                  }
+                ]
+              },
+              {
+                "identifier": "$copy",
+                "kind": "text",
+                "matches": [
+                  {
+                    "offset": 116044,
+                    "length": 8
+                  }
+                ]
+              },
+              {
+                "identifier": "$file",
+                "kind": "text",
+                "matches": [
+                  {
+                    "offset": 88596,
+                    "length": 14
+                  },
+                  {
+                    "offset": 116547,
+                    "length": 14
+                  }
+                ]
+              },
+              {
+                "identifier": "$task_b",
+                "kind": "text",
+                "matches": [
+                  {
+                    "offset": 116701,
+                    "length": 6
+                  }
+                ]
+              },
+              {
+                "identifier": "$run",
+                "kind": "text",
+                "matches": [
+                  {
+                    "offset": 116758,
+                    "length": 5
+                  }
+                ]
+              }
+            ],
+            "path": "$0:sample.js"
+          }
+        ],
+        "errors": [],
+        "artifacts": 1,
+        "engine": "@virustotal/yara-x",
+        "version": "1.25.0",
+        "bundleVersion": "reviewed_1795792172681_ae020907",
+        "ruleCount": 79
+      }
+    },
+    {
+      "case": "MV3 offscreen document",
+      "count": 1,
+      "page_errors": [],
+      "external_requests_blocked": []
+    }
+  ]
+}

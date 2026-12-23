@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-27",
+  "policy": "Only reviewed pinned MIT/DRL data. New repositories/commits require review. Filename discovery is not automatic approval. Third-party experimental and generic rules remain hunting-only.",
+  "sources": [
+    {
+      "id": "signaturebase", "name": "Signature-Base", "repository": "Neo23x0/signature-base",
+      "revision": "fffcaa4d3931d791a2553f01457966144418a316", "license": "DRL-1.1",
+      "licensePath": "LICENSE", "licenseSha256": "8a959b2413d0c83ca1b3ce9153076c649abf2e4bbfebbb493fb24c2074a1eb8a",
+      "review": "README license section reviewed: root DRL applies except explicit per-file licenses. All selected files reviewed for author/license statements. Generic exploit names do not establish CVE exploitation. CoralWave rule is loader evidence, not universal Remcos detection.",
+      "skipRules": { "Universal_Exploit_Strings": "Generic security terminology can match benign reports; insufficient attachment specificity" },
+      "families": { "MAL_CoralWave_LenovoSPKVOL_RemcosMicDrop": "CoralWave loader (Remcos-associated)" },
+      "files": [
+        ["yara/gen_bad_pdf.yar", "31113aec43265a7c1a12944a9589eaf2b2e7093ac05fd55ac0b562d80778b1ae"],
+        ["yara/gen_dde_in_office_docs.yar", "60604379d35210374de6ddccc49e72d362f4c51db93382191c026ce1cb1bd27d"],
+        ["yara/gen_maldoc.yar", "7d01133da8d308d08386176948eb15a3225170d374490873517f73b5e39008b7"],
+        ["yara/gen_susp_office_dropper.yar", "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d"],
+        ["yara/gen_rtf_malver_objects.yar", "c0c147cf3d300651cd82476f22c4de0bf46ed1482c5596661684289b60fb4f66"],
+        ["yara/gen_javascript_powershell.yar", "eccdaa17aa3ae7a228387253ffb360d5e7c6629f393f75e902d492e8c8d677d0"],
+        ["yara/gen_mal_scripts.yar", "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160"],
+        ["yara/gen_macro_ShellExecute_action.yar", "c1eba4861b25852040da78c6128358b3b3dc821c4e2b63b904752615262441d6"],
+        ["yara/gen_macro_staroffice_suspicious.yar", "b7eab94e484c6bcc8775ad1f894272da67f5d330a147296f4ecdda137822f606"],
+        ["yara/gen_susp_lnk_files.yar", "1ac2357774fe5bfaad5085e2383ae40348c1e860c846bde686696cbfca6cfbe2"],
+        ["yara/gen_susp_svg_js_phish_mar25.yar", "bb1cfa9b34f24dc6ae7b5273e294e68e6b893ea259862aeb75c71e63d16873d2"],
+        ["yara/gen_cmd_script_obfuscated.yar", "440a5886184dad7cf4159e5341ad4f1974c67c273ba0b6be84420a0a315e48ec"],
+        ["yara/gen_susp_cmd_var_expansion.yar", "fe40c35efa29cbc7e47509b882b3395f8230fff3e8fcdf53e0641d116aa6b8d0"],
+        ["yara/susp_office_template_injection.yar", "2b9e361b0de0e5f8bd2b019afdae91e1e050df259cf1374e7ab24e42a120d532"],
+        ["yara/exploit_cve_2017_11882.yar", "56bf57e9b54e689bc82d2d8104e43ea0ef877d99d9b2af389650d2f60ddb5fd3"],
+        ["yara/exploit_cve_2018_0802.yar", "b0a38a185d5a47b759363512ff41b074c4f179fac5a81b793b9b7d3110e9c049"],
+        ["yara/exploit_rtf_ole2link.yar", "d92d30eca5e80aef72d4674904e185592c0e1ebf5d1db9fce3b118b1f3ccd441"],
+        ["yara/expl_cve_2021_40444.yar", "b0fa54eecabcec320a27d9187d0b701508116f5d9c981b42c2394f45bcdec67d"],
+        ["yara/expl_outlook_cve_2024_21413.yar", "a5590aa6c5047ec335bdd04639c5edbcc6c530a90798173ef24a3329ef98f786"],
+        ["yara/exploit_rar_archive_with_path_traversal_aug25.yar", "ee446887ffb2dfdb22bddc8f9d0469a6abc8675f7c853be426cde1a7da09a24f"],
+        ["yara/crime_dridex_xml.yar", "ee8711b5e8a719e7bfa7c2cd5f30fabbb1422c0b1ea0068593209156579b03c6"],
+        ["yara/crime_zloader_maldocs.yar", "52786bdb6c4b2c2a62a2d0d197e8d1bd698479eb142d49be926bdf723974fac0"],
+        ["yara/mal_coralwave_remcos_dropper.yar", "8a0509a581ddb3e4d0bc27a640228ef80ae7542f57756bb4c2a402ca842d6767"]
+      ]
+    },
+    {
+      "id": "embee", "name": "Embee Research experimental YARA", "repository": "embee-research/Yara-detection-rules",
+      "revision": "ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4", "license": "DRL-1.1",
+      "licensePath": "README.md", "licenseSha256": "f307de86677bb428a5b0ddf764e7413c8e0f4227ccfbc5d86b1cca8882d0e83c",
+      "review": "README embeds full DRL 1.1 text. Experimental upstream rules retained unchanged except single-rule extraction/import preamble. 2023 unobfuscated family variants, not universal current-family coverage. No sample sensitivity validation.",
+      "families": { "win_xworm_bytestring": "XWorm", "win_xworm_simple_strings": "XWorm", "win_agent_tesla_bytecodes_sep_2023": "AgentTesla", "win_remcos_rat_unpacked": "Remcos", "win_lumma_update_simple_strings_sep_2023": "Lumma" },
+      "files": [
+        ["Rules/win_xworm_bytestring_sep_2023.yar", "feba448eeef59ad80b8b8602aa55f7da4fc4e9bc90b9e10c5c3b7c3d63bf2459"],
+        ["Rules/win_xworm_simple_strings_sep_2023.yar", "aa55b1c787e6bfd711ce89faf60779523ef4ebb5b8a88a025a3b13bf66ab69fa"],
+        ["Rules/win_agent_tesla_bytecodes_sep_2023.yar", "0129d242d91cdf8096c32d957851f2ed380ef910ee54f5f967d2cece493f0522"],
+        ["Rules/win_remcos_rat_unpacked_aug_2023.yar", "c066a342ec9efbec4dd318e3632b7f0bf35ecd1c3c13eb5d34739816dd6dc7da"],
+        ["Rules/win_lumma_updated_sep_2023.yar", "c76fe519be93b721ec2393578291508fd99311ddb909316cfb530eaf256dda6a"]
+      ]
+    },
+    {
+      "id": "malgamy", "name": "MalGamy YARA Rules", "repository": "MalGamy/YARA_Rules",
+      "revision": "1f538fcd5fe6d8aeec6c8a8394a785b69872b7a7", "license": "DRL-1.1",
+      "licensePath": "LICENSE.md", "licenseSha256": "ce41c9a2c986277f7f9ab146a2195c1888a5d8da062e22d7c9c88666bb7c38cd",
+      "review": "Root full DRL text and explicit DRL 1.1 metadata reviewed. 2022-2023 code patterns/string combinations only; no claim of current variant completeness. PDB-only alternatives remain medium confidence.",
+      "families": { "Windows_Trojan_Formbook": "FormBook", "Detect_lumma_stealer": "Lumma", "detect_Lumma_stealer": "Lumma" },
+      "files": [
+        ["formbook.yara", "a6d86937ff557787392bbf5d7244d17aa373f8cd4fb3ecbde8e8a2dbc36a255e"],
+        ["lumma.yara", "faec6d1dfe60974f150e63885bfd3b0818c5fd41745b18ad5d792556e9d3114f"],
+        ["lumma_stealer.yara", "4ad6081a28743dd2892e7ca6e41cbbdbe6638e5154010a289751d1bbfc7509bb"]
+      ]
+    },
+    {
+      "id": "inquest", "name": "InQuest research and hunting rules", "repository": "InQuest/yara-rules",
+      "revision": "922e6a8a24027152935b1a1ec8f07912a57dbf2b", "license": "MIT",
+      "licensePath": "LICENSE", "licenseSha256": "ba5017b4327ce59deb59c3567dc163e21dda51da9d2b4e4367f2fb3829a0d8d5",
+      "review": "Original root MIT notice retained. README warns not production appropriate; all imported rules stay hunting-only. Raw container markers and extracted stream rules have different coverage.",
+      "defaultAuthor": "InQuest Labs",
+      "skipRules": { "Base64_Encoded_Powershell_Directives": "Single common encoded administrative directive is too broad for this mail policy", "MC_Office_DDE_Command_Execution": "Unbounded multi-regex DDE scan deferred until isolated per-rule performance budget; bounded DDE rules already included" },
+      "families": { "AgentTesla": "AgentTesla" },
+      "files": [
+        ["AgentTesla.rule", "95c98b7f4912a545d90eae14dfac4d1a2042b56ff4c464868d9303d51b8a2647"],
+        ["Base64_Encoded_Powershell_Directives.rule", "dd0df45ddc40a184a2168ecac59b7087aaaa41f5321dc3cf857b9bd7ebfd7d02"],
+        ["Hex_Encoded_Powershell.rule", "8ed79ed303d7e51f4e90a0bb1d4a7c9d0b5458efa702767795b9bec4e9b6e749"],
+        ["Excel_Hidden_Macro_Sheet.rule", "7e7c4a0dc4005adcc4ccc219d8675e043d779678b5bf577676dfb95fa5ce59b3"],
+        ["IQY_File_With_Pivot_Extension_URL.rule", "b084144f7b47f275bc6f9d7dadb4ca52f8b83c221f571fd9c60d4bac6a7a4284"],
+        ["IQY_File_With_Suspicious_URL.rule", "ea48fccce826b60fa67d18324c35d197843776b32d38ea04bf36c8236fe43027"],
+        ["MSIExec_Pivot.rule", "894c4e9614bf9c4fb89d7ec9003ce3e97825d529a8a1d8ad585351de3665a8c9"],
+        ["Microsoft_Excel_Data_Connection.rule", "71a58b84be1e162cd7133eec1d03921cded61905c57999ef3945da9b337c665f"],
+        ["Microsoft_Office_DDE_Command_Execution.rule", "d0bf94d05231e5b101997539f8ce6c100bc8e10eabd71d843aa8ad895a70a22b"],
+        ["Microsoft_XLSX_with_Macrosheet.rule", "9717a4f140af349d89edd09943d0d41493f365556f52c3a12bd3f0ca2fc98f81"],
+        ["NTLM_Credentials_Theft_via_PDF_Files.rule", "9b07024fcdf800e23e5c9bf0334d156ef26ec3e0bc2b59b929a7131bd800814d"],
+        ["PDF_Document_with_Embedded_IQY_File.rule", "eda415da616d8ed2078cd821a39943c45f4e5909c3040a141d0776972e3d4fb7"],
+        ["RTF_Byte_Nibble_Obfuscation.rule", "1c3f789057c9f0ef502c7c7d974b1f4599b9472f6ebc0967e83ec25e1d5b93e1"],
+        ["Symbolic_Link_Files_DLL_Reference_Suspicious_Characteristics.rule", "5f5d8a81ef4e7e0e29acd54101d4857a789bc42af56f95cec13a0fadda1cefa5"],
+        ["Symbolic_Link_Files_Macros_File_Characteristic.rule", "5cf33be1e29ffc2086f298647f788ed8aeadab6f543d4bce44b7d0e519d2ca96"]
+      ]
+    }
+  ],
+  "excludedRepositories": [
+    { "repository": "Yara-Rules/rules", "reason": "GPL-2.0 outside this MIT/DRL import policy" },
+    { "repository": "elastic/protections-artifacts", "revision": "418cfd9aaa89ffc4b6a55e3d01c384facf4fd548", "reason": "Elastic License 2.0 outside MIT/DRL policy; service restrictions require separate review" },
+    { "repository": "Malpedia", "reason": "Per-rule CC BY-SA and CC BY-NC-SA are not blanket MIT/DRL; excluded rather than relicensed" },
+    { "repository": "bgd-cirt/LummaStealer-YARA-Rules", "revision": "bd25487d97c33d33fe84a12754e3e30d2b1f0689", "reason": "README only; no clear redistribution license found" }
+  ],
+  "coverageGaps": [
+    "This is a reviewed subset of named repositories, not thousands of repositories or a universal antivirus.",
+    "New XWorm/Remcos/AgentTesla/FormBook/Lumma variants, packing and encryption may evade these historical signatures.",
+    "No positive family specimen validation was performed; imported research families remain medium-confidence hunting.",
+    "No decryption, JavaScript execution, VBA decompression or Office emulation is performed by YARA.",
+    "CVE rule identifiers are upstream labels, not evidence of successful exploitation; no KEV membership is inferred."
+  ]
+}

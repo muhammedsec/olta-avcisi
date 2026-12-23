@@ -1,0 +1,137 @@
+/* content.css — Olta Avcısı banner (Gmail stillerinden izole) */
+#pgtr-banner {
+  all: initial;
+  display: block;
+  box-sizing: border-box;
+  margin: 10px 0 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #16202a;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.08);
+}
+#pgtr-banner * { box-sizing: border-box; }
+
+#pgtr-banner .pgtr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  color: #fff;
+  flex-wrap: wrap;
+}
+#pgtr-banner .pgtr-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.2px;
+}
+#pgtr-banner .pgtr-dot { font-size: 9px; opacity: 0.9; }
+#pgtr-banner .pgtr-score {
+  font-weight: 600;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+#pgtr-banner .pgtr-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+#pgtr-banner .pgtr-btn {
+  all: unset;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 6px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+#pgtr-banner .pgtr-ghost { color: #fff; border: 1px solid rgba(255, 255, 255, 0.55); }
+#pgtr-banner .pgtr-ghost:hover { background: rgba(255, 255, 255, 0.16); }
+#pgtr-banner .pgtr-danger { background: #fff; color: #b42318; border: 1px solid #fff; }
+#pgtr-banner .pgtr-danger:hover { background: #ffe9e6; }
+#pgtr-banner .pgtr-btn.pgtr-done { background: #e7f6ec; color: #136c34; border-color: #e7f6ec; cursor: default; }
+
+#pgtr-banner .pgtr-meta {
+  padding: 6px 12px;
+  font-size: 11.5px;
+  color: #586474;
+  background: #f7f9fb;
+  border-bottom: 1px solid #edf1f5;
+}
+
+#pgtr-banner .pgtr-detail {
+  display: none;
+  padding: 9px 12px 11px;
+  background: #fff;
+  border-top: 1px solid #edf1f5;
+}
+#pgtr-banner .pgtr-detail.pgtr-open { display: block; }
+#pgtr-banner .pgtr-detail ul { margin: 2px 0 0 18px; padding: 0; }
+#pgtr-banner .pgtr-detail li { margin: 3px 0; color: #26313d; }
+#pgtr-banner .pgtr-url { margin-top: 7px; color: #586474; font-size: 11.5px; }
+#pgtr-banner .pgtr-url-val { color: #b42318; word-break: break-all; }
+#pgtr-banner .pgtr-note {
+  padding: 8px 12px;
+  background: #e7f6ec;
+  color: #136c34;
+  font-size: 12px;
+  border-top: 1px solid #cfead9;
+}
+
+#pgtr-banner.pgtr-warning .pgtr-url-val { color: #9a4b00; }
+#pgtr-banner.pgtr-safe { box-shadow: none; border: 1px solid #e3e9ef; }
+#pgtr-banner.pgtr-error { border: 1px solid #dfe3e8; }
+
+/* Sabit (anchor bulunamadığında) ve uyarı satırı */
+#pgtr-banner.pgtr-fixed {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  width: min(560px, calc(100vw - 24px));
+  z-index: 2147483646;
+  box-shadow: 0 10px 28px rgba(16, 24, 40, 0.22);
+}
+#pgtr-banner .pgtr-warn {
+  margin-top: 7px;
+  color: #8a5a00;
+  font-size: 11.5px;
+}
+
+
+/* Ek bölümü */
+#pgtr-banner .pgtr-att { padding: 9px 12px; border-top: 1px solid #edf1f5; background: #fbfcfd; }
+#pgtr-banner .pgtr-att-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+#pgtr-banner .pgtr-att-title { font-weight: 700; font-size: 12px; color: #33404f; }
+#pgtr-banner .pgtr-att-badge { color: #fff; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+#pgtr-banner .pgtr-att-row { display: flex; align-items: center; gap: 8px; padding: 3px 0; font-size: 12px; }
+#pgtr-banner .pgtr-att-dot { width: 16px; height: 16px; border-radius: 50%; color: #fff; font-size: 10px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+#pgtr-banner .pgtr-att-name { font-weight: 600; color: #1f2a36; }
+#pgtr-banner .pgtr-att-why { color: #5b6876; font-size: 11.5px; }
+#pgtr-banner .pgtr-att-summary { margin-top: 6px; color: #5b6876; font-size: 11.5px; line-height: 1.45; }
+
+
+/* 3.5.13: yüksek risk (>=80) yönlendirme kutusu — otomatik taşıma/silme yok */
+#pgtr-banner .pgtr-advice {
+  padding: 11px 12px 12px;
+  background: linear-gradient(135deg, #fff7ed 0%, #fff1f2 100%);
+  border-left: 5px solid #dc2626;
+  border-bottom: 1px solid #f1d4c2;
+}
+#pgtr-banner .pgtr-advice-title {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+  font-weight: 800; font-size: 13.5px; color: #991b1b; line-height: 1.35;
+}
+#pgtr-banner .pgtr-advice-badge {
+  display: inline-block; background: #dc2626; color: #fff;
+  font-size: 10px; font-weight: 800; letter-spacing: 0.08em;
+  padding: 2px 7px; border-radius: 999px;
+}
+#pgtr-banner .pgtr-advice-text { margin-top: 5px; font-size: 12.5px; line-height: 1.5; color: #3f2a1d; }
+#pgtr-banner .pgtr-advice-text b { color: #111827; font-weight: 700; }

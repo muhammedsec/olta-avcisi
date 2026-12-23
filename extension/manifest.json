@@ -1,0 +1,83 @@
+{
+  "manifest_version": 3,
+  "name": "OltaAvcısı — Oltalama Avcısı",
+  "version": "3.5.14",
+  "description": "Gmail, Proton Mail ve Outlook Web maillerini ve eklerini (OOXML/RTF/OLE/PDF/QR) tamamen cihazda analiz eder; sunucu yok.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "OltaAvcısı"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://mail.proton.me/*",
+        "https://mail.protonmail.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*"
+      ],
+      "js": [
+        "lib/util.js",
+        "lib/proton_api.js",
+        "lib/adapters.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "activeTab",
+    "alarms",
+    "cookies",
+    "identity",
+    "notifications",
+    "offscreen",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "https://mb-api.abuse.ch/*",
+    "https://threatfox-api.abuse.ch/*",
+    "https://dns.google/*",
+    "https://cloudflare-dns.com/*",
+    "https://gmail.googleapis.com/*",
+    "https://mail.google.com/*",
+    "https://mail.proton.me/*",
+    "https://mail.protonmail.com/*",
+    "https://oauth2.googleapis.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*"
+  ],
+  "minimum_chrome_version": "116",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; worker-src 'self'"
+  },
+  "oauth2": {
+    "client_id": "723688898723-huqqgl6vq0phiepb0agj2bqnhadcmbt1.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "https://www.googleapis.com/auth/gmail.modify"
+    ]
+  }
+}

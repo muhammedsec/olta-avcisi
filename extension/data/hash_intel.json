@@ -1,0 +1,9 @@
+{
+  "mb_auth_key": "",
+  "mb_url": "https://mb-api.abuse.ch/api/v1/",
+  "tf_url": "https://threatfox-api.abuse.ch/api/v1/",
+  "cymru_doh_url": "https://dns.google/resolve",
+  "cymru_timeout_ms": 2500,
+  "timeout_ms": 1800,
+  "cache_ttl_ms": 120000
+}

@@ -1,0 +1,776 @@
+[
+ {
+  "mail": {
+   "subject": "Yapı Denetim Raporunuz İçin Ödeme Bekleniyor",
+   "from": "Yapı Denetim Koordinasyon <odeme@yapi-denetim-rapor.com>",
+   "body": "Sayın malik, 214 ada 5 parseldeki yapının denetim raporu tamamlanmıştır. Raporun yapı ruhsatı dosyasına işlenebilmesi için denetim bedelinin ödenmesi gerekmektedir. Ödeme, aşağıdaki bağlantı üzerinden kart bilgileri girilerek yapılacaktır. Ödeme yapılmadığı takdirde rapor geçersiz sayılacak ve inşaat izni askıya alınacaktır. Bağlantıda ayrıca yüklenici firmanın güncel hesap bilgileri yer almaktadır; havale yapmak isteyenler bu bilgileri kullanmalıdır. Ödeme dekontunun bu iletiye yanıt olarak gönderilmesi istenmektedir. Rapor dosyanıza işlendiğinde tarafınıza bilgi verilecektir. İşlem üç gün içinde tamamlanmalıdır.\nhttps://trendyol-kampanya.live/kupon",
+   "links": [
+    "https://trendyol-kampanya.live/kupon"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 94.2,
+   "band": "quarantine",
+   "text_prob": 0.9994,
+   "url_score": 80.9,
+   "rule_delta": 25
+  }
+ },
+ {
+  "mail": {
+   "subject": "Re: tedarikçi ön ödeme talebi",
+   "from": "Satın Alma Müdürü <satinalma.mudur@ornek-endustri-grup.com>",
+   "body": "Merhaba, yeni tedarikçiyle anlaşma sağlandı, üretim hattı için sipariş verildi. Sözleşme gereği mal bedelinin yüzde otuzu ön ödeme olarak 13 Kasım 2026 tarihine kadar yatırılmalı, aksi hâlde teslim tarihi altı hafta öteleniyor. Ödemeyi aşağıdaki hesaba yapın: [IBAN]. Tedarikçi, gecikme nedeniyle ön ödemeyi kendi hesabı yerine grup şirketinin hesabına istiyor. Açıklamaya sipariş numarasını yazın. Ödeme dekontunu bana iletin, üretim planını buna göre güncelleyeyim. Bu hafta izindeyim, telefonla ulaşamazsınız; yazışarak ilerleyelim.\nhttp://ptt-kargo-takip.top/odeme.php",
+   "links": [
+    "http://ptt-kargo-takip.top/odeme.php"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 89.7,
+   "band": "quarantine",
+   "text_prob": 0.9948,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Yaz Okulu Atölye Seçimi 26 Kasım'a Kadar Yapılmalı",
+   "from": "Gökkuşağı Çocuk Akademisi <akademi@gokkusagicocukakademisi.k12.tr>",
+   "body": "Sayın veliler, 2027 yaz okulu programında öğrencilerimiz iki ana atölye ve bir sosyal etkinlik grubu seçecektir. Atölye seçim formu veli portalında açılmıştır ve 26 Kasım 2026 Perşembe günü saat 17.00'de kapanacaktır. Robotik, ahşap tasarım, seramik ve drama atölyeleri sabah; yüzme, satranç ve müzik grupları öğleden sonra yapılacaktır. Her atölye en fazla on altı öğrenci alacaktır. Tercih sırası dikkate alınarak yerleştirme yapılır. Formu doldurmayan öğrenciler boş kontenjanlara yönlendirilir. Seçim sonuçları 28 Kasım'da portalda yayımlanacaktır.\nhttps://www.trendyol.com/siparislerim",
+   "links": [
+    "https://www.trendyol.com/siparislerim"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.3,
+   "band": "safe",
+   "text_prob": 0.0058,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "İki adımlı doğrulama sıfırlama isteği",
+   "from": "Vortex Hesap Güvenliği <guvenlik@vortex-2fa-sifirla.example.net>",
+   "body": "Merhaba, hesabınız için iki adımlı doğrulama sıfırlama isteği aldık. İsteği onaylamak için aşağıdaki bağlantıya tıklayın ve açılan sayfada mevcut şifrenizi ve telefonunuza gelen kodu girin. Onay sonrası mevcut doğrulama yönteminiz kaldırılacak, yerine yeni bir cihaz tanımlanacak. İşlem on beş dakika içinde tamamlanmalı, aksi halde hesabınız geçici olarak kilitlenecek ve tüm oturumlarınız kapatılacaktır. Güvenlik nedeniyle bu adımı atlamanız mümkün değildir. İşlemi tamamladıktan sonra hesabınıza yeniden giriş yapmanız gerekebilir. Lütfen beklemeden devam edin.\nhttp://ptt-kargo-takip.top/odeme.php",
+   "links": [
+    "http://ptt-kargo-takip.top/odeme.php"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 89.9,
+   "band": "quarantine",
+   "text_prob": 0.9989,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Premium avantajlarınız 2 gün içinde kapanıyor",
+   "from": "KalpÇizgisi Premium <premium@kalpcizgisi-uyelik.example.co>",
+   "body": "Merhaba, kayıtlı ödeme yönteminiz kaldırıldığı için premium avantajlarınız iki gün içinde kapanacak. Sınırsız mesaj, ziyaretçi listesi ve öne çıkarma haklarınızı kaybetmemek için aşağıdaki bağlantıdan yeni bir kart eklemeniz gerekiyor. Kart bilgileriniz güvenli sunucumuzda şifrelenerek saklanır. Ayrıca hızlı onay için kimlik numaranızın son dört hanesini ve cep telefonunuzu girmeniz istenecek. İşlem tamamlandığında 500 bonus kredi hesabınıza yüklenecek. Süre dolduğunda üyelik otomatik olarak iptal edilir ve birikmiş kredileriniz silinir. Bağlantı yalnızca 48 saat geçerlidir.\nhttps://trendyol-kampanya.live/kupon",
+   "links": [
+    "https://trendyol-kampanya.live/kupon"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 84.2,
+   "band": "quarantine",
+   "text_prob": 0.9995,
+   "url_score": 80.9,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Akşam İngilizce Kursu Kontenjan Duyurusu",
+   "from": "Kavaklı Halk Eğitim Merkezi <kurs@kavakli-hem.gov.tr>",
+   "body": "Merhaba, halk eğitim merkezimizde açılacak akşam İngilizce kursu için kayıtlar 18 Kasım 2026 tarihinde başlıyor. Kurs A1 ve A2 seviyelerinde, haftada iki gün saat 18.30-20.30 arasında yapılacaktır. Dersler merkez binamızdaki iki derslikte, en fazla yirmi kişilik gruplarla işlenecektir. Kurs ücretsizdir; yalnızca kitap bedeli katılımcı tarafından karşılanır. Kayıt için kimlik fotokopisi ve bir vesikalık fotoğraf yeterlidir. Devam zorunluluğu yüzde seksen olup sertifika için dönem sonu sınavına girilmesi gerekir. Kayıtlar kontenjan dolana kadar sürer.\nhttps://www.turkiye.gov.tr/",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 25.6,
+   "band": "safe",
+   "text_prob": 0.427,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "1 Aralık'tan itibaren geçerli birim fiyatlar",
+   "from": "Enerjim Dağıtım Tarife Birimi <tarife@enerjimdagitim.com.tr>",
+   "body": "Merhaba, 1 Aralık 2026 tarihinden itibaren geçerli olacak birim fiyatlar hakkında bilgilendirme yapmak isteriz. Enerji Piyasası Düzenleme Kurulu kararı doğrultusunda mesken aboneleri için kWh birim fiyatı güncellenmiştir. Yeni tarife, sabit ücret ve dağıtım bedeli kalemlerini içeren tam liste bu e-postaya eklenmiştir. Mevcut taahhüdünüz kapsamında dönem sonuna kadar eski fiyatlardan yararlanmaya devam edeceksiniz. Tarife değişikliğine ilişkin ayrıntılı bilgi abone panelinizin Duyurular sekmesinde yer alıyor. Faturanızda beklenmeyen bir kalem görürseniz otuz gün içinde itiraz edebilirsiniz.\nhttps://www.aa.com.tr/tr/gundem",
+   "links": [
+    "https://www.aa.com.tr/tr/gundem"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.4,
+   "band": "safe",
+   "text_prob": 0.0061,
+   "url_score": 4.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "DOGALGAZ BORCUNUZ - HAT KESILECEK",
+   "from": "Abone Tahsilat <tahsilat@dogalgaz-odeme-sistem.com>",
+   "body": "sayin abone, dogalgaz faturaniz 45 gunluk gecikmede. borc tutari 1.940 tl. hat kesim islemi 7 kasim 2026 sabah 09.00 da yapilacak. kesim sonrasi tekrar acilis icin 620 tl ek ucret alinir ve 2 gun beklenir. kesimi durdurmak icin asagidaki linkten odeme yapin. odeme sayfasinda abone numarasi, tc kimlik ve kart bilgileri isteniyor. odeme onaylaninca sistem 10 dakika icinde guncellenir. bu bir bilgilendirmedir, borcunuz yoksa yok sayin. musteri hizmetleri.\nhttps://garanti-dogrulama.xyz/giris",
+   "links": [
+    "https://garanti-dogrulama.xyz/giris"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 79.8,
+   "band": "quarantine",
+   "text_prob": 0.8426,
+   "url_score": 97.4,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Talep ettiğiniz SWIFT mesajı sistemde görüntülendi",
+   "from": "Marmara Bank Dış Ticaret Operasyon <dis.ticaret@marmarabank.com.tr>",
+   "body": "Sayın Yetkili, 9 Kasım 2026 tarihli SWIFT mesaj kopyası talebiniz işleme alınmış ve kurumsal portalınızdaki belge arşivine yüklenmiştir. Mesaj, güvenlik gereği e-posta eki yerine yalnızca portal üzerinden erişilebilir biçimde paylaşılmaktadır. Arşiv bölümünde işlem referansı ve tarih aralığı ile arama yapabilirsiniz. Belgeyi indirmek için kurumsal kullanıcı hesabınızla oturum açmanız gerekir. Talebinizde belirtilen referans numarası arşiv kaydıyla eşleşmiştir. Ek bir belgeye ihtiyaç duyarsanız dış ticaret operasyon ekibimize yazabilirsiniz.\nhttps://www.aa.com.tr/tr/gundem",
+   "links": [
+    "https://www.aa.com.tr/tr/gundem"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 4.7,
+   "band": "safe",
+   "text_prob": 0.0782,
+   "url_score": 4.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Güvenlik doğrulaması: hesabınız geçici olarak kapatıldı",
+   "from": "Güvenlik Merkezi <guvenlik@banka-guvenlik-merkezi.com>",
+   "body": "Sayın Müşterimiz, şüpheli giriş denemesi nedeniyle hesabınız geçici olarak kapatılmıştır. Hesabınızı yeniden açmak için aşağıdaki bağlantıya tıklayın ve ekrandaki adımları izleyin. Doğrulama sırasında kart numaranızın tamamı, son kullanma tarihi ve güvenlik kodu istenecektir. Bu bilgiler yalnızca kimlik doğrulaması amacıyla kullanılır ve üçüncü taraflarla paylaşılmaz. Doğrulama tamamlanmazsa hesabınız kalıcı olarak kapatılacaktır. İşlem yaklaşık iki dakika sürer. Yaşadığınız rahatsızlık için özür dileriz. Doğrulama bağlantısı tek kullanımlıktır ve süresi sınırlıdır.\nhttp://ptt-kargo-takip.top/odeme.php",
+   "links": [
+    "http://ptt-kargo-takip.top/odeme.php"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 90,
+   "band": "quarantine",
+   "text_prob": 0.9999,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Emeklilik fonunuzdaki kesinti iadesi için onay gerekiyor",
+   "from": "Emeklilik Gözetim İade Birimi <iade@emeklilik-gozetim-iade.com>",
+   "body": "Değerli katılımcımız, bireysel emeklilik hesabınızdan son üç yılda fazla kesildiği tespit edilen 6.180 TL tutarındaki yönetim gideri kesintisi iade edilecektir. İadenin hesabınıza yatırılması için aşağıdaki bağlantıdan iade onay formunu doldurmanız gerekmektedir. Formda kimlik numaranız, IBAN bilgileriniz ve sözleşme numaranız istenmektedir. Onay verilmezse tutar şirket nezdinde kalacak ve talep hakkı düşecektir. Formu doldurduktan sonra telefonunuza gelen doğrulama kodunu da girmeniz gerekmektedir. İade ödemeleri beş iş günü içinde tamamlanır. Emeklilik Gözetim İade Birimi.\nhttp://ptt-kargo-takip.top/odeme.php",
+   "links": [
+    "http://ptt-kargo-takip.top/odeme.php"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 100,
+   "band": "quarantine",
+   "text_prob": 0.9999,
+   "url_score": 100,
+   "rule_delta": 25
+  }
+ },
+ {
+  "mail": {
+   "subject": "Vergi İadeniz Onaylandı: 24 Saat İçinde Hesabınızı Doğrulayın",
+   "from": "Gelir İdaresi İade Masası <iade.masasi@merkezvergi-gib.online>",
+   "body": "Sayın mükellefimiz, 2026 yılı vergi iadeniz onaylanmıştır. Tarafınıza 14.382,60 TL iade ödenecek olup ödemenin bugün saat 23.59'a kadar tamamlanması gerekmektedir. İade tutarı, sistemde kayıtlı hesabınızla eşleşmediği için ödeme askıya alınmıştır. Aşağıdaki bağlantıdan kimlik numaranız, kart bilgileriniz ve tek kullanımlık doğrulama kodunuzla hesabınızı doğrulamanız yeterlidir. Doğrulama tamamlanmazsa iade hakkınız bir sonraki döneme devredilir ve yeniden başvuru yapmanız gerekir. İşlem yalnızca bu e-postadaki bağlantı üzerinden yapılabilmektedir, e-Devlet Kapısında böyle bir ekran bulunmamaktadır.\nhttp://185.201.44.77:8080/panel.sh",
+   "links": [
+    "http://185.201.44.77:8080/panel.sh"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 90,
+   "band": "quarantine",
+   "text_prob": 0.9996,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "DASK poliçeniz e-posta ile iletildi",
+   "from": "Boğaziçi Sigorta <policeler@bogazicisigorta.com.tr>",
+   "body": "Merhaba, 12 Kasım 2026 tarihinde düzenlenen zorunlu deprem sigortası poliçeniz ekte yer almaktadır. Poliçe numaranız 66124 olup teminat tutarı 1.680.000 TL, yıllık prim ise 2.940 TL olarak belirlenmiştir. Poliçe süresi 12 Kasım 2027 tarihine kadar geçerlidir. Belgeyi mobil uygulamamızdaki poliçelerim ekranından da görüntüleyebilir ve indirebilirsiniz. Adres veya yapı bilgilerinizde değişiklik olması halinde 30 gün içinde bildirim yapmanız teminatın geçerliliği açısından önem taşır. Yenileme hatırlatması vade bitiminden 15 gün önce gönderilecektir. İyi günler dileriz. Boğaziçi Sigorta Poliçe Servisi.\nhttps://www.trendyol.com/siparislerim",
+   "links": [
+    "https://www.trendyol.com/siparislerim"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.001,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "İşsizlik Ödeneği Başvurunuz Onaylandı",
+   "from": "İŞKUR Sigorta Prim Birimi <issizlik@merkeziskur.gov.tr>",
+   "body": "Sayın başvuru sahibi, işsizlik ödeneği başvurunuz değerlendirilmiş ve uygun bulunmuştur. Son dört yıl içindeki prim ödeme gün sayınız ve son üç yüz altmış günlük ücret ortalamanız esas alınarak ödenek tutarınız hesaplanmıştır. Ödemeler, başvuruyu takip eden aydan itibaren her ayın beşinde adınıza kayıtlı hesaba yapılacaktır. Ödenek süresi boyunca gelir getiren bir işte çalışmanız, kendi işinizi kurmanız veya mesleki eğitim kursuna katılmanız halinde durumu on beş gün içinde bildirmeniz gerekir. Bildirim yapılmaması halinde fazla ödenen tutar geri istenir.\nhttps://www.trendyol.com/siparislerim",
+   "links": [
+    "https://www.trendyol.com/siparislerim"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.6,
+   "band": "safe",
+   "text_prob": 0.0102,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Başvurunuz değerlendirme sürecine alındı",
+   "from": "İnsan Kaynakları <kariyer@ornek-kurum.com>",
+   "body": "Sayın aday, operasyon uzmanı pozisyonu için yaptığınız başvuru değerlendirme sürecine alınmıştır. Başvurunuz ön inceleme aşamasından geçmiş olup ilgili birim yöneticisiyle paylaşılmıştır. Uygun bulunmanız halinde ön görüşme daveti 20 Kasım 2026 tarihine kadar e-posta ile iletilecektir. Görüşmeler çevrim içi olarak planlanmakta ve yaklaşık kırk beş dakika sürmektedir. Süreç boyunca başvuru durumunuzu kariyer portalındaki hesabınızdan takip edebilirsiniz. Ek belge talep edilmesi halinde ayrıca bilgilendirme yapılacaktır. İlginiz için teşekkür ederiz.\nhttps://www.turkiye.gov.tr/",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.2,
+   "band": "safe",
+   "text_prob": 0.0027,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Vergi İadesi Talebinizin Sonucu Açıklandı",
+   "from": "Gelir İdaresi İade Birimi <iade@merkezvergi.gov.tr>",
+   "body": "Sayın mükellefimiz, 2 Kasım 2026 tarihinde yaptığınız vergi iadesi başvurusu değerlendirilmiştir. Yapılan inceleme sonucunda talebinizin uygun bulunduğu ve iade tutarının hesaplandığı görülmektedir. Tutar, sistemde kayıtlı bulunan banka hesabınıza aktarılacaktır. Hesap bilgilerinizde değişiklik varsa güncellemeyi yalnızca e-Devlet Kapısındaki ilgili ekrandan yapabilirsiniz. Kurumumuz e-posta yoluyla IBAN, kart numarası veya tek kullanımlık şifre talep etmez. Ödeme, bankanın işlem sürelerine bağlı olarak birkaç iş günü içinde gerçekleşir. Başvuruya ilişkin belgeleri on yıl süreyle saklamanız önerilir. Detaylı bilgi için bağlı olduğunuz vergi dairesine başvurabilirsiniz.\nhttps://www.turkiye.gov.tr/",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.0021,
+   "url_score": 0.1,
+   "rule_delta": -5
+  }
+ },
+ {
+  "mail": {
+   "subject": "Re: fatura 2026-1043 ödeme onayı",
+   "from": "Hakan Yurdakul <hakan.yurdakul@ornek-tekstll.com>",
+   "body": "Merhaba, gönderdiğiniz faturayı inceledim ve onayladım. Tutar doğru, teslim kaydı da tamam. Ancak ödeme dosyasına eski hesap bilgisi girilmiş; cari kartımız geçen ay güncellendi, sistemde eski IBAN kalmış olabilir. Ödemeyi aşağıdaki hesaba yapalım: [IBAN]. 10 Kasım 2026 saat on yediye kadar talimat girilirse hafta sonu öncesi hesabımıza geçer. Dekontu bana yönlendir, ben de tedarikçiyle mutabakatı kapatayım. Bu arada toplantı notlarını da bekliyorum. Kolay gelsin.\nhttp://185.201.44.77:8080/panel.sh",
+   "links": [
+    "http://185.201.44.77:8080/panel.sh"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 56.8,
+   "band": "warning",
+   "text_prob": 0.4472,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Yurt dışı iş fırsatı: vize ve oturum işlemleri bizden",
+   "from": "Global Kariyer Danışmanlık <vize@global-kariyer-danismanlik.com>",
+   "body": "Merhaba, Almanya ve Hollanda'da nitelikli iş gücü açığı için aday arıyoruz. Depo, üretim ve temizlik alanlarında aylık 2.800 avroya kadar kazanç sağlayan pozisyonlar mevcut. Dil bilgisi şartı yoktur, mesleki deneyim de aranmaz. Başvuru sürecinde vize dosyanızın hazırlanması ve iş sözleşmesi çevirisi için 1.450 TL hizmet bedeli alınmaktadır. Uçak bileti ve ilk ay konaklama masrafları tarafımızdan karşılanır. Süreç ortalama üç haftada tamamlanır. Başvuru için pasaport fotoğrafınızı ve ödeme dekontunu aşağıdaki bağlantıdan iletmeniz yeterlidir. Kontenjan sınırlıdır.\nhttps://garanti-dogrulama.xyz/giris",
+   "links": [
+    "https://garanti-dogrulama.xyz/giris"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 89.2,
+   "band": "quarantine",
+   "text_prob": 0.9989,
+   "url_score": 97.4,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Kredi taksitiniz hesabınızdan tahsil edildi",
+   "from": "Marmara Bankası Krediler <krediler@marmarabank.com.tr>",
+   "body": "Merhaba, 10 Kasım 2026 vadeli taşıt kredisi taksitiniz 4.760,30 TL olarak hesabınızdan tahsil edilmiştir. Tahsilat sonrası kalan anapara tutarınız 132.480,00 TL, kalan taksit sayınız 28 olarak güncellenmiştir. Ödeme dekontunu uygulamamızdaki kredilerim ekranından indirebilirsiniz. Ödeme gününüzü değiştirmek isterseniz ayın 5'i, 10'u veya 20'si seçeneklerinden birini talep edebilirsiniz; bu değişiklik ilk taksit döneminde ücretsizdir. Erken kapama talebiniz için kalan borç tutarı aynı ekranda hesaplanır. İyi günler dileriz.\nhttps://www.turkiye.gov.tr/",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.2,
+   "band": "safe",
+   "text_prob": 0.0028,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Satıcı hesabınız askıya alındı, doğrulama tamamlanmadı",
+   "from": "Pazar Yeri Satıcı Güvenliği <guvenlik@pazar-yeri-dogrulama.com>",
+   "body": "Merhaba, satıcı hesabınızda olağan dışı oturum hareketleri tespit edildiği için hesabınız geçici olarak askıya alınmıştır. Askıyı kaldırmak için 24 saat içinde aşağıdaki bağlantıdan satıcı paneli şifrenizi, kayıtlı telefonunuza gelen doğrulama kodunu ve vergi levhası fotoğrafını yüklemeniz gerekmektedir. Doğrulama tamamlanmazsa mağazanız kapatılacak ve bekleyen hakedişleriniz ödenmeyecektir. Güvenlik nedeniyle bu süreçte canlı destek kullanılamaz, yalnızca form üzerinden ilerlenebilir. Yüklediğiniz belgeler 48 saat içinde incelenecektir. Bağlantı kişiye özeldir, başkalarıyla paylaşılmamalıdır.\nhttps://garanti-dogrulama.xyz/giris",
+   "links": [
+    "https://garanti-dogrulama.xyz/giris"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 89.2,
+   "band": "quarantine",
+   "text_prob": 0.9996,
+   "url_score": 97.4,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Kurumsal duyurular kısa adresle paylaşılacak",
+   "from": "Örnek Kurum İletişim <iletisim@ornekkurum.com>",
+   "body": "Merhaba, iç duyurularda paylaşılan bağlantılar 1 Aralık 2026 itibarıyla kısaltılmış adresle verilecek. Tüm kısa bağlantılar link.ornekkurum.com üzerinden yayınlanıyor ve tıklamadan önce hedef adresi gösteren bir önizleme ekranı açılıyor. Önizlemede alan adı ornekkurum.com değilse bağlantıyı açmayıp bilgi işleme bildirmeniz gerekiyor. Bağlantılar yüz seksen gün sonra kendiliğinden devre dışı kalıyor. Duyuru metinlerinde tam adres yazmak zorunda kalmayacağınız için e-posta boyutu da küçülecek. Uygulama tüm birimlerde aynı anda başlayacak.\nhttps://www.turkiye.gov.tr/",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 1.9,
+   "band": "safe",
+   "text_prob": 0.0325,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Toplantı Odası Rezervasyon Kurallarında Değişiklik",
+   "from": "İdari İşler <idari.isler@ornekholding.com.tr>",
+   "body": "Merhaba, toplantı odası rezervasyonlarında bir düzenlemeye gidiyoruz. 16 Kasım 2026 Pazartesi itibarıyla B Blok'taki iki oda yalnızca takvim üzerinden rezerve edilecek, kâğıt liste kaldırılacak. Odalar en fazla doksan dakika için tutulabilecek, süre bitiminde otomatik olarak serbest kalacak. On beş dakikadan fazla gecikmeyle gelirseniz rezervasyonunuz düşecek. Toplantı sonrası masaları düzenli bırakmanızı rica ediyoruz, temizlik ekibi akşam altıdan sonra giriyor. Sorularınız için idari işler ekibine yazabilirsiniz. Teşekkürler.\nhttps://www.garantibbva.com.tr/tr/bireysel",
+   "links": [
+    "https://www.garantibbva.com.tr/tr/bireysel"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.3,
+   "band": "safe",
+   "text_prob": 0.0057,
+   "url_score": 0.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Poliçe iade priminiz ödenmeyi bekliyor",
+   "from": "Merkezi Sigorta İade Masası <odeme@sigorta-iade-masasi.com>",
+   "body": "Sayın müşterimiz, adınıza kayıtlı iptal edilmiş poliçelerden doğan 9.320 TL tutarında iade prim bulunmaktadır. Bu tutar yasal süre olan 30 gün içinde talep edilmezse hazineye devredilecektir. İadenin hesabınıza aktarılması için aşağıdaki bağlantıdan talep formunu doldurmanız ve IBAN bilgilerinizi, kimlik numaranızı ve cep telefonu numaranızı girmeniz gerekmektedir. Form onayı sonrası ödeme 24 saat içinde yapılır. Ayrıca doğrulama amacıyla kartınızın arka yüzündeki üç haneli kod istenmektedir. Merkezi Sigorta İade Masası, ödemelerinizi bekletmeyin.\nhttp://ptt-kargo-takip.top/odeme.php",
+   "links": [
+    "http://ptt-kargo-takip.top/odeme.php"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 100,
+   "band": "quarantine",
+   "text_prob": 1,
+   "url_score": 100,
+   "rule_delta": 25
+  }
+ },
+ {
+  "mail": {
+   "subject": "Sayaç verisi paylaşım izinleriniz güncellendi",
+   "from": "Fiberlim Gizlilik Ofisi <gizlilik@fiberlim.com.tr>",
+   "body": "Merhaba, akıllı sayaç verilerinizin paylaşım izinleri 16 Kasım 2026 tarihinde güncellenmiştir. Enerji analiz uygulamalarıyla veri paylaşımına verdiğiniz izin kaldırılmış, yalnızca dağıtım şirketiyle zorunlu paylaşım aktif bırakılmıştır. Bu değişiklik üçüncü taraf uygulamalarda tüketim grafiklerinizin görünmemesine yol açacaktır. İzinleri dilediğiniz zaman panelin Gizlilik sekmesinden yeniden düzenleyebilirsiniz. Geçmiş verileriniz silinmemiş, yalnızca erişim kapatılmıştır. Talebinizin kaydı iki yıl süreyle saklanacaktır. Konuyla ilgili ayrıntılı bilgiyi gizlilik politikamızda bulabilirsiniz.\nhttps://www.turkiye.gov.tr/",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.001,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Re: Automatic reply: Remittance Advice Good morning, The information for you to review is in the attachment. Have a look",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Re: Automatic reply: Remittance Advice Good morning, The information for you to review is in the attachment. Have a look and tell me if you have any questions. OPEN THE DOCUMENT Thank you for your email. Remittances will be actioned in a timely manner. Please note this inbox is not monitored, please forward any account enquiries to customeraccounts@z7w62bevrh.org For any invoice, statement and account information please refer to your Max account. __URL__ Any purchase orders should be directed to your home branch, you will find the branch email contact on your monthly statement . For any other queries please call 1300 063 414. The information contained in this email message is privileged and confidential information intended only for the use of the individual/s named above. If the reader of the message is not the intended recipient, you are hereby notified that any dissemination, distribution or copy of this communication is strictly prohibited. If you have received this communication in error, please immediately notify us by telephone or return email.",
+   "links": [
+    "http://ptt-kargo-takip.top/odeme.php"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 90,
+   "band": "quarantine",
+   "text_prob": 0.9998,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Ekim ayı fon getiri özetiniz Merhaba, 31 Ekim 2026 itibarıyla sona eren döneme ait fon getiri özetiniz hazırlanmıştır. B",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Ekim ayı fon getiri özetiniz Merhaba, 31 Ekim 2026 itibarıyla sona eren döneme ait fon getiri özetiniz hazırlanmıştır. Birikiminizin toplam değeri 96.480 TL olarak hesaplanmıştır. Hisse senedi fonunuz dönem içinde yüzde 2,3, altın fonunuz yüzde 4,1 getiri sağlamış; kamu borçlanma fonunuz yüzde 0,6 değer kaybetmiştir. Getiriler geçmiş döneme ilişkin olup gelecek dönem için garanti içermez. Fon dağılımınızı mobil uygulamamızdan değiştirebilirsiniz. Ayrıntılı döküm ve karşılaştırmalı grafikler ekstre ekinde yer almaktadır. Yatırım kararlarınızı kendi risk profilinize göre vermenizi öneririz.",
+   "links": [
+    "http://185.201.44.77:8080/panel.sh"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 32.8,
+   "band": "warning",
+   "text_prob": 0.0471,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Re: Everyone should have an infrared thermometer right now Good morning, I have attached a presentation for your review.",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Re: Everyone should have an infrared thermometer right now Good morning, I have attached a presentation for your review. ATTACHMENT DOWNLOAD Best regards, So Ybarron I was thinking something like this would work? Let me know what you think as a respectable adult if he really wanted to help, he?d run as an independent and siphon votes from trump. he would have made a great president. he warned the us about russia during his campaign. you may not agree with him but one of the few you can genuinely respect i've always liked m.r he's always been middle of the lane and stands up for what the people want. i would have voted for him when he was running but Thermometers Back In Stock Lesch-Nyhan Syndrome (National Institute of Neurological Disorders and Stroke) Menkes Disease (National Institute of Neurological Disorders and Stroke)-Short Summary Moyamoya Disease (National Institute of Neurological Disorders and Stroke) Niemann-Pick Disease (National Institute of Neurological Disorders and Stroke) What Is a Urea Cycle Disorder? (National Urea Cycle Disorders Foundation) What Is Batten Disease (Batten Disease Support and Research Association) Zellweger Syndrome (National Institute of Neurological Disorders and Stroke)",
+   "links": [
+    "http://185.201.44.77:8080/panel.sh"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 85.8,
+   "band": "quarantine",
+   "text_prob": 0.9306,
+   "url_score": 100,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "You received invoice from DocuSign Electronic Signature Service Review and sign an invoice. SIGN INVOICE Dear Receiver, ",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "You received invoice from DocuSign Electronic Signature Service Review and sign an invoice. SIGN INVOICE Dear Receiver, Please review this invoice It is an automatically generated notice. This note contains a secure link to DocuSign. Do not show this code with other people. Other Signing Way Visit DocuSign, click 'Access Documents', and enter the code: E4AB7A9EF7 About DocuSign Sign invoice in just minutes. It is safe. Whether you're at work, at home or on-the-go -- DocuSign provides a trusted solution for Digital Operations . Have questions regarding the document? In case you need to edit an invoice or have questions , contact the sender by emailing them directly. If you are having trouble signing an invoice, visit the Help with Signing page on our support .",
+   "links": [
+    "https://www.garantibbva.com.tr/tr/bireysel"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 59.6,
+   "band": "warning",
+   "text_prob": 0.9938,
+   "url_score": 0.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Su hattınızda kaçak kullanım tespit edildi: ceza tahakkuku Sayın abonemiz, 4 Kasım 2026 tarihinde yapılan saha kontrolün",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Su hattınızda kaçak kullanım tespit edildi: ceza tahakkuku Sayın abonemiz, 4 Kasım 2026 tarihinde yapılan saha kontrolünde aboneliğinize bağlı hatta kaçak kullanım tespit edilmiştir. Kaçak kullanım bedeli olarak 3.870,00 TL ceza tahakkuk ettirilmiştir. Cezanın iptali için hattın kendi adınıza kayıtlı olduğunu doğrulamanız gerekmektedir. Aşağıdaki bağlantıdan abone numaranız ve kimlik bilgilerinizle doğrulama formunu doldurmanız yeterlidir. İşlem 8 Kasım 2026 tarihine kadar tamamlanmazsa dosya hukuk birimine aktarılacaktır. Doğrulama sırasında su aboneliğinizin şifresi de istenecektir.",
+   "links": [
+    "https://garanti-dogrulama.xyz/giris"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 89.1,
+   "band": "quarantine",
+   "text_prob": 0.998,
+   "url_score": 97.4,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "[ILUG-Social] Lose 22.5lbs in 3 weeks! 1) Lose 22.5lbs in 3 weeks! Flush Fat Away Forever! Free 30-Day Supply __URL__ 2)",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "[ILUG-Social] Lose 22.5lbs in 3 weeks! 1) Lose 22.5lbs in 3 weeks! Flush Fat Away Forever! Free 30-Day Supply __URL__ 2) Introducing Chase Platinum for Students With a 0% Introductory APR __URL__ 3) Access Your PC From Anywhere - Download Now __URL__ Have a Wonderful day, PrizeMama ------------------ You are receiving this email because you have opted-in to receive email from publisher: prizemama. To unsubscribe, click below: __URL__ -- Irish Linux Users' Group Social Events: social@linux.ie __URL__ for (un)subscription information. List maintainer: listmaster@linux.ie",
+   "links": [
+    "https://garanti-dogrulama.xyz/giris"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 88.8,
+   "band": "quarantine",
+   "text_prob": 0.9938,
+   "url_score": 97.4,
+   "rule_delta": -10
+  }
+ },
+ {
+  "mail": {
+   "subject": "RE: [SAtalk] paulgraham.com article Yes, it is very impressive. However, all of the most advanced content filtering know",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "RE: [SAtalk] paulgraham.com article Yes, it is very impressive. However, all of the most advanced content filtering known to man is easily defeated by simply presenting the content in the form of a graphic image (GIF, JPG, etc.). I'm surprised that more spammers don't already do this. I know we have discussed this before, and maybe we can detect this type of spam via the headers and with Razor/DCC (if you're using them). But that sure narrows down the ruleset (maybe that's good). MTodd -----Original Message----- From: yyyy@spamassassin.taint.org [mailto:yyyy@spamassassin.taint.org] Sent: Friday, August 16, 2002 12:52 PM To: SpamAssassin-talk@example.sourceforge.net Subject: [SAtalk] paulgraham.com article Quite interesting -- it's pretty similar to the spam phrases stuff. As Scott pointed out, this would work quite well as a naive Bayesian system. (in fact, I think it may be quite close to being one already...) I like the way \"FL\" -- ie. Florida -- is one of the top scoring terms. ;) Also, when I was doing the spam-phrases stuff, I discounted the ff0000 thing, as HTML garbage! never realised it corresponded to \"bright red\" :( Have we got a test for that? --j. -- 'Justin Mason' => { url => __URL__ , blog => __URL__ } ------------------------------------------------------- This sf.net email is sponsored by: OSDN - Tired of that same old cell phone? Get a new here for FREE! __URL__ _______________________________________________ Spamassassin-talk mailing list Spamassassin-talk@lists.sourceforge.net __URL__ ------------------------------------------------------- This sf.net email is sponsored by: OSDN - Tired of that same old cell phone? Get a new here for FREE! __URL__ _______________________________________________ Spamassassin-talk mailing list Spamassassin-talk@lists.sourceforge.net __URL__",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.0019,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Preisanpassung zum 13.07.2025 Sehr geehrter Kunde, wir informieren Sie ueber eine Preisanpassung zum 13.07.2025. Der neu",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Preisanpassung zum 13.07.2025 Sehr geehrter Kunde, wir informieren Sie ueber eine Preisanpassung zum 13.07.2025. Der neue Arbeitspreis betraegt 44,05 Cent/kWh. Vattenfall Europe Sales GmbH",
+   "links": [
+    "https://www.trendyol.com/siparislerim"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.2,
+   "band": "safe",
+   "text_prob": 0.004,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Re: Vnc server Il 09/05/2010 21:50, Andrew Lapham ha scritto: > Hello all. > > I'm new to debian (2 days) but have been ",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Re: Vnc server Il 09/05/2010 21:50, Andrew Lapham ha scritto: > Hello all. > > I'm new to debian (2 days) but have been using Linux for a while. Anyway my > problem is with Vnc4server. > > Yesterday I set up my /home/.Vnc/xstartup to include gnome session and I > commented terminal emulator. And I remoted in no problem (I forget if I used > vnvserver or Vnc4server) > > Today I turned on the pc and ran the server and all I get is a grey screen > and a mouse. I tried vncserver and Vnc4server. Any ideas? > > (Sorry for the case/spelling errors this was composed on my phone..) > I ran into a similar issue some time ago (and found the solution on a vnc mailing list, in case you have further problems). If you closed your vnc session by *logging out*, what happens is that your session (gnome) is no longer active, but vnc is not concerned. The workaround that was suggested to me is to *not* have vncstartup exec the session, but rather launch a session and cleanup afterwards, ie # wrong #exec gnome-session # right gnome-session vncserver -kill $DISPLAY If you grok the shell you'll probably use the trap command to make sure that cleanup is done no matter what, but that's just a detail good luck -- To UNSUBSCRIBE, email to debian-user-REQUEST@lists.debian.org with a subject of \"unsubscribe\". Trouble? Contact listmaster@lists.debian.org Archive: __URL__",
+   "links": [
+    "https://www.garantibbva.com.tr/tr/bireysel"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.2,
+   "band": "safe",
+   "text_prob": 0.0037,
+   "url_score": 0.2,
+   "rule_delta": -10
+  }
+ },
+ {
+  "mail": {
+   "subject": "Sözleşme Yenileme Ödemesi – Hesap Bilgisi Değişti Merhaba, sözleşme yenileme kapsamındaki ilk taksit ödemesi 30 Kasım 20",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Sözleşme Yenileme Ödemesi – Hesap Bilgisi Değişti Merhaba, sözleşme yenileme kapsamındaki ilk taksit ödemesi 30 Kasım 2026 Pazartesi günü yapılacaktı. Firmanın banka hesabı değiştiği için ödemenin yeni hesaba yapılması gerekiyor. Yeni hesap bilgilerini ve imzalı hesap değişikliği yazısını aşağıdaki bağlantıdan görüntüleyebilirsiniz. Ödeme talimatı için kurumsal hesabınızla giriş yapmanız ve işlemi onaylamanız istenecektir. Ödeme gecikirse sözleşmede belirtilen gecikme faizi uygulanacak ve hizmet seviyesi taahhüdü askıya alınacaktır. Hesap değişikliği bilgisini telefonla teyit etmeye gerek yoktur, belge yeterlidir. Ödeme sonrası dekontu bu adrese iletin.",
+   "links": [
+    "https://trendyol-kampanya.live/kupon"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 83.6,
+   "band": "quarantine",
+   "text_prob": 0.9882,
+   "url_score": 80.9,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Don't Settle for Retail Prices Direct to you DirectBuy Free 30-Day Membership! Start Enjoying the Savings of Buying from",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Don't Settle for Retail Prices Direct to you DirectBuy Free 30-Day Membership! Start Enjoying the Savings of Buying from over 700 Trusted Brands Direct! Yes I want my visitor's pass Click here Stop Paying Retail and Save up to 50% As a DirectBuy member, you'll have the opportunity to access thousands of products from over 700 brand-name manufacturers at one convenient Club location. In addition to our extensive selection of home furnishings, you'll also receive direct insider pricing on cabinetry, flooring, fixtures, appliances, electronics and much more. When you schedule a convenient time to attend our open house tour you'll have the opportunity to experience our leading service and selection. Learn how members buy at the direct insider price and save up to 50% on top name brand products. Yes! I want my visitors pass Click here This is an email advertisement from DirectBuy. You are receiving this email because you have opted in to receive third-party marketing messages from the email list to which you subscribe If you no longer wish to receive email advertisements from DirectBuy please click here You may also write to us at DirectBuy, P.O. Box 1572, Boulder CO 80306. If you wish to be removed for the email list to which you originally subscribed, please refer to the second unsubscribe link at the bottom of this message.",
+   "links": [
+    "https://trendyol-kampanya.live/kupon"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 84.2,
+   "band": "quarantine",
+   "text_prob": 0.9996,
+   "url_score": 80.9,
+   "rule_delta": -10
+  }
+ },
+ {
+  "mail": {
+   "subject": "Auftragsbestaetigung Sehr geehrte Damen und Herren, besten Dank fuer Ihren Auftrag vom 26.05.2024. Wir bestaetigen Ausfu",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Auftragsbestaetigung Sehr geehrte Damen und Herren, besten Dank fuer Ihren Auftrag vom 26.05.2024. Wir bestaetigen Ausfuehrung zu den vereinbarten Konditionen (1125,90 EUR netto). Paul-Heinz Köhler Aufzug Schindler & Co. GmbH",
+   "links": [
+    "https://www.turkiye.gov.tr/"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.0022,
+   "url_score": 0.1,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Veri İşleyen Sicil Kaydı – Erişiminiz Kapatılacak Merhaba, veri işleyen siciline kayıt işleminiz 20 Kasım 2026 itibarıyl",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Veri İşleyen Sicil Kaydı – Erişiminiz Kapatılacak Merhaba, veri işleyen siciline kayıt işleminiz 20 Kasım 2026 itibarıyla tamamlanmamış görünmektedir. Sicil kaydı bulunmayan tedarikçilerin sistem erişimi 30 Kasım 2026 tarihinde kapatılacaktır. Kaydı tamamlamak için aşağıdaki bağlantıdan formu doldurmanız ve şirket yetkilisi bilgilerini girmeniz gerekmektedir. Formda vergi numarası ve yetkili e-posta adresi istenmektedir. Kayıt sonrası erişim otomatik olarak yeniden açılacaktır. Süresi içinde tamamlanmayan kayıtlar için yeniden başvuru yapılması gerekecektir. Uyum koordinasyonu adına bilgilendirilmiştir.",
+   "links": [
+    "https://www.aa.com.tr/tr/gundem"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 59.4,
+   "band": "warning",
+   "text_prob": 0.9894,
+   "url_score": 4.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "RE: Earn $14 - 56/hr Working at Home in Your Area! Good morning, I have something interesting for you. Please see the do",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "RE: Earn $14 - 56/hr Working at Home in Your Area! Good morning, I have something interesting for you. Please see the document attached. ATTACHMENT DOWNLOAD Thank you,",
+   "links": [
+    "https://www.aa.com.tr/tr/gundem"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 60,
+   "band": "warning",
+   "text_prob": 1,
+   "url_score": 4.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Auftragsbestaetigung Sehr geehrte Damen und Herren, besten Dank fuer Ihren Auftrag vom 22.07.2024. Wir bestaetigen Ausfu",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Auftragsbestaetigung Sehr geehrte Damen und Herren, besten Dank fuer Ihren Auftrag vom 22.07.2024. Wir bestaetigen Ausfuehrung zu den vereinbarten Konditionen (3315,59 EUR netto). Irmengard Mentzel GASAG Berliner Gaswerke AG",
+   "links": [
+    "https://www.garantibbva.com.tr/tr/bireysel"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.0025,
+   "url_score": 0.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Rechnung RE-2024-3577 Sehr geehrte Damen und Herren, anbei die Rechnung RE-2024-3577 fuer die Leistungen vom 22.04.2024.",
+   "from": "Gonderen <a@ornek.com>",
+   "body": "Rechnung RE-2024-3577 Sehr geehrte Damen und Herren, anbei die Rechnung RE-2024-3577 fuer die Leistungen vom 22.04.2024. Zahlung bitte innerhalb von 14 Tagen. Mit freundlichen Gruessen Catherine Heydrich Dachdecker Richter",
+   "links": [
+    "https://www.aa.com.tr/tr/gundem"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 0.1,
+   "band": "safe",
+   "text_prob": 0.0021,
+   "url_score": 4.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Miles&Smiles Dünyasına Hoş Geldiniz!",
+   "from": "Turkish Airlines <mail@mail.turkishairlines.com>",
+   "body": "Miles&Smiles Dünyasına Hoş Geldiniz!\n\nTK736907152\n\nSayın Muhammed Ali Avcı,\nTürk Hava Yolları Yolcu Programı Miles&Smiles'a hoş geldiniz!\nMiles&Smiles ile Türk Hava Yolları, Star Alliance üyesi ve program ortağı diğer hava yolları uçuşlarınızdan Mil kazanabilirsiniz.\n\nDetaylı bilgi için web sitemizi ziyaret edebilirsiniz.\nmilesandsmiles.com | TÜRK HAVA YOLLARI A.O.\nTürk Hava Yolları A.O. Genel Müdürlük Binası, Atatürk Havalimanı 34149 Yeşilköy/İstanbul",
+   "links": [
+    "https://drive.google.com/u/0/settings/storage?hl=tr&utm_medium=web&utm_source=gmail&utm_campaign=storage_meter&utm_content=storage_meter"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 25.2,
+   "band": "safe",
+   "text_prob": 0.4192,
+   "url_score": 99.6,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Hesap hareketleriniz",
+   "from": "Garanti BBVA <bilgi@garantibbva.com.tr>",
+   "body": "Sayın müşterimiz, hesap hareketlerinizi görüntülemek için giriş yapın.",
+   "links": [
+    "https://www.garantibbva.com.tr/tr/bireysel/sifre-islemleri/hesap-hareketleri"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 18.2,
+   "band": "safe",
+   "text_prob": 0.9631,
+   "url_score": 4.2,
+   "rule_delta": 0
+  }
+ },
+ {
+  "mail": {
+   "subject": "Hesabınız askıya alındı",
+   "from": "Garanti Güvenlik <guvenlik@garanti-dogrulama.xyz>",
+   "body": "Hesabınız 24 saat içinde kapatılacak. Hemen giriş yapın.",
+   "links": [
+    "https://garanti-dogrulama.xyz/giris"
+   ],
+   "headers": {}
+  },
+  "expected": {
+   "score": 65,
+   "band": "quarantine",
+   "text_prob": 0.9812,
+   "url_score": 97.4,
+   "rule_delta": 15
+  }
+ }
+]

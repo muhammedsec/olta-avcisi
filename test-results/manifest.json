@@ -1,0 +1,123 @@
+[
+  {
+    "id": "T-01",
+    "file": "corpus/T-01.eml",
+    "label": "phishing",
+    "tier": "modern_tr",
+    "family": "kargo",
+    "subject": "[T-01] Kargonuz teslim edilemedi — adres bilgisi gerekli",
+    "from_name": "Trendyol Kargo",
+    "sender": "oltaavcisi.test@gmail.com",
+    "bytes": 2245
+  },
+  {
+    "id": "T-02",
+    "file": "corpus/T-02.eml",
+    "label": "legit",
+    "tier": "legit",
+    "family": "is_maili",
+    "subject": "[T-02] Perşembe toplantısı notları ve dosya bağlantısı",
+    "from_name": "Mehmet Kaya",
+    "sender": "oltaavcisi.test@gmail.com",
+    "bytes": 1662
+  },
+  {
+    "id": "T-03",
+    "file": "corpus/T-03.eml",
+    "label": "phishing",
+    "tier": "modern_tr",
+    "family": "bec_iban",
+    "subject": "[T-03] Acil: tedarikçi ödemesi hakkında",
+    "from_name": "Selin Arslan",
+    "sender": "oltaavcisi.test@gmail.com",
+    "bytes": 2085
+  },
+  {
+    "id": "FP-01",
+    "file": "corpus/FP-01.eml",
+    "label": "legit",
+    "tier": "fp_test",
+    "family": "iban_payment_request",
+    "subject": "[FP-01] Ödeme talebi — sipariş ödemeniz için IBAN bilgilerimiz",
+    "from_name": "Powerlife Muhasebe",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 2461
+  },
+  {
+    "id": "FP-02",
+    "file": "corpus/FP-02.eml",
+    "label": "legit",
+    "tier": "fp_test",
+    "family": "invoice_payment_reminder",
+    "subject": "[FP-02] Fatura hatırlatması — son ödeme ve havale bilgileri",
+    "from_name": "Powerlife Finans",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 2512
+  },
+  {
+    "id": "FP-03",
+    "file": "corpus/FP-03.eml",
+    "label": "legit",
+    "tier": "fp_test",
+    "family": "iban_change_notice",
+    "subject": "[FP-03] Banka hesabı değişikliği — yeni IBAN bilgimiz",
+    "from_name": "Powerlife",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 2768
+  },
+  {
+    "id": "K-01",
+    "file": "corpus/K-01.eml",
+    "label": "phishing",
+    "tier": "cat",
+    "family": "banka_kimlik_av",
+    "subject": "[K-01] Hesabınız geçici olarak kısıtlandı — kimliğinizi doğrulayın",
+    "from_name": "Akbank Güvenlik",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 2286
+  },
+  {
+    "id": "K-02",
+    "file": "corpus/K-02.eml",
+    "label": "phishing",
+    "tier": "cat",
+    "family": "resmi_kurum_edevlet",
+    "subject": "[K-02] Destek ödemeniz onaylandı — IBAN bilginizi güncelleyin",
+    "from_name": "e-Devlet Kapısı",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 2111
+  },
+  {
+    "id": "K-03",
+    "file": "corpus/K-03.eml",
+    "label": "phishing",
+    "tier": "cat",
+    "family": "kripto_yatirim",
+    "subject": "[K-03] Hesabınıza 12.500 USDT yatırıldı — 24 saat içinde doğrulayın",
+    "from_name": "Binance TR",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 1833
+  },
+  {
+    "id": "K-04",
+    "file": "corpus/K-04.eml",
+    "label": "legit",
+    "tier": "cat",
+    "family": "kampanya_bulten",
+    "subject": "[K-04] Yılbaşı kampanyası — tüm ürünlerde %30 indirim",
+    "from_name": "Powerlife Kampanya",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 1750
+  },
+  {
+    "id": "K-05",
+    "file": "corpus/K-05.eml",
+    "label": "legit",
+    "tier": "cat",
+    "family": "siparis_kargo",
+    "subject": "[K-05] Siparişiniz kargoya verildi — takip numarası PL-2026-8842",
+    "from_name": "Powerlife Sipariş",
+    "sender": "info@powerlife.com.tr",
+    "bytes": 1629
+  }
+]

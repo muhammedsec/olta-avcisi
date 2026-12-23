@@ -1,0 +1,70 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Son Araştırma Sonuçları ve Analiz Özeti</title><style>
+@page { size: A4; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #111; }
+body { font-family: Calibri, "Segoe UI", Arial, sans-serif; font-size: 10.4pt; line-height: 1.32; }
+header { border-bottom: 2px solid #1f3a5f; padding-bottom: 8px; margin-bottom: 10px; }
+h1 { font-size: 17pt; margin: 0 0 2px 0; color: #1f3a5f; }
+.sub { font-size: 9.8pt; color: #444; }
+h2 { font-size: 12.2pt; margin: 13px 0 4px 0; color: #1f3a5f; border-bottom: .6pt solid #9aa9b8; padding-bottom: 2px; page-break-after: avoid; }
+h3 { font-size: 10.8pt; margin: 9px 0 3px 0; color: #222; page-break-after: avoid; }
+p { margin: 0 0 5px 0; text-align: justify; }
+ul, ol { margin: 0 0 6px 18px; padding: 0; }
+li { margin: 0 0 2px 0; }
+.tblwrap { margin: 6px 0 9px 0; page-break-inside: avoid; }
+.tcap { font-weight: 700; font-size: 9.6pt; margin-bottom: 2px; }
+table { width: 100%; border-collapse: collapse; font-size: 9.2pt; }
+th { border: .6pt solid #333; background: #eef2f6; padding: 3px 4px; text-align: left; }
+td { border: .6pt solid #333; padding: 2.6px 4px; vertical-align: top; }
+.small { font-size: 8.8pt; color: #333; }
+.box { border: .7pt solid #1f3a5f; background: #f5f8fb; padding: 7px 9px; margin: 8px 0; }
+code { font-family: Consolas, monospace; font-size: 9pt; }
+</style></head><body>
+<header>
+  <h1>Olta Avcısı — Son Araştırma Sonuçları, Testler, Bulgular ve Yorumlar</h1>
+  <div class="sub">TÜBİTAK 2204-A proje çalışması · Eklenti sürümü 3.5.14 · 19 Aralık 2026</div>
+</header>
+
+<p>Bu özet, Olta Avcısı eklentisinin 19 Aralık 2026 itibarıyla son araştırma sonuçlarını, testlerini, bulgularını ve yorumlarını tek dosyada sunmak amacıyla hazırlanmıştır. Çalışma; cihaz-içi, sunucusuz ve açıklanabilir bir e-posta oltalama tespit sistemi geliştirmeyi amaçlamaktadır. Son sürüm 3.5.14'te 3.5.13'ün yüksek risk yönlendirmesi korunmuş; buna ek olarak marka aile/ESP relay grafiği, URL kanonikleştirme ve bağlam duyarlı karar eşikleri eklenmiştir. Bu sayede ödeme aracısı, ürün markası ve resmî bildirim gibi meşru e-postalarda görülen yanlış alarmlar gerçek saha örnekleri üzerinde giderilmiş; 1.050 EML'lik değerlendirme, 400 varyasyonluk fuzz, 19 güvenlik paketi ve 10.137 EML'lik toplu tarama ile son durum doğrulanmıştır.</p>
+
+<h2>1. Son sürümde yapılanlar (3.5.13 → 3.5.14)</h2>
+<ul>
+  <li><b>Yüksek risk yönlendirmesi (3.5.13):</b> Otomatik Spam/Gereksiz taşıması tamamen kaldırıldı. Skor 80 ve üzerinde banner'da kısa "sahte mail" uyarısı gösteriliyor; kullanıcı üstteki üç nokta/üst çubuktan "Phishing / Kimlik avı olarak bildir" ya da "Spam olarak bildir"/silme adımına yönlendiriliyor.</li>
+  <li><b>Marka aile/ESP relay grafiği:</b> ChatGPT→openai.com, Gmail→google.com gibi ürün–ana şirket ilişkileri; Stripe gibi ödeme/ESP aracılarının görünen markanın domainiyle Reply-To/link üzerinden doğrulanması; kişi adı/sözlük kelimesi (Aras, Garanti) çakışma guard'ı.</li>
+  <li><b>URL kanonikleştirme:</b> Stripe <code>/CL0/</code> sarmalayıcılarının hedefe açılması; <code>unsubscribe/preferences</code> URL'lerinde JWT/query temizliği; takip URL'si tavanı yalnız aynı kuruluş + popüler altyapıda. Bilinmeyen takip/redirect URL'lerine dokunulmadı (phishing recall'ı korunuyor).</li>
+  <li><b>Bağlam duyarlı eşikler:</b> Aynı-domain unsubscribe + negatif kural veya doğrulanmış ESP relay bağlamında metin-tek uyarı eşiği 0,95'e çıkarıldı; zayıf <code>giriş/ödeme yolu</code> bayrağı gate 4/5'te tek başına yeterli sayılmıyor.</li>
+  <li><b>Regresyon güvencesi:</b> 6 yeni generic ilişki/bağlam testi eklendi (<code>relations_fp_test</code>); güvenlik paketi 18'den 19'a çıktı.</li>
+</ul>
+
+<h2>2. Test ve benchmark sonuçları</h2>
+<div class="tblwrap"><div class="tcap">Tablo 1. Ana değerlendirme — 1.050 EML (ana metrik yalnız REAL 700).</div><table><colgroup><col style="width:18%"><col style="width:7%"><col style="width:11%"><col style="width:11%"><col style="width:8%"><col style="width:8%"><col style="width:10%"><col style="width:11%"><col style="width:9%"></colgroup><thead><tr><th>Set</th><th>n</th><th>Karantina P</th><th>Karantina R</th><th>F1</th><th>FPR</th><th>Uyarı+ R</th><th>Uyarı+ FPR</th><th>AUC</th></tr></thead><tbody><tr><td>REAL (ana metrik)</td><td>700</td><td>1,000</td><td>0,707</td><td>0,829</td><td>0,000</td><td>0,909</td><td>0,003</td><td>0,995</td></tr><tr><td>SYNTH-REALISTIC</td><td>150</td><td>1,000</td><td>0,847</td><td>0,917</td><td>0,000</td><td>0,987</td><td>0,000</td><td>1,000</td></tr><tr><td>SYNTH-CRUDE</td><td>100</td><td>1,000</td><td>0,410</td><td>0,582</td><td>0,000</td><td>0,600</td><td>0,000</td><td>0,970</td></tr><tr><td>SYNTH-LEGIT</td><td>100</td><td>-</td><td>-</td><td>-</td><td>0,000</td><td>-</td><td>0,000</td><td>-</td></tr></tbody></table></div>
+<p class="small">Geliştirme/doğrulama: karantina recall 0,723 / 0,684; uyarı+ recall 0,922 / 0,890; FPR iki kümede de 0,000. Son 3.5.14 değişiklikleri bu metrikleri birebir korumuştur.</p>
+
+<div class="tblwrap"><div class="tcap">Tablo 2. Üç gerçek meşru e-postada önce/sonra.</div><table><colgroup><col style="width:36%"><col style="width:15%"><col style="width:15%"><col style="width:34%"></colgroup><thead><tr><th>E-posta</th><th>Önce (uyarı)</th><th>Sonra (3.5.14)</th><th>Sonuç</th></tr></thead><tbody><tr><td>Abacus.AI ödeme bildirimi (Stripe üzerinden)</td><td>68,7 · warning</td><td>58,6 · safe</td><td>ESP relay + CL0 URL kanonikleştirme</td></tr><tr><td>Proton resmî bildirimi</td><td>62,1 · warning</td><td>60,3 · safe</td><td>Aynı-domain unsubscribe + negatif kural bağlamı</td></tr><tr><td>ChatGPT / OpenAI kampanyası</td><td>65 · warning</td><td>35,8 · safe</td><td>Ürün→ana şirket aile grafiği; dbFloor devre dışı</td></tr></tbody></table></div>
+
+<div class="tblwrap"><div class="tcap">Tablo 3. Diğer testler ve toplu tarama.</div><table><colgroup><col style="width:28%"><col style="width:72%"></colgroup><thead><tr><th>Test</th><th>Sonuç</th></tr></thead><tbody><tr><td>400 meşru varyasyonluk fuzz</td><td>34 uyarı · 0 karantina (%8,5) — önceki sürümle aynı</td></tr><tr><td>Güvenlik paketleri</td><td>19/19 PASS (adaptör 35/35, DOM akış 5/5, ilişki/bağlam regresyonu dahil)</td></tr><tr><td>Toplu tarama (10.137 gerçek .eml)</td><td>10.137 işlendi · 0 hata · 35,9 sn · safe 8.692 · warning 649 · quarantine 638 · insufficient 158</td></tr></tbody></table></div>
+<p class="small">Not: Toplu tarama etiketsiz bir arşivdir; içinde phishing/test örnekleri de bulunur, dolayısıyla oranlar doğruluk metriği değil çökme/performans/dağılım checkup'ıdır.</p>
+
+<h2>3. Bulgular ve yorumlar</h2>
+<ul>
+  <li><b>Asıl kırılganlık tek kural değil, ilişki/bağlam eksikliğiydi.</b> "Görünen ad ≠ auth domain" eşitsizliği ESP aracılarını ve ürün–ana şirket ilişkilerini spoof sanıyordu; takip URL'leri uzunluk/entropy nedeniyle yüksek puan alıyordu; negatif kural kanıtları güvenilir başlık olmadan skora yansımıyordu.</li>
+  <li><b>3.5.14 çözümü bunu genel katmanlarla ele aldı:</b> marka aile/relay grafiği, URL kanonikleştirme ve bağlam duyarlı eşikler. Domain allowlist'e isim ekleme yaklaşımı benimsenmedi.</li>
+  <li><b>Üç gerçek saha örneği de safe banda indi.</b> Bu, önceki sürümdeki "meşru mail yine uyarı aldı" sorununun sahadaki somut kanıtıdır.</li>
+  <li><b>Metriklerde gerileme yok:</b> REAL 700 AUC 0,995, karantina FPR %0,000, uyarı+ recall %90,9; fuzz'da karantina yanlış pozitifi 0 kaldı.</li>
+  <li><b>Dürüst kalan sınırlılıklar:</b> 34 fuzz uyarı FP'si (meşru BEC/IBAN dili taşıyan mailler) duruyor; banka değişikliği + ZIP gibi bir uç örnek hâlâ karantina bandında; resmî Aras Kargo güvenlik maili karantinadan uyarıya indi ancak tamamen safe değil; marka grafiği veri olarak büyütülmeli (imzalı güncelleme); 10.137 EML'lik toplu tarama etiketsiz olduğu için modern etiketli meşru setle ayrı FP dilimi çalışması yapılmalı.</li>
+  <li><b>Ölçüm sınırı:</b> Çevrimdışı harness PGIntel, ek motoru, güvenilir başlık ve VMC/BIMI katmanlarını kapatır; raporlanan sonuçlar dağıtılan sistemin alt sınırıdır.</li>
+</ul>
+
+<h2>4. Teslim edilen dosyalar ve sonraki adım</h2>
+<table>
+  <colgroup><col style="width:38%"><col style="width:62%"></colgroup>
+  <thead><tr><th>Dosya / bileşen</th><th>Durum</th></tr></thead>
+  <tbody>
+    <tr><td>OltaAvcisi-3.5.14-client.zip</td><td>344 dosya · 9.285.662 bayt · SHA-256 2fe8ba1596c4c55cb407b7e6b2b2381be045ba84e8d96da4fad5ecb944455839 · zip↔extension 0 fark</td></tr>
+    <tr><td>basvuru_raporu.pdf</td><td>13 sayfa · TÜBİTAK 2204-A Proje Yazım Şablonu uyumlu (Times New Roman 12 pt, 2,5 cm kenar, özet 178 kelime, APA kaynaklar); yenilikçi yön, ablasyon, hata analizi ve yaygın etki bölümleri dahil</td></tr>
+    <tr><td>OltaAvcisi_Proje_Raporu_2026.pdf</td><td>15 sayfa · arXiv tarzı teknik rapor; 3.5.14 ilişki/bağlam katmanı ve güncel testler dahil</td></tr>
+    <tr><td>Test/kanıt çıktıları</td><td>1050 EML değerlendirme, 400 fuzz, 19/19 güvenlik paketi, 10.137 EML toplu checkup, 3 gerçek EML önce/sonra, 3.5.14 paket hash'i</td></tr>
+    <tr><td>Sonraki adım</td><td>Etiketli modern meşru setle FP dilimi; banka değişikliği + ZIP uç örneği kalibrasyonu; marka grafiğinin veri olarak genişletilmesi; mağaza paketi ve canlı doğrulama</td></tr>
+  </tbody>
+</table>
+</body></html>

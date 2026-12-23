@@ -1,0 +1,1341 @@
+{
+  "sets": [
+    {
+      "name": "REAL (ana metrik)",
+      "n": 700,
+      "note": "Nazario gercek phishing (2023-2025) vs SpamAssassin gercek ham",
+      "pos": 400,
+      "neg": 300,
+      "quarantine": {
+        "tp": 273,
+        "fp": 0,
+        "tn": 294,
+        "fn": 113,
+        "unknown": 20,
+        "precision": 1.0,
+        "recall": 0.7073,
+        "f1": 0.8285,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.7987,
+          0.858
+        ],
+        "ci_recall": [
+          0.664,
+          0.7514
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 351,
+        "fp": 1,
+        "tn": 293,
+        "fn": 35,
+        "unknown": 20,
+        "precision": 0.9972,
+        "recall": 0.9093,
+        "f1": 0.9512,
+        "fpr": 0.0034,
+        "ci_f1": [
+          0.9359,
+          0.967
+        ],
+        "ci_recall": [
+          0.879,
+          0.9354
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0126
+        ]
+      },
+      "auc": 0.9948,
+      "latency_ms": {
+        "p50": 1.97,
+        "p95": 7.99,
+        "p99": 28.4,
+        "max": 79.1
+      },
+      "band_counts": {
+        "quarantine": 273,
+        "warning": 79,
+        "safe": 328,
+        "insufficient": 20
+      }
+    },
+    {
+      "name": "SYNTH-REALISTIC",
+      "n": 250,
+      "note": "OpenPhish URL'li saglam sentetik vs elle yazilmis mesru TR",
+      "pos": 150,
+      "neg": 100,
+      "quarantine": {
+        "tp": 127,
+        "fp": 0,
+        "tn": 100,
+        "fn": 23,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.8467,
+        "f1": 0.917,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.8826,
+          0.9493
+        ],
+        "ci_recall": [
+          0.7945,
+          0.8986
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 148,
+        "fp": 0,
+        "tn": 100,
+        "fn": 2,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.9867,
+        "f1": 0.9933,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.9828,
+          1.0
+        ],
+        "ci_recall": [
+          0.9662,
+          1.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": 1.0,
+      "latency_ms": {
+        "p50": 3.12,
+        "p95": 5.11,
+        "p99": 5.63,
+        "max": 6.1
+      },
+      "band_counts": {
+        "quarantine": 127,
+        "warning": 21,
+        "safe": 102
+      }
+    },
+    {
+      "name": "SYNTH-CRUDE",
+      "n": 200,
+      "note": "phishing.army domainli dandik sentetik vs elle yazilmis mesru TR",
+      "pos": 100,
+      "neg": 100,
+      "quarantine": {
+        "tp": 41,
+        "fp": 0,
+        "tn": 100,
+        "fn": 59,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.41,
+        "f1": 0.5816,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.4812,
+          0.6759
+        ],
+        "ci_recall": [
+          0.3243,
+          0.4956
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 60,
+        "fp": 0,
+        "tn": 100,
+        "fn": 40,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.6667,
+          0.8208
+        ],
+        "ci_recall": [
+          0.5055,
+          0.6981
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": 0.9796,
+      "latency_ms": {
+        "p50": 2.6,
+        "p95": 3.9,
+        "p99": 4.31,
+        "max": 5.0
+      },
+      "band_counts": {
+        "safe": 140,
+        "quarantine": 41,
+        "warning": 19
+      }
+    },
+    {
+      "name": "SYNTH-BIRLESIK",
+      "n": 350,
+      "note": "iki sentetik pozitif ailesi birlikte",
+      "pos": 250,
+      "neg": 100,
+      "quarantine": {
+        "tp": 168,
+        "fp": 0,
+        "tn": 100,
+        "fn": 82,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.672,
+        "f1": 0.8038,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.7593,
+          0.8463
+        ],
+        "ci_recall": [
+          0.6165,
+          0.7276
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 208,
+        "fp": 0,
+        "tn": 100,
+        "fn": 42,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.832,
+        "f1": 0.9083,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.8798,
+          0.9342
+        ],
+        "ci_recall": [
+          0.7868,
+          0.878
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": 0.9918,
+      "latency_ms": {
+        "p50": 2.92,
+        "p95": 4.76,
+        "p99": 5.52,
+        "max": 6.1
+      },
+      "band_counts": {
+        "quarantine": 168,
+        "warning": 40,
+        "safe": 142
+      }
+    },
+    {
+      "name": "TUMU",
+      "n": 1050,
+      "note": "butun korpus (bilgi amacli)",
+      "pos": 650,
+      "neg": 400,
+      "quarantine": {
+        "tp": 441,
+        "fp": 0,
+        "tn": 394,
+        "fn": 195,
+        "unknown": 20,
+        "precision": 1.0,
+        "recall": 0.6934,
+        "f1": 0.8189,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.7935,
+          0.8437
+        ],
+        "ci_recall": [
+          0.6554,
+          0.7308
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 559,
+        "fp": 1,
+        "tn": 393,
+        "fn": 77,
+        "unknown": 20,
+        "precision": 0.9982,
+        "recall": 0.8789,
+        "f1": 0.9348,
+        "fpr": 0.0025,
+        "ci_f1": [
+          0.9198,
+          0.9494
+        ],
+        "ci_recall": [
+          0.8537,
+          0.9033
+        ],
+        "ci_fpr": [
+          0.0,
+          0.008
+        ]
+      },
+      "auc": 0.9858,
+      "latency_ms": {
+        "p50": 2.49,
+        "p95": 6.87,
+        "p99": 19.55,
+        "max": 79.1
+      },
+      "band_counts": {
+        "quarantine": 441,
+        "warning": 119,
+        "safe": 470,
+        "insufficient": 20
+      }
+    }
+  ],
+  "tracks": {
+    "real_phish": {
+      "name": "real_phish",
+      "n": 400,
+      "note": "",
+      "pos": 400,
+      "neg": 0,
+      "quarantine": {
+        "tp": 273,
+        "fp": 0,
+        "tn": 0,
+        "fn": 113,
+        "unknown": 14,
+        "precision": 1.0,
+        "recall": 0.7073,
+        "f1": 0.8285,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.7956,
+          0.8571
+        ],
+        "ci_recall": [
+          0.6616,
+          0.7558
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 351,
+        "fp": 0,
+        "tn": 0,
+        "fn": 35,
+        "unknown": 14,
+        "precision": 1.0,
+        "recall": 0.9093,
+        "f1": 0.9525,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.9378,
+          0.9668
+        ],
+        "ci_recall": [
+          0.8808,
+          0.9385
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 1.61,
+        "p95": 5.83,
+        "p99": 8.6,
+        "max": 25.6
+      },
+      "band_counts": {
+        "quarantine": 273,
+        "warning": 78,
+        "safe": 35,
+        "insufficient": 14
+      }
+    },
+    "real_ham": {
+      "name": "real_ham",
+      "n": 300,
+      "note": "",
+      "pos": 0,
+      "neg": 300,
+      "quarantine": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 294,
+        "fn": 0,
+        "unknown": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 0,
+        "fp": 1,
+        "tn": 293,
+        "fn": 0,
+        "unknown": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0034,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0103
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 2.83,
+        "p95": 13.64,
+        "p99": 37.66,
+        "max": 79.1
+      },
+      "band_counts": {
+        "safe": 293,
+        "warning": 1,
+        "insufficient": 6
+      }
+    },
+    "synth_realistic": {
+      "name": "synth_realistic",
+      "n": 150,
+      "note": "",
+      "pos": 150,
+      "neg": 0,
+      "quarantine": {
+        "tp": 127,
+        "fp": 0,
+        "tn": 0,
+        "fn": 23,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.8467,
+        "f1": 0.917,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.8806,
+          0.9474
+        ],
+        "ci_recall": [
+          0.7867,
+          0.9
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 148,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.9867,
+        "f1": 0.9933,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.9831,
+          1.0
+        ],
+        "ci_recall": [
+          0.9667,
+          1.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 3.36,
+        "p95": 5.21,
+        "p99": 6.09,
+        "max": 6.1
+      },
+      "band_counts": {
+        "quarantine": 127,
+        "warning": 21,
+        "safe": 2
+      }
+    },
+    "synth_crude": {
+      "name": "synth_crude",
+      "n": 100,
+      "note": "",
+      "pos": 100,
+      "neg": 0,
+      "quarantine": {
+        "tp": 41,
+        "fp": 0,
+        "tn": 0,
+        "fn": 59,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.41,
+        "f1": 0.5816,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.4733,
+          0.6667
+        ],
+        "ci_recall": [
+          0.31,
+          0.5
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 60,
+        "fp": 0,
+        "tn": 0,
+        "fn": 40,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.6667,
+          0.8166
+        ],
+        "ci_recall": [
+          0.51,
+          0.7
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 2.5,
+        "p95": 3.55,
+        "p99": 3.91,
+        "max": 4.2
+      },
+      "band_counts": {
+        "safe": 40,
+        "quarantine": 41,
+        "warning": 19
+      }
+    },
+    "synth_legit": {
+      "name": "synth_legit",
+      "n": 100,
+      "note": "",
+      "pos": 0,
+      "neg": 100,
+      "quarantine": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 100,
+        "fn": 0,
+        "unknown": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 100,
+        "fn": 0,
+        "unknown": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 2.79,
+        "p95": 4.05,
+        "p99": 4.55,
+        "max": 5.0
+      },
+      "band_counts": {
+        "safe": 100
+      }
+    }
+  },
+  "sources": {
+    "handmade-tr": {
+      "name": "handmade-tr",
+      "n": 100,
+      "note": "",
+      "pos": 0,
+      "neg": 100,
+      "quarantine": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 100,
+        "fn": 0,
+        "unknown": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 100,
+        "fn": 0,
+        "unknown": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 2.79,
+        "p95": 4.05,
+        "p99": 4.55,
+        "max": 5.0
+      },
+      "band_counts": {
+        "safe": 100
+      }
+    },
+    "nazario-2023": {
+      "name": "nazario-2023",
+      "n": 123,
+      "note": "",
+      "pos": 123,
+      "neg": 0,
+      "quarantine": {
+        "tp": 97,
+        "fp": 0,
+        "tn": 0,
+        "fn": 23,
+        "unknown": 3,
+        "precision": 1.0,
+        "recall": 0.8083,
+        "f1": 0.894,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.8451,
+          0.9333
+        ],
+        "ci_recall": [
+          0.7373,
+          0.8689
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 114,
+        "fp": 0,
+        "tn": 0,
+        "fn": 6,
+        "unknown": 3,
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.952,
+          0.9917
+        ],
+        "ci_recall": [
+          0.9083,
+          0.9835
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 1.54,
+        "p95": 4.79,
+        "p99": 7.21,
+        "max": 7.5
+      },
+      "band_counts": {
+        "quarantine": 97,
+        "safe": 6,
+        "warning": 17,
+        "insufficient": 3
+      }
+    },
+    "nazario-2024": {
+      "name": "nazario-2024",
+      "n": 115,
+      "note": "",
+      "pos": 115,
+      "neg": 0,
+      "quarantine": {
+        "tp": 70,
+        "fp": 0,
+        "tn": 0,
+        "fn": 41,
+        "unknown": 4,
+        "precision": 1.0,
+        "recall": 0.6306,
+        "f1": 0.7735,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.6988,
+          0.8377
+        ],
+        "ci_recall": [
+          0.531,
+          0.7193
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 99,
+        "fp": 0,
+        "tn": 0,
+        "fn": 12,
+        "unknown": 4,
+        "precision": 1.0,
+        "recall": 0.8919,
+        "f1": 0.9429,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.9055,
+          0.9722
+        ],
+        "ci_recall": [
+          0.8319,
+          0.9469
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 1.79,
+        "p95": 7.02,
+        "p99": 9.6,
+        "max": 13.0
+      },
+      "band_counts": {
+        "quarantine": 70,
+        "warning": 29,
+        "safe": 12,
+        "insufficient": 4
+      }
+    },
+    "nazario-2025": {
+      "name": "nazario-2025",
+      "n": 162,
+      "note": "",
+      "pos": 162,
+      "neg": 0,
+      "quarantine": {
+        "tp": 106,
+        "fp": 0,
+        "tn": 0,
+        "fn": 49,
+        "unknown": 7,
+        "precision": 1.0,
+        "recall": 0.6839,
+        "f1": 0.8123,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.7631,
+          0.8623
+        ],
+        "ci_recall": [
+          0.6154,
+          0.7548
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 138,
+        "fp": 0,
+        "tn": 0,
+        "fn": 17,
+        "unknown": 7,
+        "precision": 1.0,
+        "recall": 0.8903,
+        "f1": 0.942,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.9117,
+          0.9675
+        ],
+        "ci_recall": [
+          0.8418,
+          0.9371
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 1.58,
+        "p95": 5.64,
+        "p99": 7.99,
+        "max": 25.6
+      },
+      "band_counts": {
+        "quarantine": 106,
+        "safe": 17,
+        "warning": 32,
+        "insufficient": 7
+      }
+    },
+    "openphish": {
+      "name": "openphish",
+      "n": 150,
+      "note": "",
+      "pos": 150,
+      "neg": 0,
+      "quarantine": {
+        "tp": 127,
+        "fp": 0,
+        "tn": 0,
+        "fn": 23,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.8467,
+        "f1": 0.917,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.8848,
+          0.951
+        ],
+        "ci_recall": [
+          0.7867,
+          0.9
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 148,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.9867,
+        "f1": 0.9933,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.9831,
+          1.0
+        ],
+        "ci_recall": [
+          0.9667,
+          1.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 3.36,
+        "p95": 5.21,
+        "p99": 6.09,
+        "max": 6.1
+      },
+      "band_counts": {
+        "quarantine": 127,
+        "warning": 21,
+        "safe": 2
+      }
+    },
+    "phishing.army": {
+      "name": "phishing.army",
+      "n": 100,
+      "note": "",
+      "pos": 100,
+      "neg": 0,
+      "quarantine": {
+        "tp": 41,
+        "fp": 0,
+        "tn": 0,
+        "fn": 59,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.41,
+        "f1": 0.5816,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.4733,
+          0.6667
+        ],
+        "ci_recall": [
+          0.31,
+          0.51
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 60,
+        "fp": 0,
+        "tn": 0,
+        "fn": 40,
+        "unknown": 0,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.6667,
+          0.8166
+        ],
+        "ci_recall": [
+          0.51,
+          0.69
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 2.5,
+        "p95": 3.55,
+        "p99": 3.91,
+        "max": 4.2
+      },
+      "band_counts": {
+        "safe": 40,
+        "quarantine": 41,
+        "warning": 19
+      }
+    },
+    "spamassassin-easy": {
+      "name": "spamassassin-easy",
+      "n": 276,
+      "note": "",
+      "pos": 0,
+      "neg": 276,
+      "quarantine": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 270,
+        "fn": 0,
+        "unknown": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 270,
+        "fn": 0,
+        "unknown": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 2.65,
+        "p95": 7.54,
+        "p99": 13.29,
+        "max": 15.1
+      },
+      "band_counts": {
+        "safe": 270,
+        "insufficient": 6
+      }
+    },
+    "spamassassin-hard": {
+      "name": "spamassassin-hard",
+      "n": 24,
+      "note": "",
+      "pos": 0,
+      "neg": 24,
+      "quarantine": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 24,
+        "fn": 0,
+        "unknown": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.0
+        ]
+      },
+      "warning_or_above": {
+        "tp": 0,
+        "fp": 1,
+        "tn": 23,
+        "fn": 0,
+        "unknown": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0417,
+        "ci_f1": [
+          0.0,
+          0.0
+        ],
+        "ci_recall": [
+          0.0,
+          0.0
+        ],
+        "ci_fpr": [
+          0.0,
+          0.125
+        ]
+      },
+      "auc": null,
+      "latency_ms": {
+        "p50": 15.5,
+        "p95": 55.36,
+        "p99": 79.06,
+        "max": 79.1
+      },
+      "band_counts": {
+        "safe": 23,
+        "warning": 1
+      }
+    }
+  },
+  "diagnostics": {
+    "real_phish_below_warning": 49,
+    "real_phish_below_warning_no_link": 17,
+    "real_phish_insufficient": 14,
+    "real_ham_warned": 1,
+    "real_ham_quarantined": 0,
+    "display_brand_hit_ham": 171,
+    "display_brand_hit_phish": 304,
+    "warn_but_score_below_65": 20,
+    "crude_missed": 40,
+    "crude_missed_url90": 10,
+    "crude_missed_one_link": 40,
+    "policy_phish": [
+      [
+        "URL modeli çok yüksek + metin modeli kanıtı",
+        112
+      ],
+      [
+        "yüksek metin + yüksek URL + yapısal kanıt",
+        72
+      ],
+      [
+        "metin + güçlü kural + URL",
+        52
+      ],
+      [
+        "tek güçlü sinyal (uyarı)",
+        50
+      ],
+      [
+        "(yok)",
+        36
+      ],
+      [
+        "URL modeli çok yüksek + bağımsız yapısal kanıt",
+        24
+      ]
+    ],
+    "policy_ham": [
+      [
+        "(yok)",
+        293
+      ],
+      [
+        "eksik ek analizi",
+        6
+      ],
+      [
+        "sınırlı kanıt (uyarı)",
+        1
+      ]
+    ],
+    "slowest": [
+      {
+        "ms": 79.1,
+        "track": "real_ham",
+        "links": 60,
+        "note": ""
+      },
+      {
+        "ms": 55.4,
+        "track": "real_ham",
+        "links": 40,
+        "note": ""
+      },
+      {
+        "ms": 43.9,
+        "track": "real_ham",
+        "links": 19,
+        "note": ""
+      }
+    ]
+  },
+  "score_sweep": [
+    {
+      "thr": 55,
+      "tp": 369,
+      "fp": 2,
+      "fn": 31,
+      "tn": 298,
+      "precision": 0.995,
+      "recall": 0.922,
+      "f1": 0.957,
+      "fpr": 0.007
+    },
+    {
+      "thr": 60,
+      "tp": 353,
+      "fp": 1,
+      "fn": 47,
+      "tn": 299,
+      "precision": 0.997,
+      "recall": 0.882,
+      "f1": 0.936,
+      "fpr": 0.003
+    },
+    {
+      "thr": 65,
+      "tp": 335,
+      "fp": 0,
+      "fn": 65,
+      "tn": 300,
+      "precision": 1.0,
+      "recall": 0.838,
+      "f1": 0.912,
+      "fpr": 0.0
+    },
+    {
+      "thr": 70,
+      "tp": 302,
+      "fp": 0,
+      "fn": 98,
+      "tn": 300,
+      "precision": 1.0,
+      "recall": 0.755,
+      "f1": 0.86,
+      "fpr": 0.0
+    },
+    {
+      "thr": 75,
+      "tp": 278,
+      "fp": 0,
+      "fn": 122,
+      "tn": 300,
+      "precision": 1.0,
+      "recall": 0.695,
+      "f1": 0.82,
+      "fpr": 0.0
+    },
+    {
+      "thr": 80,
+      "tp": 254,
+      "fp": 0,
+      "fn": 146,
+      "tn": 300,
+      "precision": 1.0,
+      "recall": 0.635,
+      "f1": 0.777,
+      "fpr": 0.0
+    },
+    {
+      "thr": 85,
+      "tp": 99,
+      "fp": 0,
+      "fn": 301,
+      "tn": 300,
+      "precision": 1.0,
+      "recall": 0.247,
+      "f1": 0.397,
+      "fpr": 0.0
+    },
+    {
+      "thr": 90,
+      "tp": 23,
+      "fp": 0,
+      "fn": 377,
+      "tn": 300,
+      "precision": 1.0,
+      "recall": 0.058,
+      "f1": 0.109,
+      "fpr": 0.0
+    }
+  ]
+}

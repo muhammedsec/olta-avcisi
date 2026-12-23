@@ -1,0 +1,38 @@
+name: Validate local security data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * 1'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh metadata and pinned rules as data only
+        run: |
+          node tools/update_cve_catalog.mjs --refresh
+          node tools/update_yara.mjs --refresh
+          node tools/update_yara.mjs --check
+      - name: Test before publishing a candidate
+        run: |
+          node tools/attachment_engine_test.js
+          node tools/mail_ingestion_test.js
+          node tools/header_trust_test.js
+          node tools/security_scoring_test.js
+          node tools/worker_timeout_test.js
+          node tools/security_edge_test.js
+          node tools/yara_test.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-security-data-candidate
+          path: |
+            extension/data/cve_catalog.json
+            extension/data/yara_manifest.json
+            extension/data/yara/bundles/
+          retention-days: 14

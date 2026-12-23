@@ -1,0 +1,179 @@
+{
+  "generated_at": "2026-12-19T13:09:15.162Z",
+  "results": [
+    {
+      "id": "2026-ta4922-tax",
+      "sha256": "3c181f642e24c28602a87be7f195e2f3d1ffa30b37e20f5121d99f88b22ab80e",
+      "role": "initial_delivery_container_after_email_link",
+      "campaign_date": "2026-04-28",
+      "report_url": "https://www.proofpoint.com/us/blog/threat-insight/unpacking-cruciferra-analysis-sophisticated-crypter-service",
+      "risk": 60,
+      "status": "partial",
+      "mail_band": "warning",
+      "mail_score": 65,
+      "capabilities": [
+        [
+          {
+            "id": "iso_container",
+            "weight": 60,
+            "evidence": [
+              "Disk-image container declared in archive: Tax-Number52563.img"
+            ]
+          }
+        ]
+      ],
+      "errors": [
+        {
+          "path": "$0:Tax-Number52563.zip!/0:Tax-Number52563.img",
+          "code": "entry_byte_limit",
+          "message": "Declared expanded entry exceeds byte ceiling; not decompressed",
+          "status": "partial"
+        }
+      ],
+      "yara": [
+        {
+          "path": "$0:Tax-Number52563.zip",
+          "status": "complete",
+          "matches": []
+        }
+      ],
+      "elapsed_ms": 792,
+      "qualification": "static bytes only; supplier family labels are not detector findings; incomplete analysis is not a clean result"
+    },
+    {
+      "id": "2026-guest-complaint",
+      "sha256": "3f31aee0948d16f8d64bf6bec69a4331099993e502b11bfc56b2c0112024489d",
+      "role": "initial_delivery_container_after_email_link",
+      "campaign_date": "2026-06-29",
+      "report_url": "https://www.proofpoint.com/us/blog/threat-insight/unpacking-cruciferra-analysis-sophisticated-crypter-service",
+      "risk": 85,
+      "status": "partial",
+      "mail_band": "quarantine",
+      "mail_score": 85,
+      "capabilities": [
+        [
+          {
+            "id": "lnk_exec",
+            "weight": 85,
+            "evidence": [
+              "LNK command string: cmd.exe"
+            ]
+          }
+        ]
+      ],
+      "errors": [
+        {
+          "path": "$0:photo295825092412.zip!/0:photo295825092412.lnk",
+          "code": "lnk_semantics",
+          "message": "LNK strings inspected; Shell Link target blocks not fully resolved",
+          "status": "partial"
+        }
+      ],
+      "yara": [
+        {
+          "path": "$0:photo295825092412.zip",
+          "status": "complete",
+          "matches": []
+        },
+        {
+          "path": "$0:photo295825092412.zip!/0:photo295825092412.lnk",
+          "status": "complete",
+          "matches": [
+            {
+              "identifier": "SUSP_LNK_SuspiciousCommands",
+              "namespace": "signaturebase",
+              "tags": [],
+              "metadata": {
+                "severity": "medium",
+                "category": "document_script_hunting",
+                "description": "Detects LNK file with suspicious content",
+                "author": "Florian Roth (Nextron Systems)",
+                "date": "2018-09-18",
+                "score": 60,
+                "id": "8bfb1322-8e33-50bc-a389-2d8bdfec9ca7"
+              },
+              "classification": "structural",
+              "type": "hunting",
+              "verdict": "suspicious",
+              "family": null,
+              "confidence": "medium",
+              "severity": "medium",
+              "category": "document_script_hunting",
+              "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+              "author": "Florian Roth (Nextron Systems)",
+              "attribution": "Florian Roth (Nextron Systems) — DRL-1.1 — https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_lnk_files.yar",
+              "source": {
+                "id": "signaturebase",
+                "name": "Signature-Base",
+                "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_lnk_files.yar",
+                "revision": "fffcaa4d3931d791a2553f01457966144418a316",
+                "rulePath": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_LNK_SuspiciousCommands_6a36e67720.yar",
+                "sha256": "fcf71e00f45fd6656388929cb608f5148aea6dc194eb39f9d55a97878c58aa1e",
+                "license": "DRL-1.1",
+                "upstreamSha256": "1ac2357774fe5bfaad5085e2383ae40348c1e860c846bde686696cbfca6cfbe2",
+                "transform": "standalone-v1"
+              },
+              "license": "DRL-1.1",
+              "cves": [],
+              "confirmedExploitation": false,
+              "cveStatus": "not_assessed",
+              "patterns": [
+                {
+                  "identifier": "$s11",
+                  "kind": "text",
+                  "matches": [
+                    {
+                      "offset": 669,
+                      "length": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "elapsed_ms": 113,
+      "qualification": "static bytes only; supplier family labels are not detector findings; incomplete analysis is not a clean result"
+    },
+    {
+      "id": "2025-strelastealer-webdav",
+      "sha256": "f3677f29dee7338da89321564757caa15ce0c50f85540977b7470bf3a6ca0d2c",
+      "role": "final_payload_not_email_attachment",
+      "campaign_date": "2025-01-23",
+      "report_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-10-IOCs-for-StrelaStealer-activity.txt",
+      "risk": 95,
+      "status": "partial",
+      "mail_band": "quarantine",
+      "mail_score": 95,
+      "capabilities": [
+        [
+          {
+            "id": "exec_direct",
+            "weight": 95,
+            "evidence": [
+              "Validated DOS/PE/COFF/optional/section headers: $0:specimen.bin"
+            ]
+          }
+        ]
+      ],
+      "errors": [
+        {
+          "path": "$0:specimen.bin",
+          "code": "executable_semantics",
+          "message": "Dangerous capability by policy; executable behavior not established or evaluated",
+          "status": "partial"
+        }
+      ],
+      "yara": [
+        {
+          "path": "$0:specimen.bin",
+          "status": "complete",
+          "matches": []
+        }
+      ],
+      "elapsed_ms": 125,
+      "qualification": "static bytes only; supplier family labels are not detector findings; incomplete analysis is not a clean result"
+    }
+  ]
+}

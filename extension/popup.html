@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div class="titles">
+      <h1>OltaAvcısı</h1>
+      <span id="server-status" class="muted">Yerel motor yükleniyor…</span>
+    </div>
+    <span id="dot" class="dot off" title="Motor durumu"></span>
+  </header>
+
+  <section id="auth-row" class="row hidden">
+    <div>
+      <div class="label">Gelişmiş</div>
+      <div id="auth-status" class="muted">Gmail API bağlı değil</div>
+    </div>
+    <div class="row-actions">
+      <button id="login-google" class="small primary">Google ile bağlan</button>
+      <button id="logout" class="small danger hidden">Çık</button>
+    </div>
+  </section>
+
+  <section id="page-row" class="row">
+    <div>
+      <div class="label">Sayfa</div>
+      <div id="adapter-status" class="muted">Algılanıyor…</div>
+    </div>
+    <a href="#" id="diag-link" class="small">Tanıla</a>
+  </section>
+
+  <main>
+    <div id="result-box" class="card hidden">
+      <div id="band" class="band"></div>
+      <div id="score-line" class="score"></div>
+      <div id="headers-line" class="muted small"></div>
+      <ul id="reasons"></ul>
+      <div id="top-url" class="muted small"></div>
+      <div id="identity-line" class="muted small"></div>
+    </div>
+
+    <p id="hint" class="muted">Gmail/Proton'da mail açın veya herhangi bir sayfada "Bu sayfayı analiz et"e basın.</p>
+
+    <div class="buttons">
+      <button id="analyze-btn">Bu sayfayı analiz et</button>
+      <button id="scan-btn" class="secondary hidden">Gelen kutusunu tara</button>
+      <button id="eml-btn" class="secondary">EML dosyası analiz et</button>
+      <input id="eml-file" type="file" accept=".eml,message/rfc822" class="hidden">
+    </div>
+
+    <div class="fetch-box">
+      <div class="label">URL içeriğini indir ve analiz et</div>
+      <div class="fetch-row">
+        <input id="fetch-url" type="url" placeholder="https://.../dosya.zip" spellcheck="false">
+        <button id="fetch-btn" class="small primary">İndir</button>
+      </div>
+      <div class="fetch-row" style="margin-top:6px">
+        <input id="zip-password" type="password" placeholder="ZIP şifresi (varsa)" autocomplete="off">
+      </div>
+      <div class="muted small">Maks. 20 MB · 2–3 sn hedef · dosya çalıştırılmaz</div>
+      <pre id="fetch-result" class="fetch-result hidden"></pre>
+    </div>
+
+    <details id="scan-settings" class="scan-settings hidden">
+      <summary>Tarama ayarları</summary>
+      <div class="grid">
+        <label>Filtre
+          <select id="scan-filter">
+            <option value="unread">Okunmamış (varsayılan)</option>
+            <option value="lastN">Son X mail</option>
+            <option value="subject">Konu içerir</option>
+            <option value="body">İçerik içerir</option>
+            <option value="date">Tarih aralığı</option>
+          </select>
+        </label>
+        <label id="scan-text-wrap" class="hidden">Aranacak metin
+          <input id="scan-text" type="text" placeholder="Ör. fatura">
+        </label>
+        <label id="scan-n-wrap" class="hidden">Adet
+          <input id="scan-n" type="number" min="1" max="50" value="10">
+        </label>
+        <label id="scan-from-wrap" class="hidden">Başlangıç
+          <input id="scan-from" type="date">
+        </label>
+        <label id="scan-to-wrap" class="hidden">Bitiş
+          <input id="scan-to" type="date">
+        </label>
+      </div>
+      <p class="muted small">Filtre Gmail arama sözdizimine çevrilir; sunucuya gitmez.</p>
+    </details>
+
+    <div id="pending-box" class="hidden">
+      <div class="scan-head">
+        <span class="label">Karantina onayı (F-05 iki aşama)</span>
+        <span id="pending-meta" class="muted small"></span>
+      </div>
+      <p class="muted small">Aşağıdaki mailler yalnız etiketlendi; gelen kutusundan çıkarmak için onayla, yanlışsa geri al.</p>
+      <ul id="pending-list"></ul>
+    </div>
+
+    <div id="scan-box" class="hidden">
+      <div class="scan-head">
+        <span id="scan-title" class="label">Tarama sonucu</span>
+        <span id="scan-meta" class="muted small"></span>
+      </div>
+      <ul id="scan-list"></ul>
+      <div id="scan-pager" class="scan-pager hidden">
+        <button id="scan-prev" class="small" type="button" title="Önceki sayfa">‹</button>
+        <span id="scan-page-info" class="muted small"></span>
+        <button id="scan-next" class="small" type="button" title="Sonraki sayfa">›</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <a href="#" id="home-link" class="small">Ana sayfa</a>
+    <a href="#" id="guide-link" class="small">Kullanım rehberi</a>
+    <span id="footer-info" class="muted small">v3.5 — OltaAvcısı</span>
+  </footer>
+
+  <script src="lib/util.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

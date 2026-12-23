@@ -1,0 +1,13 @@
+{
+  "name": "@virustotal/yara-x",
+  "version": "1.25.0",
+  "registryMetadata": "https://registry.npmjs.org/@virustotal%2fyara-x/1.25.0",
+  "tarball": "https://registry.npmjs.org/@virustotal/yara-x/-/yara-x-1.25.0.tgz",
+  "integrity": "sha512-EGTlU1zsvXbpgn5o5iXxIq8p8CwTrb2R6BI6MwWGCIzeECPvKqUGpr3sREqghpzt/pn75yz3bJStlgMdGZv9Fg==",
+  "gitHead": "ae2d36586f36726d268d634437ec23c701d941f2",
+  "license": "BSD-3-Clause",
+  "licenseUrl": "https://raw.githubusercontent.com/VirusTotal/yara-x/ae2d36586f36726d268d634437ec23c701d941f2/LICENSE",
+  "readme": "https://raw.githubusercontent.com/VirusTotal/yara-x/main/js-wasm/README.md",
+  "acquired": "2026-11-27",
+  "method": "Registry tarball downloaded and SHA-512 integrity verified; JS/WASM/types copied unchanged. No npm lifecycle scripts executed. LICENSE obtained separately from pinned upstream commit."
+}

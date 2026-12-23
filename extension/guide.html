@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>OltaAvcısı — Kullanım Rehberi</title>
+  <style>
+    body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: #f4f7fa; color: #16202a; line-height: 1.6; }
+    header { background: #0b1b2a; color: #fff; padding: 22px 24px; display: flex; align-items: center; gap: 12px; }
+    header img { width: 40px; height: 40px; }
+    header h1 { margin: 0; font-size: 20px; }
+    header p { margin: 2px 0 0; color: #c9d3dd; font-size: 12.5px; }
+    main { max-width: 820px; margin: 24px auto 48px; padding: 0 18px; }
+    .card { background: #fff; border: 1px solid #e6ecf2; border-radius: 12px; padding: 18px 20px; margin-bottom: 14px; }
+    h2 { margin: 0 0 10px; font-size: 16px; }
+    h3 { margin: 14px 0 6px; font-size: 14px; }
+    p, li { font-size: 13.5px; }
+    ul, ol { margin: 6px 0 0 20px; padding: 0; }
+    code { background: #eef2f6; padding: 1px 5px; border-radius: 4px; font-size: 12.5px; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; color: #fff; }
+    .green { background: #198754; } .amber { background: #fd7e14; } .red { background: #dc3545; }
+    .muted { color: #66727f; font-size: 12.5px; }
+    .steps li { margin: 6px 0; }
+    .note { background: #fff8e6; border: 1px solid #ffe2a8; border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div>
+      <h1>OltaAvcısı — Kullanım Rehberi</h1>
+      <p>Mailleri, ekleri ve web sayfalarını cihazında analiz eder.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Ne yapar?</h2>
+      <p>OltaAvcısı üç şeyi analiz eder:</p>
+      <ul>
+        <li><b>Mail</b> (Gmail / Proton): konu, gövde, linkler, ekler.</li>
+        <li><b>Web sayfası</b>: URL yapısı + DOM (canonical, form, iframe, gizli içerik).</li>
+        <li><b>.eml dosyası</b>: başlıklar, domainler, BIMI/VMC, ekler.</li>
+      </ul>
+      <p class="muted">Analiz cihazında çalışır; mail/sayfa içeriği sunucuya gönderilmez.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Mail analizi</h2>
+      <ol class="steps">
+        <li>Gmail veya Proton'da bir mail aç.</li>
+        <li>1–2 saniye içinde mailin üstünde bir banner çıkar.</li>
+        <li><span class="pill green">Güvenli</span> <span class="pill amber">Şüpheli</span> <span class="pill red">Oltalama şüphesi</span> renklerinden birini görürsün.</li>
+        <li><b>Neden?</b> ile gerekçeleri, <b>Kopyala</b> ile raporu alabilirsin.</li>
+      </ol>
+      <p class="muted">Banner çıkmıyorsa popup → <b>Tanıla</b> ile sayfa yapısını kontrol et.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Sayfa analizi ve URL Analyzer</h2>
+      <h3>Manuel</h3>
+      <p>Herhangi bir sitede eklenti simgesine tıkla → <b>Bu sayfayı analiz et</b>. URL modeli + DOM sinyalleri (canonical, form, iframe, gizli metin) birlikte puanlanır.</p>
+      <h3>Otomatik (opsiyonel)</h3>
+      <p>Ayarlar → <b>URL Analyzer</b> → aç. İzin istendiğinde onayla. Artık her sayfanın sağ altında küçük bir rozet görünür:</p>
+      <p><code>Site riski: 18/100</code> — yeşil / turuncu / kırmızı.</p>
+      <p class="muted">Rozete tıklayınca kısa gerekçe listesi açılır.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. EML dosyası</h2>
+      <p>Popup → <b>EML dosyası analiz et</b> → dosyayı seç. Başlıklar (SPF/DKIM/DMARC), domainler ve BIMI/VMC kimliği analiz edilir.</p>
+      <div class="note">Ek analizi şu an devre dışı; skora etki etmez. Yalnız mail metni, linkler ve başlıklar değerlendirilir.</div>
+    </section>
+
+    <section class="card">
+      <h2>5. Gelen kutusu tarama</h2>
+      <p>Google ile bağlandıysan <b>Gelen kutusunu tara</b> aktif olur. Altındaki <b>Tarama ayarları</b> ile:</p>
+      <ul>
+        <li>Son X mail</li>
+        <li>Konu içerir / içerik içerir</li>
+        <li>Tarih aralığı</li>
+      </ul>
+      <p class="muted">Filtreler Gmail arama sözdizimine çevrilir; cihazdan çıkmaz.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Gizlilik ve oturum</h2>
+      <ul>
+        <li>Analiz yerel; model ve istihbarat eklenti paketinde.</li>
+        <li>Google bağlantısı yalnız tarama/ek/karantina için; token Chrome'da.</li>
+        <li>Çıkış yaptığında token iptal edilir.</li>
+      </ul>
+      <p class="muted">Brave/Arc kullanıyorsan Google girişi için Ayarlar → <b>Web OAuth Client ID</b> gerekir.</p>
+    </section>
+
+    <section class="card">
+      <h2>7. Sık sorunlar</h2>
+      <ul>
+        <li><b>Banner çıkmıyor:</b> sayfayı yenile; popup → Tanıla.</li>
+        <li><b>Google girişi olmuyor:</b> Chrome'da dene veya Web Client ID ekle.</li>
+        <li><b>Rozet görünmüyor:</b> URL Analyzer açık mı ve site izni verildi mi?</li>
+        <li><b>Ek taranamadı:</b> DOM modunda ek içeriği okunamaz; .eml veya Google bağlantısı gerekir.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "researched_at_utc": "2026-11-27T14:49:35.563930+00:00",
+  "scope": "Static research only; no detector runs; no malware execution; no user-file upload",
+  "limits": {
+    "max_new_specimens": 3,
+    "max_download_bytes": 10485760,
+    "max_specimen_bytes": 10485760
+  },
+  "distinct_reported_campaign_chains": 3,
+  "campaign_independence_note": "Three distinct chains, two reporting organizations. The two 2026 chains share Cruciferra infrastructure/service context; operational independence is not established.",
+  "independent_report_sources": 2,
+  "detector_tests_status": "not_run_parent_owned",
+  "samples": [
+    {
+      "id": "2026-ta4922-tax",
+      "sha256": "3c181f642e24c28602a87be7f195e2f3d1ffa30b37e20f5121d99f88b22ab80e",
+      "campaign_date": "2026-04-28",
+      "campaign_date_basis": "Proofpoint IOC first-seen; campaign period late April–early June 2026",
+      "report_date": "2026-07-20",
+      "report_url": "https://www.proofpoint.com/us/blog/threat-insight/unpacking-cruciferra-analysis-sophisticated-crypter-service",
+      "report_supplier": "Proofpoint",
+      "report_label": "TA4922 Cruciferra / AsyncRAT",
+      "original_name": "Tax-Number52563.zip",
+      "role": "initial_delivery_container_after_email_link",
+      "chain": "Email body or PDF URL -> fake tax portal -> ZIP -> executable/DLL pair -> Cruciferra -> reported AsyncRAT",
+      "provenance_note": "Report hash matches the repository object. Repository calls it StormKitty; observed ZIP member is Tax-Number52563.img (340131840 bytes), unlike the report's general executable/DLL-pair narrative. Image was neither extracted nor mounted. Preserve disagreement; exact hash provenance does not validate the whole family/chain claim.",
+      "nested_inspection_status": "metadata_only_member_exceeds_10MiB",
+      "status": "collected_hash_verified",
+      "detector_test_status": "not_run",
+      "repository": {
+        "supplier": "abuse.ch MalwareBazaar",
+        "api": "https://mb-api.abuse.ch/api/v1/",
+        "detail_url": "https://bazaar.abuse.ch/sample/3c181f642e24c28602a87be7f195e2f3d1ffa30b37e20f5121d99f88b22ab80e/",
+        "metadata": {
+          "sha256_hash": "3c181f642e24c28602a87be7f195e2f3d1ffa30b37e20f5121d99f88b22ab80e",
+          "sha1_hash": "490e76dfbe99a5931cbd3baae5756d6e1e89c69a",
+          "file_size": 4786181,
+          "file_type": "zip",
+          "file_name": "01052026_1546_Tax-Number52563.img.zip",
+          "signature": "StormKitty",
+          "first_seen": "2026-05-02 02:42:12",
+          "last_seen": null,
+          "reporter": "BastianHein_",
+          "tags": [
+            "file-pumped",
+            "StormKitty",
+            "zip"
+          ]
+        }
+      },
+      "repository_wrapper_sha256": "48b6c39e8b5232ca24474c9f33fdfc78b3ace26d4a6b92846b72a16388ba1fd9",
+      "path": "samples/3c181f642e24c28602a87be7f195e2f3d1ffa30b37e20f5121d99f88b22ab80e.bin",
+      "bytes": 4786181,
+      "sha256_verified": true,
+      "wrapper_member_name": "3c181f642e24c28602a87be7f195e2f3d1ffa30b37e20f5121d99f88b22ab80e.zip",
+      "wrapper_encrypted": true,
+      "wrapper_compression": 99,
+      "static_inventory": [
+        {
+          "name": "Tax-Number52563.img",
+          "size": 340131840,
+          "compressed_size": 4786009,
+          "encrypted": false,
+          "compression": 8,
+          "modified_time": [
+            2026,
+            4,
+            29,
+            15,
+            25,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-guest-complaint",
+      "sha256": "3f31aee0948d16f8d64bf6bec69a4331099993e502b11bfc56b2c0112024489d",
+      "campaign_date": "2026-06-29",
+      "campaign_date_basis": "Proofpoint IOC first-seen; guest-complaint campaign late June 2026",
+      "report_date": "2026-07-20",
+      "report_url": "https://www.proofpoint.com/us/blog/threat-insight/unpacking-cruciferra-analysis-sophisticated-crypter-service",
+      "report_supplier": "Proofpoint",
+      "report_label": "Cruciferra / zgRAT",
+      "original_name": "photo295825092412.zip",
+      "role": "initial_delivery_container_after_email_link",
+      "chain": "Guest-complaint email URL -> ZIP/LNK -> PowerShell -> additional ZIP -> Cruciferra -> reported zgRAT",
+      "provenance_note": "IOC table calls this a payload ZIP; observed member is photo295825092412.lnk (1847 bytes), consistent with the reported first ZIP/LNK stage. LNK member inventoried only; no claim of detecting final zgRAT or Cruciferra bytes.",
+      "nested_inspection_status": "metadata_only_no_member_persisted",
+      "status": "collected_hash_verified",
+      "detector_test_status": "not_run",
+      "repository": {
+        "supplier": "abuse.ch MalwareBazaar",
+        "api": "https://mb-api.abuse.ch/api/v1/",
+        "detail_url": "https://bazaar.abuse.ch/sample/3f31aee0948d16f8d64bf6bec69a4331099993e502b11bfc56b2c0112024489d/",
+        "metadata": {
+          "sha256_hash": "3f31aee0948d16f8d64bf6bec69a4331099993e502b11bfc56b2c0112024489d",
+          "sha1_hash": "eff8429985f73ac1dd8826ea60d9db85a6ee148c",
+          "file_size": 840,
+          "file_type": "zip",
+          "file_name": "photo295825092412.zip",
+          "signature": null,
+          "first_seen": "2026-06-29 12:43:42",
+          "last_seen": null,
+          "reporter": "JAMESWT_WT",
+          "tags": [
+            "booking",
+            "qinfos-com",
+            "Spam-ITA",
+            "v0hkpadr04mbz5lkearqa-com",
+            "zip"
+          ]
+        }
+      },
+      "repository_wrapper_sha256": "3949af1bb18c8ef4b8b6458c4953b3ecfd822c55684c54e825f1188e2aea2154",
+      "path": "samples/3f31aee0948d16f8d64bf6bec69a4331099993e502b11bfc56b2c0112024489d.bin",
+      "bytes": 840,
+      "sha256_verified": true,
+      "wrapper_member_name": "3f31aee0948d16f8d64bf6bec69a4331099993e502b11bfc56b2c0112024489d.zip",
+      "wrapper_encrypted": true,
+      "wrapper_compression": 99,
+      "static_inventory": [
+        {
+          "name": "photo295825092412.lnk",
+          "size": 1847,
+          "compressed_size": 664,
+          "encrypted": false,
+          "compression": 8,
+          "modified_time": [
+            2026,
+            6,
+            28,
+            11,
+            11,
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2025-strelastealer-webdav",
+      "sha256": "f3677f29dee7338da89321564757caa15ce0c50f85540977b7470bf3a6ca0d2c",
+      "campaign_date": "2025-01-23",
+      "campaign_date_basis": "Unit42 DLL first-seen date; campaign analysis 2025-02-10",
+      "report_date": "2025-02-10",
+      "report_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-10-IOCs-for-StrelaStealer-activity.txt",
+      "report_supplier": "Palo Alto Networks Unit 42",
+      "report_label": "StrelaStealer",
+      "original_name": null,
+      "role": "final_payload_not_email_attachment",
+      "chain": "Email ZIP -> locale-gated JavaScript -> decoy PDF plus remote WebDAV DLL execution",
+      "provenance_note": "Final DLL only: initial ZIP and JS hashes tried were absent from MalwareBazaar. This specimen cannot stand in for a complete EML or first-stage attachment test.",
+      "status": "collected_hash_verified",
+      "detector_test_status": "not_run",
+      "repository": {
+        "supplier": "abuse.ch MalwareBazaar",
+        "api": "https://mb-api.abuse.ch/api/v1/",
+        "detail_url": "https://bazaar.abuse.ch/sample/f3677f29dee7338da89321564757caa15ce0c50f85540977b7470bf3a6ca0d2c/",
+        "metadata": {
+          "sha256_hash": "f3677f29dee7338da89321564757caa15ce0c50f85540977b7470bf3a6ca0d2c",
+          "sha1_hash": "000287ba71c1187437f0b2537becb2d3b2780525",
+          "file_size": 548864,
+          "file_type": "exe",
+          "file_name": "193.143.1.205.dll",
+          "signature": "StrelaStealer",
+          "first_seen": "2025-01-23 08:30:16",
+          "last_seen": null,
+          "reporter": "JAMESWT_WT",
+          "tags": [
+            "193-143-1-205",
+            "exe",
+            "StrelaStealer"
+          ]
+        }
+      },
+      "repository_wrapper_sha256": "10a96e7acea6304c9681bb47324650864006dd9afc6059e349a1ccf59a56686d",
+      "path": "samples/f3677f29dee7338da89321564757caa15ce0c50f85540977b7470bf3a6ca0d2c.bin",
+      "bytes": 548864,
+      "sha256_verified": true,
+      "wrapper_member_name": "f3677f29dee7338da89321564757caa15ce0c50f85540977b7470bf3a6ca0d2c.exe",
+      "wrapper_encrypted": true,
+      "wrapper_compression": 99,
+      "static_inventory": null
+    }
+  ],
+  "acquisition_attempts": [
+    {
+      "supplier": "abuse.ch MalwareBazaar",
+      "query": "get_info",
+      "requested_hash": "ae467b8593e340194dc73dc3db6363c3e73ca970",
+      "hash_algorithm": "SHA1",
+      "query_status": "hash_not_found",
+      "role": "2025 VenomRAT purchase-order campaign BAT from Forcepoint IOC table",
+      "report_url": "https://www.forcepoint.com/blog/x-labs/venomrat-malware-uses-virtual-hard-drives",
+      "download_attempted": false
+    },
+    {
+      "supplier": "abuse.ch MalwareBazaar",
+      "query": "get_info",
+      "requested_hash": "2e76869289964a9025f8dc20c9f4ce0c341a7b0305c3906e717c812af4efff88",
+      "hash_algorithm": "SHA256",
+      "query_status": "hash_not_found",
+      "role": "2025 StrelaStealer initial JavaScript stage",
+      "report_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-10-IOCs-for-StrelaStealer-activity.txt",
+      "download_attempted": false
+    },
+    {
+      "supplier": "abuse.ch MalwareBazaar",
+      "query": "get_info",
+      "requested_hash": "0237c0247632a2ea8d80bb1a3398f1ba9b8f7704af70113e8fa0bbe688550ea1",
+      "hash_algorithm": "SHA256",
+      "query_status": "hash_not_found",
+      "role": "2025 StrelaStealer initial ZIP stage",
+      "report_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-10-IOCs-for-StrelaStealer-activity.txt",
+      "download_attempted": false
+    },
+    {
+      "supplier": "abuse.ch MalwareBazaar",
+      "query": "get_info",
+      "requested_hash": "cc773750eff260dc5396f878e3a61f5a79689e0078e8b679b3152f7af027a429",
+      "hash_algorithm": "SHA256",
+      "query_status": "hash_not_found",
+      "role": "2025 StrelaStealer alternative final DLL",
+      "report_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-10-IOCs-for-StrelaStealer-activity.txt",
+      "download_attempted": false
+    },
+    {
+      "supplier": "abuse.ch MalwareBazaar",
+      "query": "get_info",
+      "requested_hash": "0e8e0a57a3cc02c8666378463e1bde1697c3e6bb14e5b773f644e06ea05ab41c",
+      "hash_algorithm": "SHA256",
+      "query_status": "ok",
+      "role": "2025 StrelaStealer alternative final DLL; not selected",
+      "report_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-10-IOCs-for-StrelaStealer-activity.txt",
+      "repository_first_seen": "2025-01-19 07:18:00",
+      "report_first_seen": "2025-01-27",
+      "download_attempted": false
+    }
+  ],
+  "existing_user_artifacts": [
+    {
+      "path": "C:/Users/pentester/Downloads/HalkBank_03838_Dekont.js",
+      "sha256": "b5f75afad9af09efbb9a9782f332689a650921cb462365f2bca84a1c6efff579",
+      "label": "XWorm 2026 per task context; not independently attributed in this research pass",
+      "supplier": "user-provided local file",
+      "copied": false,
+      "uploaded": false,
+      "detector_test_status": "not_run_parent_owned"
+    },
+    {
+      "path": "C:/Users/pentester/AppData/Local/Temp/opencode/rfq_attach/RFQ-TM262581_HIDAYATH.docx",
+      "sha256": "314c4d7027d0f7c2de0ddca48ca51206a006e0f37d2aab87785edaee3074f5aa",
+      "bytes": 5486665,
+      "label": "malicious RFQ DOCX per task context; campaign date and family not independently established here",
+      "supplier": "user-provided local attachment",
+      "copied": false,
+      "uploaded": false,
+      "detector_test_status": "not_run_parent_owned"
+    }
+  ]
+}

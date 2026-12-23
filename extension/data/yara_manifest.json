@@ -1,0 +1,2007 @@
+{
+  "schemaVersion": 1,
+  "bundleVersion": "reviewed_1795792172681_ae020907",
+  "createdAt": "2026-11-27T15:09:33.196Z",
+  "ruleCount": 79,
+  "engine": {
+    "name": "@virustotal/yara-x",
+    "version": "1.25.0",
+    "license": "BSD-3-Clause",
+    "gitHead": "ae2d36586f36726d268d634437ec23c701d941f2",
+    "npmIntegrity": "sha512-EGTlU1zsvXbpgn5o5iXxIq8p8CwTrb2R6BI6MwWGCIzeECPvKqUGpr3sREqghpzt/pn75yz3bJStlgMdGZv9Fg==",
+    "files": [
+      {
+        "path": "vendor/yara-x/yara_x_js.js",
+        "bytes": 31977,
+        "sha256": "c8f1cf9d7112facf3269ef01dc94e373252bd0c8611cde3a0b1adfbb43730673"
+      },
+      {
+        "path": "vendor/yara-x/yara_x_js_bg.wasm",
+        "bytes": 6148023,
+        "sha256": "70ae51aa75699b46241156b60f785f0677405ecf99861cca835bb1ac1499028b"
+      },
+      {
+        "path": "vendor/yara-x/yara_x_js.d.ts",
+        "bytes": 4311,
+        "sha256": "7f3899f2bc207d2304e78c14b587ac7bf148570c3f0eb314773d863cdaf494d6"
+      },
+      {
+        "path": "vendor/yara-x/LICENSE",
+        "bytes": 1509,
+        "sha256": "fdf05444c9178e662fa28810d94a1fa6ec32d7be798241c98094213317265880"
+      },
+      {
+        "path": "vendor/yara-x/PROVENANCE.json",
+        "bytes": 857,
+        "sha256": "6b05f59d0c6eb200c7334a0a8d80b8c358f3cbe5f599337aa034979add63015b"
+      }
+    ]
+  },
+  "limits": {
+    "maxArtifactBytes": 16777216,
+    "timeoutMs": 250,
+    "timeoutEnforcedByWasm": false,
+    "requiresWorkerDeadline": true,
+    "maxMatchesPerPattern": 3,
+    "maxStoredMatchesPerPattern": 4096,
+    "maxReportedMatches": 32
+  },
+  "sources": [
+    {
+      "id": "reversinglabs",
+      "name": "ReversingLabs YARA Rules",
+      "repository": "https://github.com/reversinglabs/reversinglabs-yara-rules",
+      "revision": "e0a0be54aa1e11ccfd6854e4f19e9476f328fd84",
+      "license": "MIT",
+      "licenseFile": {
+        "path": "data/yara/bundles/reviewed_1795792172681_ae020907/LICENSE.reversinglabs",
+        "bytes": 1056,
+        "sha256": "8ac378a5a6716e1aef984c2ea50cbeb28d9a2f0a871846875245f71a02d023fc"
+      },
+      "ruleCount": 6
+    },
+    {
+      "id": "olta",
+      "name": "OltaAvcisi structural attachment rules",
+      "revision": "20261127-v1",
+      "license": "MIT",
+      "licenseFile": {
+        "path": "data/yara/bundles/reviewed_1795792172681_ae020907/LICENSE.olta",
+        "bytes": 1080,
+        "sha256": "0b6a70c202146f259037a82a834904eac73ab3054f39ad211496b2e0140ca15f"
+      },
+      "ruleCount": 6
+    },
+    {
+      "id": "signaturebase",
+      "name": "Signature-Base",
+      "repository": "https://github.com/Neo23x0/signature-base",
+      "revision": "fffcaa4d3931d791a2553f01457966144418a316",
+      "license": "DRL-1.1",
+      "review": "README license section reviewed: root DRL applies except explicit per-file licenses. All selected files reviewed for author/license statements. Generic exploit names do not establish CVE exploitation. CoralWave rule is loader evidence, not universal Remcos detection.",
+      "licenseFile": {
+        "path": "data/yara/bundles/reviewed_1795792172681_ae020907/LICENSE.signaturebase",
+        "bytes": 1939,
+        "sha256": "8a959b2413d0c83ca1b3ce9153076c649abf2e4bbfebbb493fb24c2074a1eb8a"
+      },
+      "ruleCount": 45
+    },
+    {
+      "id": "embee",
+      "name": "Embee Research experimental YARA",
+      "repository": "https://github.com/embee-research/Yara-detection-rules",
+      "revision": "ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4",
+      "license": "DRL-1.1",
+      "review": "README embeds full DRL 1.1 text. Experimental upstream rules retained unchanged except single-rule extraction/import preamble. 2023 unobfuscated family variants, not universal current-family coverage. No sample sensitivity validation.",
+      "licenseFile": {
+        "path": "data/yara/bundles/reviewed_1795792172681_ae020907/LICENSE.embee",
+        "bytes": 2329,
+        "sha256": "f307de86677bb428a5b0ddf764e7413c8e0f4227ccfbc5d86b1cca8882d0e83c"
+      },
+      "ruleCount": 5
+    },
+    {
+      "id": "malgamy",
+      "name": "MalGamy YARA Rules",
+      "repository": "https://github.com/MalGamy/YARA_Rules",
+      "revision": "1f538fcd5fe6d8aeec6c8a8394a785b69872b7a7",
+      "license": "DRL-1.1",
+      "review": "Root full DRL text and explicit DRL 1.1 metadata reviewed. 2022-2023 code patterns/string combinations only; no claim of current variant completeness. PDB-only alternatives remain medium confidence.",
+      "licenseFile": {
+        "path": "data/yara/bundles/reviewed_1795792172681_ae020907/LICENSE.malgamy",
+        "bytes": 1897,
+        "sha256": "ce41c9a2c986277f7f9ab146a2195c1888a5d8da062e22d7c9c88666bb7c38cd"
+      },
+      "ruleCount": 3
+    },
+    {
+      "id": "inquest",
+      "name": "InQuest research and hunting rules",
+      "repository": "https://github.com/InQuest/yara-rules",
+      "revision": "922e6a8a24027152935b1a1ec8f07912a57dbf2b",
+      "license": "MIT",
+      "review": "Original root MIT notice retained. README warns not production appropriate; all imported rules stay hunting-only. Raw container markers and extracted stream rules have different coverage.",
+      "licenseFile": {
+        "path": "data/yara/bundles/reviewed_1795792172681_ae020907/LICENSE.inquest",
+        "bytes": 1064,
+        "sha256": "ba5017b4327ce59deb59c3567dc163e21dda51da9d2b4e4367f2fb3829a0d8d5"
+      },
+      "ruleCount": 14
+    }
+  ],
+  "files": [
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/reversinglabs_ByteCode_MSIL_Backdoor_AsyncRAT_9dc332c791.yar",
+      "bytes": 9042,
+      "sha256": "e8f58a326ea72c929c1556a699fd348fb39b26df97111403a58598ad59ea0158",
+      "namespace": "reversinglabs",
+      "ruleIds": [
+        "ByteCode_MSIL_Backdoor_AsyncRAT"
+      ],
+      "sourceId": "reversinglabs",
+      "url": "https://raw.githubusercontent.com/reversinglabs/reversinglabs-yara-rules/e0a0be54aa1e11ccfd6854e4f19e9476f328fd84/yara/backdoor/ByteCode.MSIL.Backdoor.AsyncRAT.yara",
+      "confidence": "high",
+      "severity": "high",
+      "category": "malware_family",
+      "family": "AsyncRAT",
+      "classification": "family_signature"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/reversinglabs_ByteCode_MSIL_Backdoor_NjRAT_d5368f9cc5.yar",
+      "bytes": 17772,
+      "sha256": "3dc65ad7d050ad3f82340ec6e10be54adb5e02dfab50540423e9443090939a59",
+      "namespace": "reversinglabs",
+      "ruleIds": [
+        "ByteCode_MSIL_Backdoor_NjRAT"
+      ],
+      "sourceId": "reversinglabs",
+      "url": "https://raw.githubusercontent.com/reversinglabs/reversinglabs-yara-rules/e0a0be54aa1e11ccfd6854e4f19e9476f328fd84/yara/backdoor/ByteCode.MSIL.Backdoor.NjRAT.yara",
+      "confidence": "high",
+      "severity": "high",
+      "category": "malware_family",
+      "family": "NjRAT",
+      "classification": "family_signature"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/reversinglabs_Win32_Trojan_Emotet_2c5553cb83.yar",
+      "bytes": 10087,
+      "sha256": "990a5f92fcd4ff544c3fe1dc281f52238120216e49138ccf98da849217102347",
+      "namespace": "reversinglabs",
+      "ruleIds": [
+        "Win32_Trojan_Emotet"
+      ],
+      "sourceId": "reversinglabs",
+      "url": "https://raw.githubusercontent.com/reversinglabs/reversinglabs-yara-rules/e0a0be54aa1e11ccfd6854e4f19e9476f328fd84/yara/trojan/Win32.Trojan.Emotet.yara",
+      "confidence": "high",
+      "severity": "high",
+      "category": "malware_family",
+      "family": "Emotet",
+      "classification": "family_signature"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/reversinglabs_Win32_Trojan_Dridex_e9752ee4f7.yar",
+      "bytes": 3433,
+      "sha256": "cf5557eea1de1792c0d53cbfa489ceb858facf0a7d2875ebc05afdaa4fe1d352",
+      "namespace": "reversinglabs",
+      "ruleIds": [
+        "Win32_Trojan_Dridex"
+      ],
+      "sourceId": "reversinglabs",
+      "url": "https://raw.githubusercontent.com/reversinglabs/reversinglabs-yara-rules/e0a0be54aa1e11ccfd6854e4f19e9476f328fd84/yara/trojan/Win32.Trojan.Dridex.yara",
+      "confidence": "high",
+      "severity": "high",
+      "category": "malware_family",
+      "family": "Dridex",
+      "classification": "family_signature"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/reversinglabs_Win32_Trojan_TrickBot_8400a4bd64.yar",
+      "bytes": 1766,
+      "sha256": "e21ede0f6afe8e3a2c1375fff72030b73a344ab1ab3d5cb8d511349e8fc2d963",
+      "namespace": "reversinglabs",
+      "ruleIds": [
+        "Win32_Trojan_TrickBot"
+      ],
+      "sourceId": "reversinglabs",
+      "url": "https://raw.githubusercontent.com/reversinglabs/reversinglabs-yara-rules/e0a0be54aa1e11ccfd6854e4f19e9476f328fd84/yara/trojan/Win32.Trojan.TrickBot.yara",
+      "confidence": "high",
+      "severity": "high",
+      "category": "malware_family",
+      "family": "TrickBot",
+      "classification": "family_signature"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/reversinglabs_Win32_Infostealer_StealC_22e68aa814.yar",
+      "bytes": 2504,
+      "sha256": "be63d6aecc38d123fb74fcc36a2ef15d647c41b2525c1f42d096bf73977bfa76",
+      "namespace": "reversinglabs",
+      "ruleIds": [
+        "Win32_Infostealer_StealC"
+      ],
+      "sourceId": "reversinglabs",
+      "url": "https://raw.githubusercontent.com/reversinglabs/reversinglabs-yara-rules/e0a0be54aa1e11ccfd6854e4f19e9476f328fd84/yara/infostealer/Win32.Infostealer.StealC.yara",
+      "confidence": "high",
+      "severity": "high",
+      "category": "malware_family",
+      "family": "StealC",
+      "classification": "family_signature"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_Script_Encoded_Persistence_6d2eceb459.yar",
+      "bytes": 794,
+      "sha256": "eff29f2adf69ad8330558375c0a1113892b0b535f453eed42819cd53648e0bb8",
+      "namespace": "olta",
+      "ruleIds": [
+        "Olta_Script_Encoded_Persistence"
+      ],
+      "sourceId": "olta",
+      "confidence": "medium",
+      "severity": "medium",
+      "category": "script_persistence",
+      "classification": "structural"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_Script_Download_Execute_49720ce0ef.yar",
+      "bytes": 682,
+      "sha256": "ad0ee42db77c49d4fd46ef4224e0b35b5e3e3fe0c8cf879368b00c17ce47fa67",
+      "namespace": "olta",
+      "ruleIds": [
+        "Olta_Script_Download_Execute"
+      ],
+      "sourceId": "olta",
+      "confidence": "medium",
+      "severity": "medium",
+      "category": "script_downloader",
+      "classification": "structural"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_Office_External_Template_2e3f591238.yar",
+      "bytes": 675,
+      "sha256": "d9a1929cff5f5ec830c3f9751d796da04c3e29ebde1b37b6ffc4ba292600feae",
+      "namespace": "olta",
+      "ruleIds": [
+        "Olta_Office_External_Template"
+      ],
+      "sourceId": "olta",
+      "confidence": "low",
+      "severity": "low",
+      "category": "office_external_template",
+      "classification": "structural"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_Office_DDE_Command_e1b4da85ba.yar",
+      "bytes": 611,
+      "sha256": "930a89e0a88d206a7d0fa23383eccb0f54cf8b016d7e0255ccf8e9ce6c7c0347",
+      "namespace": "olta",
+      "ruleIds": [
+        "Olta_Office_DDE_Command"
+      ],
+      "sourceId": "olta",
+      "confidence": "medium",
+      "severity": "medium",
+      "category": "office_dde",
+      "classification": "structural"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_VBA_Autoexec_Download_a368a37ac2.yar",
+      "bytes": 731,
+      "sha256": "c51e9593a6d0a99fefbbcf4636e2b76a0e757ec60bac40e246ed25b7d0c0ac04",
+      "namespace": "olta",
+      "ruleIds": [
+        "Olta_VBA_Autoexec_Download"
+      ],
+      "sourceId": "olta",
+      "confidence": "medium",
+      "severity": "medium",
+      "category": "vba_downloader",
+      "classification": "structural"
+    },
+    {
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/olta_Olta_PDF_Script_Launch_5a57cecdda.yar",
+      "bytes": 643,
+      "sha256": "7b74312fcc80cc8fb60c5b4b93a9daa220c548ad2b63c0b92885c31cf4ab8e16",
+      "namespace": "olta",
+      "ruleIds": [
+        "Olta_PDF_Script_Launch"
+      ],
+      "sourceId": "olta",
+      "confidence": "medium",
+      "severity": "medium",
+      "category": "pdf_active_content",
+      "classification": "structural"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_Bad_PDF"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_bad_pdf.yar",
+      "upstreamSha256": "31113aec43265a7c1a12944a9589eaf2b2e7093ac05fd55ac0b562d80778b1ae",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 571
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems), Markus Neis",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_Bad_PDF_dcd6221017.yar",
+      "bytes": 860,
+      "sha256": "d91be2b68dedad4019d3ca5abc90c383fd209d0f58419e23dd8192dc1f712abd"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "Office_OLE_DDEAUTO"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_dde_in_office_docs.yar",
+      "upstreamSha256": "60604379d35210374de6ddccc49e72d362f4c51db93382191c026ce1cb1bd27d",
+      "upstreamRange": {
+        "startByte": 989,
+        "endByte": 1404
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "NVISO Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_Office_OLE_DDEAUTO_d3ba9a3888.yar",
+      "bytes": 1671,
+      "sha256": "7551dbe901a471f9551fb9048e9550e9bd86e60bfd5e05aa707383fb3c097e9c"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "Office_OLE_DDE"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_dde_in_office_docs.yar",
+      "upstreamSha256": "60604379d35210374de6ddccc49e72d362f4c51db93382191c026ce1cb1bd27d",
+      "upstreamRange": {
+        "startByte": 1406,
+        "endByte": 1940
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "NVISO Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_Office_OLE_DDE_0b5f735efc.yar",
+      "bytes": 1790,
+      "sha256": "88ef6963d3728915c13c89b332a7f95fe5259a24e0e79f0bafff217fb9cb509a"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_Doc_WindowsInstaller_Call_Feb22_1"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_maldoc.yar",
+      "upstreamSha256": "7d01133da8d308d08386176948eb15a3225170d374490873517f73b5e39008b7",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 643
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Nils Kuhnert",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_Doc_WindowsInstaller_Call_Feb22_1_d9d10af650.yar",
+      "bytes": 900,
+      "sha256": "938ced6595fc3beb15dbe74d25ec837d407626dce401c4c8408a77ca5f2a4fee"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_Office_Dropper_Strings"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 625
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_Office_Dropper_Strings_21f1877aca.yar",
+      "bytes": 913,
+      "sha256": "0fca51eeda6100b05aa5d18c7a933c95f4a4d7b13c21f6e9ace0792b5051c410"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_EnableContent_String_Gen"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 627,
+        "endByte": 1406
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_EnableContent_String_Gen_305b8e082f.yar",
+      "bytes": 1067,
+      "sha256": "a4ce6ce8de126e86224b559315640f4f2e6183223af9f54780c37274e9fbb9f7"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_WordDoc_VBA_Macro_Strings"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 1408,
+        "endByte": 2226
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_WordDoc_VBA_Macro_Strings_28c1949d4d.yar",
+      "bytes": 1106,
+      "sha256": "4f33ce65c47b53de04e9ccb4456f76466fdddde4b67009b31d57ba0d6e1c9b6b"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_OfficeDoc_VBA_Base64Decode"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 2228,
+        "endByte": 2847
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_OfficeDoc_VBA_Base64Decode_4a408759fb.yar",
+      "bytes": 907,
+      "sha256": "249de6267ee858b6ecea397305df89247ff0a1dceee32c8edda224400e2ee748"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_VBA_FileSystem_Access"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 2849,
+        "endByte": 3565
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_VBA_FileSystem_Access_77f04bd11b.yar",
+      "bytes": 1004,
+      "sha256": "fc6b7b34b2fa84e32c9a1a9c78d309e1961c5b8e03ff16f77bbb79e2f3d2f62f"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_Excel_IQY_RemoteURI_Syntax"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 3567,
+        "endByte": 4126
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Nick Carr",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_Excel_IQY_RemoteURI_Syntax_64b8408ba5.yar",
+      "bytes": 826,
+      "sha256": "a478009b367912be9e7e3570d18c777660371e3208c74daa89626ba2df8ba3b1"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_Macro_Sheet_Obfuscated_Char"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_office_dropper.yar",
+      "upstreamSha256": "7a5318c3b39b25125b5b2bf4e72709e3ff7462c2bb16954869ea619e3027bd9d",
+      "upstreamRange": {
+        "startByte": 4128,
+        "endByte": 4968
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "DissectMalware",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_Macro_Sheet_Obfuscated_Char_aa87edaba6.yar",
+      "bytes": 1112,
+      "sha256": "76b7cb04524add4f0d8e456a1a305205a20f5a90f9bcc3c77baff30cbd605a9a"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "Malware_JS_powershell_obfuscated"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_javascript_powershell.yar",
+      "upstreamSha256": "eccdaa17aa3ae7a228387253ffb360d5e7c6629f393f75e902d492e8c8d677d0",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 597
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_Malware_JS_powershell_obfuscated_a6d41d714c.yar",
+      "bytes": 887,
+      "sha256": "2f3e9883e976b7b52263047b137775bf003818cb4d3dd634de44de57338ecb41"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "PS_AMSI_Bypass"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 43,
+        "endByte": 614
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_PS_AMSI_Bypass_f5174fa2a0.yar",
+      "bytes": 894,
+      "sha256": "ece1dce04bdff40f29365edce54612c0e2252d1999c0827b90a8a1a16214b590"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "JS_Suspicious_Obfuscation_Dropbox"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 616,
+        "endByte": 1213
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_JS_Suspicious_Obfuscation_Dropbox_c330e0c65a.yar",
+      "bytes": 920,
+      "sha256": "e7d99fb693440d944a6374576b6a4c7473ff92f5d08ffb9041fd8ca54771bec0"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "JS_Suspicious_MSHTA_Bypass"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 1215,
+        "endByte": 1824
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_JS_Suspicious_MSHTA_Bypass_c64c893856.yar",
+      "bytes": 932,
+      "sha256": "a5d8d4d55a8d4d2392cc7053a714b1cc861c260bf78a93e07ba51850caf09534"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "JavaScript_Run_Suspicious"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 1826,
+        "endByte": 2382
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_JavaScript_Run_Suspicious_da6c4c6447.yar",
+      "bytes": 879,
+      "sha256": "144675d58014b3634321fa274057d8ca26fd99edaec98e728e6ff5fa3e5fad5c"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "Certutil_Decode_OR_Download"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 2414,
+        "endByte": 3343
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_Certutil_Decode_OR_Download_0854f28e6e.yar",
+      "bytes": 1252,
+      "sha256": "81a034879d9d174e115f703e2f6ac008a561dea5a7b7f36fd6013556c08d00bb"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "Suspicious_JS_script_content"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 3345,
+        "endByte": 4154
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_Suspicious_JS_script_content_0f7cc25772.yar",
+      "bytes": 1132,
+      "sha256": "850773918ac0ca204c409a1df26e237e2f107c8ebed8da74363c1cee4dee2ad5"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "VBS_Obfuscated_Mal_Feb18_1"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar",
+      "upstreamSha256": "70d3ca75a18758daa25cf50367fbf1c5da15b2c6b7ba0ebd5d6261d71bae8160",
+      "upstreamRange": {
+        "startByte": 4826,
+        "endByte": 5888
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_VBS_Obfuscated_Mal_Feb18_1_0ad477f313.yar",
+      "bytes": 1385,
+      "sha256": "86f2e1fbcfe36b2b105d6227d44a642d858d468dd633b414c8a4b813cea810b8"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "gen_macro_ShellExecute_action"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_macro_ShellExecute_action.yar",
+      "upstreamSha256": "c1eba4861b25852040da78c6128358b3b3dc821c4e2b63b904752615262441d6",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1558
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "John Lambert @JohnLaTwC",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_gen_macro_ShellExecute_action_63a8f88f8b.yar",
+      "bytes": 1845,
+      "sha256": "dace238992bd8257665e1ff3006484146cbf4824b7be4fc4f7c462e2955889ef"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_Macro_StarOffice"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_macro_staroffice_suspicious.yar",
+      "upstreamSha256": "b7eab94e484c6bcc8775ad1f894272da67f5d330a147296f4ecdda137822f606",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1753
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "John Lambert @JohnLaTwC",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_Macro_StarOffice_9409f0b352.yar",
+      "bytes": 2042,
+      "sha256": "6f9e4e8f945d077c069abd33133fc1a36c489a573182bbf7fbd959d7fb5a99ea"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_LNK_lnkfileoverRFC"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_lnk_files.yar",
+      "upstreamSha256": "1ac2357774fe5bfaad5085e2383ae40348c1e860c846bde686696cbfca6cfbe2",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 774
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "@Grotezinfosec, modified by Florian Roth",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_LNK_lnkfileoverRFC_718184c1a1.yar",
+      "bytes": 1067,
+      "sha256": "1e7be654d9ea52b68cc0590b8e520e6e458933cedbfa74e55fe0a0efff7dd346"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_LNK_SuspiciousCommands"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_lnk_files.yar",
+      "upstreamSha256": "1ac2357774fe5bfaad5085e2383ae40348c1e860c846bde686696cbfca6cfbe2",
+      "upstreamRange": {
+        "startByte": 776,
+        "endByte": 1832
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_LNK_SuspiciousCommands_6a36e67720.yar",
+      "bytes": 1340,
+      "sha256": "fcf71e00f45fd6656388929cb608f5148aea6dc194eb39f9d55a97878c58aa1e"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_DOC_LNK_in_ZIP"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_lnk_files.yar",
+      "upstreamSha256": "1ac2357774fe5bfaad5085e2383ae40348c1e860c846bde686696cbfca6cfbe2",
+      "upstreamRange": {
+        "startByte": 1834,
+        "endByte": 2343
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_DOC_LNK_in_ZIP_cc38aec4e8.yar",
+      "bytes": 793,
+      "sha256": "fe24fa637961535d2eac113ecb853a01637ad35da5bcf9d18aa21b49a4ef4dd2"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_SVG_JS_Payload_Mar25"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_svg_js_phish_mar25.yar",
+      "upstreamSha256": "bb1cfa9b34f24dc6ae7b5273e294e68e6b893ea259862aeb75c71e63d16873d2",
+      "upstreamRange": {
+        "startByte": 2,
+        "endByte": 1666
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_SVG_JS_Payload_Mar25_32fafc2122.yar",
+      "bytes": 1940,
+      "sha256": "f01e1aebc67731c938da05d69d928db7a6b5f080ad283ee42960c7461377b951"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "MAL_CMD_Script_Obfuscated_Feb19_1"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_cmd_script_obfuscated.yar",
+      "upstreamSha256": "440a5886184dad7cf4159e5341ad4f1974c67c273ba0b6be84420a0a315e48ec",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 734
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_MAL_CMD_Script_Obfuscated_Feb19_1_979d6ab500.yar",
+      "bytes": 1024,
+      "sha256": "febda90db079ed76f5fb9e3d01eb455de4e7fb1e7b370bd39e924dec11156afa"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_CMD_Var_Expansion"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_susp_cmd_var_expansion.yar",
+      "upstreamSha256": "fe40c35efa29cbc7e47509b882b3395f8230fff3e8fcdf53e0641d116aa6b8d0",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 467
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_CMD_Var_Expansion_87c0750064.yar",
+      "bytes": 758,
+      "sha256": "e7198f5ecca7f5f009187a3f89226d73e16726032fafec45a98f9e898a48054d"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXPL_Office_TemplateInjection_Aug19"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/susp_office_template_injection.yar",
+      "upstreamSha256": "2b9e361b0de0e5f8bd2b019afdae91e1e050df259cf1374e7ab24e42a120d532",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 933
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXPL_Office_TemplateInjection_Aug19_6302d10f33.yar",
+      "bytes": 1210,
+      "sha256": "e38b76dacec422f2ad63716d7148a4130083018f6a1dd918760899d1dc29a0ed"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "rtf_cve2017_11882_ole"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_cve_2017_11882.yar",
+      "upstreamSha256": "56bf57e9b54e689bc82d2d8104e43ea0ef877d99d9b2af389650d2f60ddb5fd3",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 856
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "John Davison",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_rtf_cve2017_11882_ole_609ea07d09.yar",
+      "bytes": 1125,
+      "sha256": "92efaabd67ed8c3c70b15ff4c3d5bac2d3f50b8af322d95aa336e26ac61fe3ad"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "rtf_cve2017_11882"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_cve_2017_11882.yar",
+      "upstreamSha256": "56bf57e9b54e689bc82d2d8104e43ea0ef877d99d9b2af389650d2f60ddb5fd3",
+      "upstreamRange": {
+        "startByte": 897,
+        "endByte": 1843
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "John Davison",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_rtf_cve2017_11882_ac9ccaf31c.yar",
+      "bytes": 1215,
+      "sha256": "a88e39d88676c88c41b10a303b775ea070069e2f392d8d2a46027778454376fd"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "packager_cve2017_11882"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_cve_2017_11882.yar",
+      "upstreamSha256": "56bf57e9b54e689bc82d2d8104e43ea0ef877d99d9b2af389650d2f60ddb5fd3",
+      "upstreamRange": {
+        "startByte": 1845,
+        "endByte": 2467
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Rich Warren",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_packager_cve2017_11882_465eb114dd.yar",
+      "bytes": 890,
+      "sha256": "9c79775d458d8e60cd8b1e2342e9bcd3120afe63d90aa3efac8ae5829d9c62fc"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "CVE_2017_11882_RTF"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_cve_2017_11882.yar",
+      "upstreamSha256": "56bf57e9b54e689bc82d2d8104e43ea0ef877d99d9b2af389650d2f60ddb5fd3",
+      "upstreamRange": {
+        "startByte": 2469,
+        "endByte": 3568
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_CVE_2017_11882_RTF_fd3ce19cde.yar",
+      "bytes": 1386,
+      "sha256": "c39bea98d0e6775e09ac6dafe96b438a1c7c43b2cf4f8df695a2bdf1d3fd333c"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXP_potential_CVE_2017_11882"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_cve_2017_11882.yar",
+      "upstreamSha256": "56bf57e9b54e689bc82d2d8104e43ea0ef877d99d9b2af389650d2f60ddb5fd3",
+      "upstreamRange": {
+        "startByte": 3570,
+        "endByte": 4794
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "ReversingLabs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXP_potential_CVE_2017_11882_ab5a31603b.yar",
+      "bytes": 1494,
+      "sha256": "11dff21a10852de905cca69b7cfd209fd4e0360f0159bc257b12af46da76016c"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "rtf_CVE_2018_0802"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_cve_2018_0802.yar",
+      "upstreamSha256": "b0a38a185d5a47b759363512ff41b074c4f179fac5a81b793b9b7d3110e9c049",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 457
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Rich Warren",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_rtf_CVE_2018_0802_622f987578.yar",
+      "bytes": 724,
+      "sha256": "843d6991e907c5b66d3be6da05f740bd6a79488792d3cd0f24d2720011e2d6f8"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "malrtf_ole2link"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_rtf_ole2link.yar",
+      "upstreamSha256": "d92d30eca5e80aef72d4674904e185592c0e1ebf5d1db9fce3b118b1f3ccd441",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 797
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "@h3x2b <tracker _AT h3x.eu>",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_malrtf_ole2link_45667f3cdc.yar",
+      "bytes": 1079,
+      "sha256": "d88c267af90bc5f4485cc0934801154afabc774992a27c22dc1734b40646415d"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXPL_CVE_2021_40444_Document_Rels_XML"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/expl_cve_2021_40444.yar",
+      "upstreamSha256": "b0fa54eecabcec320a27d9187d0b701508116f5d9c981b42c2394f45bcdec67d",
+      "upstreamRange": {
+        "startByte": 101,
+        "endByte": 801
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Jeremy Brown / @alteredbytes",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXPL_CVE_2021_40444_Document_Rels_XML_de465e9207.yar",
+      "bytes": 1083,
+      "sha256": "d1c86410138cf486c56d9870ff31b35c2e515775481dda80b7ecef583ed63db3"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXPL_MAL_MalDoc_OBFUSCT_MHTML_Sep21_1"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/expl_cve_2021_40444.yar",
+      "upstreamSha256": "b0fa54eecabcec320a27d9187d0b701508116f5d9c981b42c2394f45bcdec67d",
+      "upstreamRange": {
+        "startByte": 803,
+        "endByte": 1469
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXPL_MAL_MalDoc_OBFUSCT_MHTML_Sep21_1_c4731e8516.yar",
+      "bytes": 1051,
+      "sha256": "e32865503d517ef7925400384466fe85a9853f2324606ce611859cd2df461c18"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXPL_XML_Encoded_CVE_2021_40444"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/expl_cve_2021_40444.yar",
+      "upstreamSha256": "b0fa54eecabcec320a27d9187d0b701508116f5d9c981b42c2394f45bcdec67d",
+      "upstreamRange": {
+        "startByte": 1472,
+        "endByte": 2517
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "James E.C, Proofpoint",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXPL_XML_Encoded_CVE_2021_40444_6b9dc86dbb.yar",
+      "bytes": 1421,
+      "sha256": "6437869cb85ead138a252ff144702048fde3f0577e1f85d3d6dc348eec7c0471"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_OBFUSC_Indiators_XML_OfficeDoc_Sep21_1"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/expl_cve_2021_40444.yar",
+      "upstreamSha256": "b0fa54eecabcec320a27d9187d0b701508116f5d9c981b42c2394f45bcdec67d",
+      "upstreamRange": {
+        "startByte": 2564,
+        "endByte": 3370
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_OBFUSC_Indiators_XML_OfficeDoc_Sep21_1_c1a595167b.yar",
+      "bytes": 1191,
+      "sha256": "6c8ca0b15cd1b3c9c08ddf0322ce7773d96e5f4f2cb04be7906a8288ce337179"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "SUSP_OBFUSC_Indiators_XML_OfficeDoc_Sep21_2"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/expl_cve_2021_40444.yar",
+      "upstreamSha256": "b0fa54eecabcec320a27d9187d0b701508116f5d9c981b42c2394f45bcdec67d",
+      "upstreamRange": {
+        "startByte": 3372,
+        "endByte": 3989
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_SUSP_OBFUSC_Indiators_XML_OfficeDoc_Sep21_2_aefbdf415e.yar",
+      "bytes": 1002,
+      "sha256": "2c1017de815616e7ad2e340f9a21b3c451a3835fa1b1058d879b705f383e5ed7"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXPL_CVE_2024_21413_Microsoft_Outlook_RCE_Feb24"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/expl_outlook_cve_2024_21413.yar",
+      "upstreamSha256": "a5590aa6c5047ec335bdd04639c5edbcc6c530a90798173ef24a3329ef98f786",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 989
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "X__Junior, Florian Roth",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXPL_CVE_2024_21413_Microsoft_Outlook_RCE_Feb24_b90de9c949.yar",
+      "bytes": 1274,
+      "sha256": "9dc20026e087e5d87593ca2f7b8c6bc35fb1629dcaa6ddc8908d2288c252fa5e"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "EXPL_RAR_Archive_with_Path_Traversal_Aug25"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/exploit_rar_archive_with_path_traversal_aug25.yar",
+      "upstreamSha256": "ee446887ffb2dfdb22bddc8f9d0469a6abc8675f7c853be426cde1a7da09a24f",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1295
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Arnim Rupp (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_EXPL_RAR_Archive_with_Path_Traversal_Aug25_0b616714fe.yar",
+      "bytes": 1603,
+      "sha256": "6ce58d1c2d009ea52a064493df981692f5350675dc8fc3f0d521f92c3505471e"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "Dridex_Trojan_XML"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/crime_dridex_xml.yar",
+      "upstreamSha256": "ee8711b5e8a719e7bfa7c2cd5f30fabbb1422c0b1ea0068593209156579b03c6",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 931
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems) @4nc4p",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_Dridex_Trojan_XML_05d0a69c27.yar",
+      "bytes": 1219,
+      "sha256": "40351e45ebca4ed338ddd735ceb56f5521e13d8d80b51e2c287be2f2a0caccf6"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "MAL_DOC_ZLoader_Oct20_1"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/crime_zloader_maldocs.yar",
+      "upstreamSha256": "52786bdb6c4b2c2a62a2d0d197e8d1bd698479eb142d49be926bdf723974fac0",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 917
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Florian Roth (Nextron Systems)",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_MAL_DOC_ZLoader_Oct20_1_f8c843d85b.yar",
+      "bytes": 1203,
+      "sha256": "fad27644b4ecf17a177f4197684fffce40ea0a18054cedf986c07852f56916c0"
+    },
+    {
+      "sourceId": "signaturebase",
+      "namespace": "signaturebase",
+      "ruleIds": [
+        "MAL_CoralWave_LenovoSPKVOL_RemcosMicDrop"
+      ],
+      "url": "https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/mal_coralwave_remcos_dropper.yar",
+      "upstreamSha256": "8a0509a581ddb3e4d0bc27a640228ef80ae7542f57756bb4c2a402ca842d6767",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1112
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "xstp",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "CoralWave loader (Remcos-associated)",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/signaturebase_MAL_CoralWave_LenovoSPKVOL_RemcosMicDrop_802c649832.yar",
+      "bytes": 1379,
+      "sha256": "668c310d365dcadf93075cd42a90aa0d2a13fb6da85dfd61626c04346ab0f628"
+    },
+    {
+      "sourceId": "embee",
+      "namespace": "embee",
+      "ruleIds": [
+        "win_xworm_bytestring"
+      ],
+      "url": "https://raw.githubusercontent.com/embee-research/Yara-detection-rules/ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4/Rules/win_xworm_bytestring_sep_2023.yar",
+      "upstreamSha256": "feba448eeef59ad80b8b8602aa55f7da4fc4e9bc90b9e10c5c3b7c3d63bf2459",
+      "upstreamRange": {
+        "startByte": 17,
+        "endByte": 598
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Matthew @ Embee_Research",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "XWorm",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/embee_win_xworm_bytestring_6da2901c69.yar",
+      "bytes": 900,
+      "sha256": "1196a68d585352423f3076a248754a5ccabb7bbe5cd1d6a2f304143d2d4093a5"
+    },
+    {
+      "sourceId": "embee",
+      "namespace": "embee",
+      "ruleIds": [
+        "win_xworm_simple_strings"
+      ],
+      "url": "https://raw.githubusercontent.com/embee-research/Yara-detection-rules/ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4/Rules/win_xworm_simple_strings_sep_2023.yar",
+      "upstreamSha256": "aa55b1c787e6bfd711ce89faf60779523ef4ebb5b8a88a025a3b13bf66ab69fa",
+      "upstreamRange": {
+        "startByte": 17,
+        "endByte": 655
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Matthew @ Embee_Research",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "XWorm",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/embee_win_xworm_simple_strings_76febdcfcb.yar",
+      "bytes": 961,
+      "sha256": "a344de30f9747a3957f6231dbd8b8690b6dbaece6bc68227ee94fcbed08e0fd6"
+    },
+    {
+      "sourceId": "embee",
+      "namespace": "embee",
+      "ruleIds": [
+        "win_agent_tesla_bytecodes_sep_2023"
+      ],
+      "url": "https://raw.githubusercontent.com/embee-research/Yara-detection-rules/ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4/Rules/win_agent_tesla_bytecodes_sep_2023.yar",
+      "upstreamSha256": "0129d242d91cdf8096c32d957851f2ed380ef910ee54f5f967d2cece493f0522",
+      "upstreamRange": {
+        "startByte": 18,
+        "endByte": 516
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Matthew @embee_research",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "AgentTesla",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/embee_win_agent_tesla_bytecodes_sep_2023_37f9678468.yar",
+      "bytes": 822,
+      "sha256": "eee44787307b8bc39df3d4f20c91407df08a14072a99870629acdf3970d6bfd7"
+    },
+    {
+      "sourceId": "embee",
+      "namespace": "embee",
+      "ruleIds": [
+        "win_remcos_rat_unpacked"
+      ],
+      "url": "https://raw.githubusercontent.com/embee-research/Yara-detection-rules/ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4/Rules/win_remcos_rat_unpacked_aug_2023.yar",
+      "upstreamSha256": "c066a342ec9efbec4dd318e3632b7f0bf35ecd1c3c13eb5d34739816dd6dc7da",
+      "upstreamRange": {
+        "startByte": 1,
+        "endByte": 818
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Matthew @ Embee_Research",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "Remcos",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/embee_win_remcos_rat_unpacked_b6a1a0f638.yar",
+      "bytes": 1123,
+      "sha256": "8c415bd41b1550f4f065c8cd1a814ea3278bcc8c608afee2777ac54b104f20ea"
+    },
+    {
+      "sourceId": "embee",
+      "namespace": "embee",
+      "ruleIds": [
+        "win_lumma_update_simple_strings_sep_2023"
+      ],
+      "url": "https://raw.githubusercontent.com/embee-research/Yara-detection-rules/ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4/Rules/win_lumma_updated_sep_2023.yar",
+      "upstreamSha256": "c76fe519be93b721ec2393578291508fd99311ddb909316cfb530eaf256dda6a",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 469
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "Matthew @ Embee_Research",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "Lumma",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/embee_win_lumma_update_simple_strings_sep_2023_df644cb4c8.yar",
+      "bytes": 768,
+      "sha256": "980ca98d973557360b6c8f4d635500c6ba328233bf2dcac553ba96d306a9e5ea"
+    },
+    {
+      "sourceId": "malgamy",
+      "namespace": "malgamy",
+      "ruleIds": [
+        "Windows_Trojan_Formbook"
+      ],
+      "url": "https://raw.githubusercontent.com/MalGamy/YARA_Rules/1f538fcd5fe6d8aeec6c8a8394a785b69872b7a7/formbook.yara",
+      "upstreamSha256": "a6d86937ff557787392bbf5d7244d17aa373f8cd4fb3ecbde8e8a2dbc36a255e",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1059
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "@malgamy12",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "FormBook",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/malgamy_Windows_Trojan_Formbook_f12fe1511b.yar",
+      "bytes": 1304,
+      "sha256": "e517912358a482f7818f608ecb9c1bcefa065217cea43c3452b3213616bb754e"
+    },
+    {
+      "sourceId": "malgamy",
+      "namespace": "malgamy",
+      "ruleIds": [
+        "Detect_lumma_stealer"
+      ],
+      "url": "https://raw.githubusercontent.com/MalGamy/YARA_Rules/1f538fcd5fe6d8aeec6c8a8394a785b69872b7a7/lumma.yara",
+      "upstreamSha256": "faec6d1dfe60974f150e63885bfd3b0818c5fd41745b18ad5d792556e9d3114f",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 896
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "@malgamy12",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "Lumma",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/malgamy_Detect_lumma_stealer_279ba04bbf.yar",
+      "bytes": 1138,
+      "sha256": "8151d67018e539ddcb0bf6ac825ff65f928f0272b6dccacdd2aa9f033d61e030"
+    },
+    {
+      "sourceId": "malgamy",
+      "namespace": "malgamy",
+      "ruleIds": [
+        "detect_Lumma_stealer"
+      ],
+      "url": "https://raw.githubusercontent.com/MalGamy/YARA_Rules/1f538fcd5fe6d8aeec6c8a8394a785b69872b7a7/lumma_stealer.yara",
+      "upstreamSha256": "4ad6081a28743dd2892e7ca6e41cbbdbe6638e5154010a289751d1bbfc7509bb",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1183
+      },
+      "transform": "standalone-v1",
+      "license": "DRL-1.1",
+      "author": "@malgamy12",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "Lumma",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/malgamy_detect_Lumma_stealer_aec30e0998.yar",
+      "bytes": 1433,
+      "sha256": "c508d721942f15bed96f8da7f0d9d839ce9d97f482b0bc096dd03b70c530dd95"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "AgentTesla"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/AgentTesla.rule",
+      "upstreamSha256": "95c98b7f4912a545d90eae14dfac4d1a2042b56ff4c464868d9303d51b8a2647",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1610
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": "AgentTesla",
+      "category": "family_research_signature",
+      "classification": "family_signature",
+      "confidenceBasis": "Published research signature; historical/unpacked variants; no positive specimen validation in this build",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_AgentTesla_301a5a9d24.yar",
+      "bytes": 1855,
+      "sha256": "4a622fdb52fc7dc9bf11914d972426404bc38eb6b46036601f33d2254555376b"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "Hex_Encoded_Powershell"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/Hex_Encoded_Powershell.rule",
+      "upstreamSha256": "8ed79ed303d7e51f4e90a0bb1d4a7c9d0b5458efa702767795b9bec4e9b6e749",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 847
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_Hex_Encoded_Powershell_af48923b37.yar",
+      "bytes": 1104,
+      "sha256": "beb6af5eadc972cab7816cf236b4c9ddc526f0526c0fb9aa38971d593673caeb"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "Excel_Hidden_Macro_Sheet"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/Excel_Hidden_Macro_Sheet.rule",
+      "upstreamSha256": "7e7c4a0dc4005adcc4ccc219d8675e043d779678b5bf577676dfb95fa5ce59b3",
+      "upstreamRange": {
+        "startByte": 95,
+        "endByte": 591
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_Excel_Hidden_Macro_Sheet_4cc39b16b5.yar",
+      "bytes": 850,
+      "sha256": "cf76e5cbdb9f659484beca08a4680498f8fd455795a5a425c01ec3a992c3f0fc"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "IQY_File_With_Pivot_Extension_URL"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/IQY_File_With_Pivot_Extension_URL.rule",
+      "upstreamSha256": "b084144f7b47f275bc6f9d7dadb4ca52f8b83c221f571fd9c60d4bac6a7a4284",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1035
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_IQY_File_With_Pivot_Extension_URL_47556d50a9.yar",
+      "bytes": 1303,
+      "sha256": "6400601a348f0c5a82d7f69d6b7a285eab5f25405f838c34dcc51a0f2d55e77b"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "IQY_File_With_Suspicious_URL"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/IQY_File_With_Suspicious_URL.rule",
+      "upstreamSha256": "ea48fccce826b60fa67d18324c35d197843776b32d38ea04bf36c8236fe43027",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 3370
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_IQY_File_With_Suspicious_URL_59c6ae7648.yar",
+      "bytes": 3633,
+      "sha256": "533861a8c8f81ef65af1139414820f2b9247558e32da5fb8ca8dabca1f471fef"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "MSIExec_Pivot"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/MSIExec_Pivot.rule",
+      "upstreamSha256": "894c4e9614bf9c4fb89d7ec9003ce3e97825d529a8a1d8ad585351de3665a8c9",
+      "upstreamRange": {
+        "startByte": 95,
+        "endByte": 575
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_MSIExec_Pivot_fd7a37b227.yar",
+      "bytes": 823,
+      "sha256": "f69a3b94b7b341835b85ccbb9051ecf6ff65faa5f3fe4ca8c866e662fabe5ec9"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "SC_Microsoft_Excel_Data_Connection"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/Microsoft_Excel_Data_Connection.rule",
+      "upstreamSha256": "71a58b84be1e162cd7133eec1d03921cded61905c57999ef3945da9b337c665f",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 631
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_SC_Microsoft_Excel_Data_Connection_324495457e.yar",
+      "bytes": 897,
+      "sha256": "a3b38e1dd0d7bf0252ecefa9db37311229c57f18ea470aacd64d650128a95f21"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "Microsoft_XLSX_with_Macrosheet"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/Microsoft_XLSX_with_Macrosheet.rule",
+      "upstreamSha256": "9717a4f140af349d89edd09943d0d41493f365556f52c3a12bd3f0ca2fc98f81",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 427
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_Microsoft_XLSX_with_Macrosheet_59b571dd01.yar",
+      "bytes": 692,
+      "sha256": "c7f7fd89e22d1a853dffb690516ed5a8a6d8fb9e3a82c3ecee0db688781c82c2"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "NTLM_Credential_Theft_via_PDF"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/NTLM_Credentials_Theft_via_PDF_Files.rule",
+      "upstreamSha256": "9b07024fcdf800e23e5c9bf0334d156ef26ec3e0bc2b59b929a7131bd800814d",
+      "upstreamRange": {
+        "startByte": 1223,
+        "endByte": 2449
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_NTLM_Credential_Theft_via_PDF_d5d490dbcd.yar",
+      "bytes": 2720,
+      "sha256": "a5cf4a631a4f19f8fd590750824a777475ab10d1542211851fc0ce3b638992b4"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "PDF_Document_with_Embedded_IQY_File"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/PDF_Document_with_Embedded_IQY_File.rule",
+      "upstreamSha256": "eda415da616d8ed2078cd821a39943c45f4e5909c3040a141d0776972e3d4fb7",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1443
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_PDF_Document_with_Embedded_IQY_File_e86900b7eb.yar",
+      "bytes": 1713,
+      "sha256": "45ca96dca3f0397a8619f3f8bc5492cf5c3e9f4e6185e9f8b23c356bd841bbb0"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "RTF_Byte_Nibble_Obfuscation_method1"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/RTF_Byte_Nibble_Obfuscation.rule",
+      "upstreamSha256": "1c3f789057c9f0ef502c7c7d974b1f4599b9472f6ebc0967e83ec25e1d5b93e1",
+      "upstreamRange": {
+        "startByte": 4319,
+        "endByte": 4973
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_RTF_Byte_Nibble_Obfuscation_method1_64d3d651f1.yar",
+      "bytes": 5235,
+      "sha256": "2840d0abae76c3049cd52109b84c3824f60bf4512dfe05e479be9af0881a5cb8"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "RTF_Byte_Nibble_Obfuscation_method2"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/RTF_Byte_Nibble_Obfuscation.rule",
+      "upstreamSha256": "1c3f789057c9f0ef502c7c7d974b1f4599b9472f6ebc0967e83ec25e1d5b93e1",
+      "upstreamRange": {
+        "startByte": 4975,
+        "endByte": 5210
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_RTF_Byte_Nibble_Obfuscation_method2_f343d5f708.yar",
+      "bytes": 4816,
+      "sha256": "ad4782acbfb040074107b52ecf2c210dd8bd5619e8665ec41a7cdb83b47ce67c"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "Symbolic_Link_Files_DLL_Reference_Suspicious_Characteristics"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/Symbolic_Link_Files_DLL_Reference_Suspicious_Characteristics.rule",
+      "upstreamSha256": "5f5d8a81ef4e7e0e29acd54101d4857a789bc42af56f95cec13a0fadda1cefa5",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1642
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_Symbolic_Link_Files_DLL_Reference_Suspicious_Characteristics_e98b324286.yar",
+      "bytes": 1937,
+      "sha256": "a0e67b0d0fe71565cc1c946dbfc8335d29993a975152c0175d9d73489ed27018"
+    },
+    {
+      "sourceId": "inquest",
+      "namespace": "inquest",
+      "ruleIds": [
+        "Symbolic_Link_Files_Macros_File_Characteristic"
+      ],
+      "url": "https://raw.githubusercontent.com/InQuest/yara-rules/922e6a8a24027152935b1a1ec8f07912a57dbf2b/Symbolic_Link_Files_Macros_File_Characteristic.rule",
+      "upstreamSha256": "5cf33be1e29ffc2086f298647f788ed8aeadab6f543d4bce44b7d0e519d2ca96",
+      "upstreamRange": {
+        "startByte": 0,
+        "endByte": 1487
+      },
+      "transform": "standalone-v1",
+      "license": "MIT",
+      "author": "InQuest Labs",
+      "confidence": "medium",
+      "severity": "medium",
+      "family": null,
+      "category": "document_script_hunting",
+      "classification": "structural",
+      "confidenceBasis": "Published structural/hunting rule; possible benign use and no confirmed exploitation",
+      "path": "data/yara/bundles/reviewed_1795792172681_ae020907/inquest_Symbolic_Link_Files_Macros_File_Characteristic_7f002e3f7b.yar",
+      "bytes": 1768,
+      "sha256": "e16cdf9154ce7726538e55dffe6619ce5662ee7bf6173ccc6023ff294dabc6e3"
+    }
+  ],
+  "cveMap": {
+    "path": "data/yara/bundles/reviewed_1795792172681_ae020907/cve_map.json",
+    "bytes": 233,
+    "sha256": "c91a38900deec0ef0bc4255224e942e28e18cdaa10d5581cf44c5da73813a724"
+  },
+  "policy": {
+    "noMatchMeansSafe": false,
+    "extensionBasedFamilyAttribution": false,
+    "structuralRulesAreMalicious": false,
+    "cveResult": "Reviewed rule associations only; exploitation is never confirmed by YARA alone",
+    "coverage": "Reviewed local MIT/DRL family and document/script subset; detailed source coverage and exclusions in discovery report. Generic and unvalidated family rules are hunting-only."
+  },
+  "discoveryReport": {
+    "path": "data/yara/bundles/reviewed_1795792172681_ae020907/discovery_report.json",
+    "bytes": 72178,
+    "sha256": "4a5c6517118a16c1b8a03a115086576a61f6ec047fd4f7c64d8cf1f04787f07a"
+  },
+  "previousBundleVersion": "reviewed_1795791813933_85f43ab2"
+}

@@ -1,0 +1,23 @@
+// Source: https://raw.githubusercontent.com/Neo23x0/signature-base/fffcaa4d3931d791a2553f01457966144418a316/yara/gen_mal_scripts.yar
+// License: DRL-1.1; author: Florian Roth (Nextron Systems)
+// Transformation: standalone extraction; original rule body and preamble retained.
+
+/* Various rules - see the references */
+
+
+rule JS_Suspicious_MSHTA_Bypass {
+   meta:
+      description = "Detects MSHTA Bypass"
+      license = "Detection Rule License 1.1 https://github.com/Neo23x0/signature-base/blob/master/LICENSE"
+      author = "Florian Roth (Nextron Systems)"
+      reference = "https://twitter.com/ItsReallyNick/status/887705105239343104"
+      date = "2017-07-19"
+      score = 70
+      id = "b2ddca78-c19a-5bb6-a1c9-4413e637ab1d"
+   strings:
+      $s1 = "mshtml,RunHTMLApplication" ascii
+      $s2 = "new ActiveXObject(\"WScript.Shell\").Run(" ascii
+      $s3 = "/c start mshta j" ascii nocase
+   condition:
+      2 of them
+}

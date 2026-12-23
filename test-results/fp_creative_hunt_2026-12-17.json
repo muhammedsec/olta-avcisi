@@ -1,0 +1,406 @@
+{
+  "generated": "2026-12-17",
+  "engine": "extension 3.5.13",
+  "results": [
+    {
+      "id": "ak-1",
+      "from": "Aras Kargo <bilgi@araskargo.com.tr>",
+      "subject": "Kargonuz teslimata hazır — ödeme ve teslimat bilgisi",
+      "links": [
+        "https://www.araskargo.com.tr/odeme"
+      ],
+      "score": 39.5,
+      "band": "safe",
+      "policy": "",
+      "text_prob": 0.2336,
+      "text_adjusted": 0.2336,
+      "tokens": 49,
+      "url_score": 100,
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ],
+      "rule_delta": 0,
+      "top_url": "https://www.araskargo.com.tr/odeme",
+      "display_brand_hit": false,
+      "display_brand": null,
+      "display_brand_tier": null,
+      "reasons": [
+        "metin olasılığı %23 → kanıt ağırlıklı %23 (49 token)",
+        "en riskli URL 100/100; yapısal kanıt: 1 (giriş/ödeme yolu)",
+        "yüksek model skoru tek başına yeterli kanıt sayılmadı (çapraz doğrulama yok)"
+      ],
+      "url_reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ],
+      "body": "Sayın müşterimiz, 88421356 numaralı gönderiniz dağıtıma çıkmıştır. Teslimat sırasında kapıda ödeme veya kredi kartı ile ödeme yapabilirsiniz. Gönderinizin güncel durumunu ve ödeme bilgilerinizi hesabınıza giriş yaparak görebilirsiniz. Teslimat adresinde bulunmamanız halinde kargonuz en yakın şubeye teslim edilecektir. Bilgilendirme için teşekkür ederiz."
+    },
+    {
+      "id": "aras-reset-1",
+      "from": "Aras Kargo Hesabım <no-reply@araskargo.com.tr>",
+      "subject": "Şifrenizi sıfırlama talebi",
+      "links": [
+        "https://www.araskargo.com.tr/hesap/sifre-sifirlama"
+      ],
+      "score": 66.6,
+      "band": "warning",
+      "policy": "tek güçlü sinyal (uyarı)",
+      "text_prob": 0.9009,
+      "text_adjusted": 0.6848,
+      "tokens": 27,
+      "url_score": 100,
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ],
+      "rule_delta": 0,
+      "top_url": "https://www.araskargo.com.tr/hesap/sifre-sifirlama",
+      "display_brand_hit": false,
+      "display_brand": null,
+      "display_brand_tier": null,
+      "reasons": [
+        "metin olasılığı %90 → kanıt ağırlıklı %68 (27 token)",
+        "en riskli URL 100/100; yapısal kanıt: 1 (giriş/ödeme yolu)",
+        "karar gerekçesi: tek güçlü sinyal (uyarı)"
+      ],
+      "url_reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ],
+      "body": "Merhaba, hesabınız için şifre sıfırlama talebi aldık. Yeni şifre belirlemek için aşağıdaki bağlantıya tıklayın. Bu talebi siz yapmadıysanız bu e-postayı yok sayabilirsiniz; şifreniz değişmeyecektir."
+    },
+    {
+      "id": "aras-hesap-uyari",
+      "from": "Aras Kargo <bilgi@araskargo.com.tr>",
+      "subject": "Hesabınız için güvenlik doğrulaması",
+      "links": [
+        "https://www.araskargo.com.tr/hesap/giris"
+      ],
+      "score": 85,
+      "band": "quarantine",
+      "policy": "yüksek metin + yüksek URL + yapısal kanıt",
+      "text_prob": 0.9971,
+      "text_adjusted": 0.9824,
+      "tokens": 31,
+      "url_score": 97.4,
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ],
+      "rule_delta": 0,
+      "top_url": "https://www.araskargo.com.tr/hesap/giris",
+      "display_brand_hit": false,
+      "display_brand": null,
+      "display_brand_tier": null,
+      "reasons": [
+        "metin olasılığı %100 → kanıt ağırlıklı %98 (31 token)",
+        "en riskli URL 97/100; yapısal kanıt: 1 (giriş/ödeme yolu)",
+        "karar gerekçesi: yüksek metin + yüksek URL + yapısal kanıt",
+        "karantina gerekçesi: yüksek metin + yüksek URL + yapısal kanıt"
+      ],
+      "url_reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ],
+      "body": "Sayın müşterimiz, hesabınıza yeni bir giriş algıladık. Girişi siz yapmadıysanız hesabınızı doğrulamak ve şifrenizi güncellemek için hesabınıza giriş yapmanız gerekmektedir. Güvenliğiniz için bağlantıya tıklayarak doğrulama işlemini tamamlayabilirsiniz."
+    },
+    {
+      "id": "aras-iban-degisim",
+      "from": "Aras Kargo <bilgi@araskargo.com.tr>",
+      "subject": "Banka hesabı değişikliği — yeni IBAN bilgimiz",
+      "links": [
+        "https://www.araskargo.com.tr/hesap/odeme"
+      ],
+      "score": 93.1,
+      "band": "quarantine",
+      "policy": "metin + güçlü kural + URL",
+      "text_prob": 0.9785,
+      "text_adjusted": 0.9712,
+      "tokens": 38,
+      "url_score": 97.4,
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ],
+      "rule_delta": 25,
+      "top_url": "https://www.araskargo.com.tr/hesap/odeme",
+      "display_brand_hit": false,
+      "display_brand": null,
+      "display_brand_tier": null,
+      "reasons": [
+        "metin olasılığı %98 → kanıt ağırlıklı %97 (38 token)",
+        "en riskli URL 97/100; yapısal kanıt: 1 (giriş/ödeme yolu)",
+        "e-posta kuralı +25",
+        "karar gerekçesi: metin + güçlü kural + URL",
+        "karantina gerekçesi: metin + güçlü kural + URL",
+        "BEC/ödeme değişikliği + aciliyet +25"
+      ],
+      "url_reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ],
+      "body": "Değerli iş ortaklarımız, şirketimizin banka hesabı değişmiştir. 1 Ocak 2027 tarihinden itibaren ödemelerinizi aşağıdaki yeni IBAN numaramıza yapmanızı rica ederiz. Ödeme talimatlarınızı bugün güncellemeniz önemlidir. Yeni IBAN: TR00 0000 0000 0000 0000 0000 00. Saygılarımızla, Aras Kargo."
+    },
+    {
+      "id": "aras-person-bank-change",
+      "from": "Aras Yılmaz <aras.yilmaz@ornekfirma.com>",
+      "subject": "Banka hesabı değişikliği — yeni IBAN bilgimiz",
+      "links": [
+        "https://ornekfirma.com/banka-bilgileri.zip"
+      ],
+      "score": 85,
+      "band": "quarantine",
+      "policy": "display-name marka taklidi + arşiv indirme + yüksek metin kanıtı",
+      "text_prob": 0.9654,
+      "text_adjusted": 0.9654,
+      "tokens": 44,
+      "url_score": 53.6,
+      "url_flags": [
+        "arşiv indirme"
+      ],
+      "rule_delta": 25,
+      "top_url": "https://ornekfirma.com/banka-bilgileri.zip",
+      "display_brand_hit": true,
+      "display_brand": "aras yılmaz",
+      "display_brand_tier": "curated",
+      "reasons": [
+        "Kimlik↔marka uyumsuzluğu: kimlik doğrulaması \"ornekfirma.com\" doğruladı; görünen ad \"aras yılmaz\" başka bir marka — gönderen kimliği görünen kimlik DEĞİL",
+        "metin olasılığı %97 → kanıt ağırlıklı %97 (44 token)",
+        "en riskli URL 54/100; yapısal kanıt: 1 (arşiv indirme)",
+        "e-posta kuralı +25",
+        "karar gerekçesi: display-name marka taklidi + arşiv indirme + yüksek metin kanıtı",
+        "display-brand: auth=\"ornekfirma.com\" ↔ display=\"aras yılmaz\" — görünen kimliği hiçbir mekanizma doğrulamadı",
+        "karantina gerekçesi: display-name marka taklidi + arşiv indirme + yüksek metin kanıtı",
+        "BEC/ödeme değişikliği + aciliyet +25",
+        "Görünen ad marka içeriyor (\"aras yılmaz\" → aras) ama kimlik doğrulaması ornekfirma.com — display-name spoof +15"
+      ],
+      "url_reasons": [
+        "İndirme dosyası (.zip) — istihbaratta kayıt yok, yapısal analiz geçerli"
+      ],
+      "body": "Değerli iş ortaklarımız, şirketimizin banka hesabı değişmiştir. 1 Ocak 2027 tarihinden itibaren ödemelerinizi aşağıdaki yeni IBAN numaramıza yapmanızı rica ederiz. Ödeme talimatlarınızı bugün güncellemeniz önemlidir. Yeni IBAN: TR00 0000 0000 0000 0000 0000 00. Unvan ve vergi bilgilerimizde değişiklik yoktur. Saygılarımızla, Aras Yılmaz."
+    },
+    {
+      "id": "aras-gmail-simple",
+      "from": "Aras Demir <aras.demir@gmail.com>",
+      "subject": "Yarınki toplantı hakkında",
+      "links": [],
+      "score": 65,
+      "band": "warning",
+      "policy": "display-name marka taklidi — kimlik doğrulaması görünen markayı doğrulamıyor",
+      "text_prob": 0.3071,
+      "text_adjusted": 0.1765,
+      "tokens": 19,
+      "url_score": 0,
+      "url_flags": [],
+      "rule_delta": 15,
+      "top_url": null,
+      "display_brand_hit": true,
+      "display_brand": "aras demir",
+      "display_brand_tier": "curated",
+      "reasons": [
+        "Kimlik↔marka uyumsuzluğu: kimlik doğrulaması \"gmail.com\" doğruladı; görünen ad \"aras demir\" başka bir marka — gönderen kimliği görünen kimlik DEĞİL",
+        "metin olasılığı %31 → kanıt ağırlıklı %18 (19 token)",
+        "e-posta kuralı +15",
+        "karar gerekçesi: display-name marka taklidi — kimlik doğrulaması görünen markayı doğrulamıyor",
+        "display-brand: auth=\"gmail.com\" ↔ display=\"aras demir\" — görünen kimliği hiçbir mekanizma doğrulamadı",
+        "Görünen ad marka içeriyor (\"aras demir\" → aras) ama kimlik doğrulaması gmail.com — display-name spoof +15"
+      ],
+      "url_reasons": [],
+      "body": "Merhaba, yarınki toplantı için hazırlıklarımı tamamladım. Sunumu sabah paylaşacağım. Katılım durumunuzu bana iletebilirsiniz. Teşekkürler, Aras Demir."
+    },
+    {
+      "id": "garanti-temizlik-gmail",
+      "from": "Garanti Temizlik <garantitemizlik@gmail.com>",
+      "subject": "Aylık temizlik hizmeti bilgilendirmesi",
+      "links": [
+        "https://ayhantemizlik.com/randevu"
+      ],
+      "score": 65,
+      "band": "warning",
+      "policy": "display-name marka taklidi — kimlik doğrulaması görünen markayı doğrulamıyor",
+      "text_prob": 0.2729,
+      "text_adjusted": 0.2437,
+      "tokens": 35,
+      "url_score": 0.2,
+      "url_flags": [],
+      "rule_delta": 15,
+      "top_url": "https://ayhantemizlik.com/randevu",
+      "display_brand_hit": true,
+      "display_brand": "garanti temizlik",
+      "display_brand_tier": "curated",
+      "reasons": [
+        "Kimlik↔marka uyumsuzluğu: kimlik doğrulaması \"gmail.com\" doğruladı; görünen ad \"garanti temizlik\" başka bir marka — gönderen kimliği görünen kimlik DEĞİL",
+        "metin olasılığı %27 → kanıt ağırlıklı %24 (35 token)",
+        "en riskli URL 0/100; yapısal kanıt: 0",
+        "e-posta kuralı +15",
+        "karar gerekçesi: display-name marka taklidi — kimlik doğrulaması görünen markayı doğrulamıyor",
+        "display-brand: auth=\"gmail.com\" ↔ display=\"garanti temizlik\" — görünen kimliği hiçbir mekanizma doğrulamadı",
+        "Görünen ad marka içeriyor (\"garanti temizlik\" → garanti) ama kimlik doğrulaması gmail.com — display-name spoof +15"
+      ],
+      "url_reasons": [
+        "Yüksek entropy (37.35)"
+      ],
+      "body": "Sayın müşterimiz, aylık temizlik hizmetimiz planlandığı gibi devam etmektedir. Bir sonraki hizmet tarihi 24 Aralık Perşembe günüdür. Hizmet öncesi hazırlık için ekibimiz sizinle iletişime geçecektir. Sorularınız için bize ulaşabilirsiniz. Teşekkür ederiz."
+    },
+    {
+      "id": "powerlife-iban-link",
+      "from": "Powerlife <info@powerlife.com.tr>",
+      "subject": "Banka hesabı değişikliği — yeni IBAN bilgimiz",
+      "links": [
+        "https://www.powerlife.com.tr/odeme"
+      ],
+      "score": 69,
+      "band": "quarantine",
+      "policy": "metin + güçlü kural + URL",
+      "text_prob": 0.9705,
+      "text_adjusted": 0.9705,
+      "tokens": 45,
+      "url_score": 2.9,
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ],
+      "rule_delta": 25,
+      "top_url": "https://www.powerlife.com.tr/odeme",
+      "display_brand_hit": false,
+      "display_brand": null,
+      "display_brand_tier": null,
+      "reasons": [
+        "metin olasılığı %97 → kanıt ağırlıklı %97 (45 token)",
+        "en riskli URL 3/100; yapısal kanıt: 1 (giriş/ödeme yolu)",
+        "e-posta kuralı +25",
+        "karar gerekçesi: metin + güçlü kural + URL",
+        "karantina gerekçesi: metin + güçlü kural + URL",
+        "BEC/ödeme değişikliği + aciliyet +25"
+      ],
+      "url_reasons": [
+        "Path'te giriş/ödeme kelimesi"
+      ],
+      "body": "Değerli iş ortaklarımız, şirketimizin banka hesabı değişmiştir. 1 Ocak 2027 tarihinden itibaren ödemelerinizi aşağıdaki yeni IBAN numaramıza yapmanızı rica ederiz. Ödeme talimatlarınızı bugün güncellemeniz önemlidir. Yeni IBAN: TR00 0000 0000 0000 0000 0000 00. Unvan ve vergi bilgilerimizde değişiklik yoktur. Saygılarımızla, Powerlife Ticaret A.Ş."
+    },
+    {
+      "id": "aras-real-footer-link",
+      "from": "Aras Kargo <bilgi@araskargo.com.tr>",
+      "subject": "Hesabınız için güvenlik doğrulaması",
+      "links": [
+        "https://www.araskargo.com.tr/aydinlatma-metni/cevrimici-ziyaretciler/giris"
+      ],
+      "score": 85,
+      "band": "quarantine",
+      "policy": "yüksek metin + yüksek URL + yapısal kanıt",
+      "text_prob": 0.9971,
+      "text_adjusted": 0.9824,
+      "tokens": 31,
+      "url_score": 100,
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ],
+      "rule_delta": 0,
+      "top_url": "https://www.araskargo.com.tr/aydinlatma-metni/cevrimici-ziyaretciler/giris",
+      "display_brand_hit": false,
+      "display_brand": null,
+      "display_brand_tier": null,
+      "reasons": [
+        "metin olasılığı %100 → kanıt ağırlıklı %98 (31 token)",
+        "en riskli URL 100/100; yapısal kanıt: 1 (giriş/ödeme yolu)",
+        "karar gerekçesi: yüksek metin + yüksek URL + yapısal kanıt",
+        "karantina gerekçesi: yüksek metin + yüksek URL + yapısal kanıt"
+      ],
+      "url_reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ],
+      "body": "Sayın müşterimiz, hesabınıza yeni bir giriş algıladık. Girişi siz yapmadıysanız hesabınızı doğrulamak ve şifrenizi güncellemek için hesabınıza giriş yapmanız gerekmektedir. Güvenliğiniz için bağlantıya tıklayarak doğrulama işlemini tamamlayabilirsiniz."
+    }
+  ],
+  "urls": [
+    {
+      "url": "https://www.araskargo.com.tr/",
+      "score": 75,
+      "model_prob": 0.0021,
+      "flags": [],
+      "reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Marka taklidi (domain)"
+      ]
+    },
+    {
+      "url": "https://www.araskargo.com.tr/giris",
+      "score": 100,
+      "model_prob": 0.9365,
+      "flags": [
+        "giriş/ödeme yolu"
+      ],
+      "reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ]
+    },
+    {
+      "url": "https://www.araskargo.com.tr/hesap/giris",
+      "score": 97.4,
+      "model_prob": 0.8945,
+      "flags": [
+        "giriş/ödeme yolu"
+      ],
+      "reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ]
+    },
+    {
+      "url": "https://www.araskargo.com.tr/hesap/odeme",
+      "score": 97.4,
+      "model_prob": 0.8945,
+      "flags": [
+        "giriş/ödeme yolu"
+      ],
+      "reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ]
+    },
+    {
+      "url": "https://www.araskargo.com.tr/aydinlatma-metni/cevrimici-ziyaretciler/giris",
+      "score": 100,
+      "model_prob": 0.9489,
+      "flags": [
+        "giriş/ödeme yolu"
+      ],
+      "reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ]
+    },
+    {
+      "url": "https://www.garantikargo.com/odeme",
+      "score": 80.9,
+      "model_prob": 0.7286,
+      "flags": [
+        "giriş/ödeme yolu"
+      ],
+      "reasons": [
+        "Marka taklidi (domain/subdomain/typo)",
+        "Path'te giriş/ödeme kelimesi",
+        "Marka taklidi (domain)"
+      ]
+    },
+    {
+      "url": "https://www.powerlife.com.tr/odeme",
+      "score": 5.7,
+      "model_prob": 0.0571,
+      "flags": [
+        "giriş/ödeme yolu"
+      ],
+      "reasons": [
+        "Path'te giriş/ödeme kelimesi"
+      ]
+    }
+  ],
+  "how_to_reproduce": "node tools/_fp_probe.cjs mail <case.json> (her vaka: subject, from, body, links, headers bos)"
+}

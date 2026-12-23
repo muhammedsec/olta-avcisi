@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>OltaAvcısı — Ayarlar</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div>
+      <h1>OltaAvcısı — Ayarlar</h1>
+      <p class="muted">Analiz cihazda çalışır; kullanıcı kurulum yapmaz. Google bağlantısı yalnız gelişmiş tarama/karantina içindir.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Gelişmiş Gmail bağlantısı (opsiyonel)</h2>
+      <div class="kv"><span>Durum</span><b id="auth-state">—</b></div>
+      <div class="kv"><span>Hesap</span><b id="auth-email">—</b></div>
+      <div class="kv"><span>Mod</span><b id="auth-mode">—</b></div>
+      <div class="kv"><span>Redirect URI</span><b id="redirect-uri">—</b></div>
+      <div class="inline">
+        <button id="login-google">Google ile giriş</button>
+        <button id="login-demo" class="secondary">Demo oturum</button>
+        <button id="logout" class="danger hidden">Çıkış</button>
+      </div>
+      <p class="muted small" id="auth-hint"></p>
+      <label for="web-client-id">Brave/Arc için Web OAuth Client ID (opsiyonel)</label>
+      <input id="web-client-id" type="text" placeholder="...apps.googleusercontent.com" spellcheck="false">
+      <div class="inline">
+        <button id="save-web-client" class="secondary">Kaydet</button>
+        <span id="web-client-status" class="muted small"></span>
+      </div>
+      <p class="muted small">Chrome'da <code>getAuthToken</code> çalışır; Brave/Arc'da <b>Web application</b> client + redirect <code>https://&lt;extension-id&gt;.chromiumapp.org/</code> gerekir.</p>
+    </section>
+
+    <section class="card">
+      <h2>Hash istihbaratı (opsiyonel)</h2>
+      <label for="mb-auth-key">abuse.ch Auth-Key (MalwareBazaar / ThreatFox)</label>
+      <input id="mb-auth-key" type="password" placeholder="abuse.ch hesabından alınan anahtar" spellcheck="false" autocomplete="off">
+      <div class="inline">
+        <button id="save-mb-key" class="secondary">Kaydet</button>
+        <span id="mb-key-status" class="muted small"></span>
+      </div>
+      <p class="muted small">Anahtar yalnızca bu cihazda saklanır; pakete gömülmez. Boşsa MB/ThreatFox sorguları atlanır; Cymru, URL ve yerel analiz çalışmaya devam eder.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tarama</h2>
+      <label class="check"><input id="auto-scan" type="checkbox"> Arka planda periyodik tara</label>
+      <div class="grid">
+        <div>
+          <label for="scan-minutes">Sıklık (dakika)</label>
+          <input id="scan-minutes" type="number" min="5" max="240" step="5">
+        </div>
+        <div>
+          <label for="scan-max">Mailler (en fazla)</label>
+          <input id="scan-max" type="number" min="1" max="50" step="1">
+        </div>
+      </div>
+      <label for="scan-query">Gmail arama sorgusu</label>
+      <input id="scan-query" type="text" spellcheck="false" placeholder="is:unread in:inbox">
+<label class="check"><input id="auto-quarantine" type="checkbox"> Taramada şüphelileri yalnız etiketle (gelen kutusunda bırakır; popup'tan onayla, sonra çıkar)</label>
+      <label class="check"><input id="auto-fetch-link" type="checkbox"> Dosya bağlantılı maillerde en riskli linkin içeriğini otomatik indir (statik analiz; dosya yürütülmez)</label>
+      <p class="muted small">Otomatik karantina yalnızca <b>80+</b> skorlu mailleri <code>OltaAvcısı/Karantina</code> etiketine taşır.</p>
+    </section>
+
+    <section class="card">
+      <h2>URL Analyzer (tüm sitelerde)</h2>
+      <label class="check"><input id="url-enabled" type="checkbox"> Sayfalarda otomatik site riski rozeti göster</label>
+      <p class="muted small" id="url-hint">Kapalıyken yalnız manuel "Bu sayfayı analiz et" çalışır. Açınca http(s) sitelerde küçük bir rozet görünür; sayfa içeriği cihazdan çıkmaz.</p>
+    </section>
+
+    <section class="card">
+      <h2>Marka Kapsamı</h2>
+      <label class="check"><input id="tmview-live" type="checkbox"> <b>Canlı marka sicili doğrulaması</b> (TMview/TÜRKPATENT)</label>
+      <p class="muted small" id="tmview-hint">Kapalı (varsayılan): analiz %100 cihazda — 550.000 marka token'lık yerel sicil yeterli. Açık: yerel listede bulunmayan görünen-ad kelimeleri resmi marka siciline <b>sadece tek kelime olarak</b> sorulur (mail adresi/gövde/konu asla gönderilmez); tescil teyit edilirse kimlik uyumsuzluğu güçlenir. Açıldığında tmdn.org izni istenir.</p>
+    </section>
+
+    <section class="card">
+      <h2>Canlı test kaydı</h2>
+      <label class="check"><input id="test-record" type="checkbox"> Analiz sonuçlarını bu cihazda kaydet (canlı saha testi için)</label>
+      <div class="inline">
+        <button id="test-export" class="secondary">JSON indir</button>
+        <button id="test-clear" class="secondary">Temizle</button>
+        <span id="test-count" class="muted small"></span>
+      </div>
+      <p class="muted small">Kayıtlar yalnızca bu cihazda tutulur; hiçbir yere gönderilmez. Test bitince JSON'u indirip analiz için kullanabilirsin.</p>
+    </section>
+
+    <section class="card">
+      <h2>Motor</h2>
+      <div class="kv"><span>E-posta modeli</span><b id="mail-model">—</b></div>
+      <div class="kv"><span>URL modeli</span><b id="url-model">—</b></div>
+      <div class="kv"><span>Yükleme</span><b id="load-ms">—</b></div>
+      <p class="muted small">Bantlar: &lt;65 güvenli · 65–79 uyarı · ≥80 karantina. Karantina için en az iki bağımsız kanıt gerekir.</p>
+    </section>
+
+    <div class="savebar">
+      <button id="save-btn">Kaydet</button>
+      <span id="save-status" class="muted"></span>
+    </div>
+  </main>
+
+  <script src="lib/util.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

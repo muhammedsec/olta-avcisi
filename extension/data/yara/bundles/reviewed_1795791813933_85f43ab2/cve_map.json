@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "mappings": {},
+  "policy": "No generic CVE inference. Add a rule-specific association only after reviewing evidence and pinned CISA KEV or cvelistV5 metadata; an association never confirms exploitation."
+}

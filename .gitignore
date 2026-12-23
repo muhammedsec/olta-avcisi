@@ -1,0 +1,25 @@
+# Build / test artıkları
+dist/*.zip
+dist/.backup/
+tools/node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# Gizli değerler
+.env
+*.pem
+oauth_token.json
+
+# Test korpusu örnekleri (paylaşılan repoda tutulmaz)
+tools/security_corpus/samples/*.bin
+
+# Yerel gizli dosyalar
+*.secret
+
+# Ham üçüncü taraf e-posta arşivleri ve türetilmiş eğitim verileri (telif/PII/boyut)
+tools/eval/_raw/
+tools/eval/corpus/
+training/data/
+node_modules/
+
