@@ -52,6 +52,12 @@ Eklenti paketini GitHub Releases sayfasından indirin:
 
 Yeni sürüm çıktığında Releases sayfasından yeni zip dosyasını indirip çıkarın; `chrome://extensions` sayfasında Olta Avcısı kartındaki **Yenile** düğmesine tıklayın veya eklentiyi kaldırıp yeni `extension` klasörünü aynı adımlarla yeniden yükleyin.
 
+
+## Model künyesi
+
+- [Model eğitim ve kalibrasyon künyesi](docs/MODEL_PROVENANCE.md)
+- Kanıt betikleri ve logları: 	raining/provenance/
+
 ## Proje yapısı
 
 ```
@@ -87,5 +93,6 @@ python final.py results.jsonl
 ## Gizlilik ve güvenlik
 
 - E-posta gövdesi, başlıkları, bağlantıları ve ek baytları hiçbir sunucuya gönderilmez.
+- Otomatik bağlantı indirme varsayılan olarak kapalıdır; kullanıcı açmadıkça mail açılışında üçüncü tarafa istek atılmaz.
 - Eklenti hiçbir dosyayı çalıştırmaz, render etmez veya otomatik açmaz.
 - Ham araştırma korpusları, test kimlik bilgileri ve gönderim kayıtları bu depoya dahil edilmez.

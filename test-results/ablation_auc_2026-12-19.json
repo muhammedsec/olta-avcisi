@@ -1,0 +1,56 @@
+{
+  "all_real_700": {
+    "n_all": 700,
+    "n_decided": 684,
+    "pos": 390,
+    "neg": 294,
+    "score_text_only": 0.9972,
+    "score_text_url": 0.9988,
+    "score_text_url_rule": 0.9989,
+    "system_score": 0.9991
+  },
+  "dev": {
+    "n_all": 387,
+    "n_decided": 378,
+    "pos": 233,
+    "neg": 145,
+    "score_text_only": 1.0,
+    "score_text_url": 0.9999,
+    "score_text_url_rule": 0.9999,
+    "system_score": 0.9999
+  },
+  "val": {
+    "n_all": 313,
+    "n_decided": 306,
+    "pos": 157,
+    "neg": 149,
+    "score_text_only": 0.9939,
+    "score_text_url": 0.9968,
+    "score_text_url_rule": 0.9966,
+    "system_score": 0.9971
+  },
+  "val_bootstrap95_ci": {
+    "score_text_only": [
+      0.9831,
+      0.9997
+    ],
+    "score_text_url": [
+      0.993,
+      0.9994
+    ],
+    "score_text_url_rule": [
+      0.9927,
+      0.9993
+    ],
+    "system_score": [
+      0.9937,
+      0.9994
+    ]
+  },
+  "definitions": {
+    "score_text_only": "60 * text_adjusted (text_prob)",
+    "score_text_url": "60*text_adjusted + 30*(url_score/100)*urlFactor (0 flag .50, 1 flag .85, 2+ flags 1.00)",
+    "score_text_url_rule": "previous + 10*min(max(rule_delta,0),25)/25",
+    "system_score": "production score including gates/floors/suppression"
+  }
+}

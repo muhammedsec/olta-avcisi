@@ -1,0 +1,79 @@
+{
+  "parsed": 2063,
+  "parseErr": 94,
+  "folderSkip": 6,
+  "category": {
+    "total_safe": 143,
+    "score_60_64_9": 38,
+    "score_50_59_9": 70,
+    "score_lt50": 35,
+    "short_body_tokens_lt40": 49,
+    "short_body_high_raw_text": 5,
+    "long_body_text_low_lt_0_60": 15,
+    "long_body_text_mid_0_60_0_70": 33,
+    "long_body_high_text_no_corroboration": 46,
+    "long_body_high_text_with_url_high_no_gate": 0,
+    "rule_negative_list_pattern": 5,
+    "no_links": 12,
+    "has_flags": 3,
+    "db_hit": 87
+  },
+  "yearBands": {
+    "2015": {
+      "parsed": 293,
+      "safe": 10,
+      "warning": 152,
+      "quarantine": 128,
+      "insufficient": 3
+    },
+    "2016": {
+      "parsed": 442,
+      "safe": 42,
+      "warning": 190,
+      "quarantine": 206,
+      "insufficient": 4
+    },
+    "2017": {
+      "parsed": 310,
+      "safe": 13,
+      "warning": 139,
+      "quarantine": 152,
+      "insufficient": 6
+    },
+    "2018": {
+      "parsed": 284,
+      "safe": 22,
+      "warning": 97,
+      "quarantine": 161,
+      "insufficient": 4
+    },
+    "2019": {
+      "parsed": 238,
+      "safe": 13,
+      "warning": 51,
+      "quarantine": 170,
+      "insufficient": 4
+    },
+    "2020": {
+      "parsed": 153,
+      "safe": 10,
+      "warning": 37,
+      "quarantine": 104,
+      "insufficient": 2
+    },
+    "2021": {
+      "parsed": 100,
+      "safe": 8,
+      "warning": 25,
+      "quarantine": 66,
+      "insufficient": 1
+    },
+    "2022": {
+      "parsed": 243,
+      "safe": 25,
+      "warning": 72,
+      "quarantine": 141,
+      "insufficient": 5
+    }
+  }
+}

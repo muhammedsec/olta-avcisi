@@ -15,16 +15,21 @@
   const timeoutValue = (ms, value) => sleep(ms).then(() => value);
 
   function isPrivateHost(host) {
-    const h = String(host || "").toLowerCase().replace(/^\[|\]$/g, "");
-    if (!h || h === "localhost" || h.endsWith(".localhost") || h.endsWith(".local") ||
+    let h = String(host || "").toLowerCase().replace(/^\[|\]$/g, "");
+    if (!h) return true;
+    if (h === "localhost" || h.endsWith(".localhost") || h.endsWith(".local") ||
         h === "metadata.google.internal" || h === "metadata") return true;
+    let m = h.match(/^::ffff:(\d{1,3}(?:\.\d{1,3}){3})$/);
+    if (m) h = m[1];
     const ip = h.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
     if (ip) {
       const a = +ip[1], b = +ip[2];
-      if (a === 10 || a === 127 || a === 0 || a === 169 && b === 254 ||
-          a === 172 && b >= 16 && b <= 31 || a === 192 && b === 168) return true;
+      if (a === 0 || a === 10 || a === 127 || (a === 169 && b === 254) ||
+          (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) ||
+          (a === 100 && b >= 64 && b <= 127) || a >= 224) return true;
     }
-    if (h === "::1" || h.startsWith("fc") || h.startsWith("fd") || h.startsWith("fe80")) return true;
+    if (h === "::" || h === "::1" || h === "0:0:0:0:0:0:0:1") return true;
+    if (/^f[cd][0-9a-f]{0,2}:/.test(h) || /^fe[89ab][0-9a-f]?:/.test(h)) return true;
     return false;
   }
 
@@ -60,12 +65,27 @@
     const timer = nativeSignal ? null : setTimeout(() => controller.abort("timeout"), timeout);
     const started = Date.now();
     try {
-      const res = await fetch(u.href, {
-        signal: nativeSignal || controller.signal, redirect: "follow", credentials: "omit",
-        referrerPolicy: "no-referrer", cache: "no-store",
-        headers: { Accept: "*/*" }
-      });
-      const final = new URL(res.url || u.href);
+      let current = u;
+      let res = null;
+      for (let hop = 0; hop <= 3; hop++) {
+        res = await fetch(current.href, {
+          signal: nativeSignal || controller.signal, redirect: "manual", credentials: "omit",
+          referrerPolicy: "no-referrer", cache: "no-store",
+          headers: { Accept: "*/*" }
+        });
+        const here = new URL(res.url || current.href);
+        if (isPrivateHost(here.hostname)) throw new Error("redirect özel/yerel adrese gitti");
+        if ([301, 302, 303, 307, 308].includes(res.status)) {
+          const loc = res.headers.get("location");
+          if (!loc) throw new Error("redirect konumu yok");
+          current = safeUrl(new URL(loc, current.href).href);
+          continue;
+        }
+        break;
+      }
+      if (!res) throw new Error("istek yapılamadı");
+      if ([301, 302, 303, 307, 308].includes(res.status)) throw new Error("çok fazla yönlendirme");
+      const final = new URL(res.url || current.href);
       if (isPrivateHost(final.hostname)) throw new Error("redirect özel/yerel adrese gitti");
       if (!res.ok) return { status: "http_" + res.status, http: res.status, final_url: final.href,
         content_type: res.headers.get("content-type") || "", elapsed_ms: Date.now() - started };

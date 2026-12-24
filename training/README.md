@@ -99,7 +99,7 @@ URL modeli üç yolla yeniden eğitildi ve held-out **Nazario 2025** URL probund
 
 | Model | Eğitim verisi | Probe URL AUC |
 |---|---|---|
-| **Üretim 3.5.2** | bilinmiyor (path-zengin olduğu anlaşılıyor) | 0.870 (PSL'siz) / 0.825 (PSL) |
+| **Üretim 3.5.14** | v4.1 veri seti (bkz. docs/MODEL_PROVENANCE.md) | 0.870 (PSL'siz) / 0.825 (PSL) |
 | domain-only | phishing.army (60k) + popular + SA-ham | 0.905 (PSL'siz) / 0.875 (PSL) |
 | temporal | + Nazario 2023-2024 URL'leri | 0.489 (ters korelasyon; https önyargısı) |
 | PSL-parite yeniden eğitim (`url_trees_psl.json`, 71 ağaç) | `features_psl.jsonl` | **0.906 (PSL)** |

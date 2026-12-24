@@ -1,0 +1,26 @@
+{
+  "nazario_2015_2022": {
+    "files": 8,
+    "messages": 2163,
+    "parsed": 2063,
+    "bands": {
+      "quarantine": 1128,
+      "warning": 763,
+      "safe": 143,
+      "insufficient": 29
+    },
+    "error": 94
+  },
+  "cw_message_corpus": {
+    "files": 1555,
+    "parsed": 1553,
+    "bands": {
+      "warning": 622,
+      "safe": 669,
+      "quarantine": 30,
+      "insufficient": 232
+    },
+    "error": 2,
+    "defanged": 1505
+  }
+}

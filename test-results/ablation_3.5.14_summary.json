@@ -1,0 +1,174 @@
+{
+  "Tam sistem (3.5.14)": {
+    "real_all": {
+      "n": 700,
+      "decided": 680,
+      "pos": 386,
+      "neg": 294,
+      "qP": 1.0,
+      "qR": 0.7073,
+      "qF1": 0.8285,
+      "qFPR": 0.0,
+      "wR": 0.9093,
+      "wFPR": 0.0034,
+      "AUC_decided": 0.9982,
+      "AUC_all700": 0.9948,
+      "bands": {
+        "quarantine": 273,
+        "warning": 79,
+        "safe": 328,
+        "insufficient": 20
+      }
+    },
+    "val": {
+      "n": 313,
+      "decided": 304,
+      "pos": 155,
+      "neg": 149,
+      "qP": 1.0,
+      "qR": 0.6839,
+      "qF1": 0.8123,
+      "qFPR": 0.0,
+      "wR": 0.8903,
+      "wFPR": 0.0067,
+      "AUC_decided": 0.9957,
+      "AUC_all700": 0.9867,
+      "bands": {
+        "quarantine": 106,
+        "warning": 33,
+        "safe": 165,
+        "insufficient": 9
+      }
+    },
+    "rows": 1050
+  },
+  "URL kanalı kapalı (--nourl)": {
+    "real_all": {
+      "n": 700,
+      "decided": 667,
+      "pos": 373,
+      "neg": 294,
+      "qP": 0,
+      "qR": 0.0,
+      "qF1": 0,
+      "qFPR": 0.0,
+      "wR": 0.5201,
+      "wFPR": 0.0034,
+      "AUC_decided": 0.9948,
+      "AUC_all700": 0.9941,
+      "bands": {
+        "quarantine": 0,
+        "warning": 195,
+        "safe": 472,
+        "insufficient": 33
+      }
+    },
+    "val": {
+      "n": 313,
+      "decided": 296,
+      "pos": 147,
+      "neg": 149,
+      "qP": 0,
+      "qR": 0.0,
+      "qF1": 0,
+      "qFPR": 0.0,
+      "wR": 0.5442,
+      "wFPR": 0.0067,
+      "AUC_decided": 0.9912,
+      "AUC_all700": 0.9882,
+      "bands": {
+        "quarantine": 0,
+        "warning": 81,
+        "safe": 215,
+        "insufficient": 17
+      }
+    },
+    "rows": 1050
+  },
+  "Kural kanalı kapalı (--norule)": {
+    "real_all": {
+      "n": 700,
+      "decided": 676,
+      "pos": 382,
+      "neg": 294,
+      "qP": 1.0,
+      "qR": 0.7094,
+      "qF1": 0.83,
+      "qFPR": 0.0,
+      "wR": 0.8901,
+      "wFPR": 0.0034,
+      "AUC_decided": 0.9978,
+      "AUC_all700": 0.9917,
+      "bands": {
+        "quarantine": 271,
+        "warning": 70,
+        "safe": 335,
+        "insufficient": 24
+      }
+    },
+    "val": {
+      "n": 313,
+      "decided": 301,
+      "pos": 152,
+      "neg": 149,
+      "qP": 1.0,
+      "qR": 0.6974,
+      "qF1": 0.8217,
+      "qFPR": 0.0,
+      "wR": 0.8684,
+      "wFPR": 0.0067,
+      "AUC_decided": 0.9953,
+      "AUC_all700": 0.98,
+      "bands": {
+        "quarantine": 106,
+        "warning": 27,
+        "safe": 168,
+        "insufficient": 12
+      }
+    },
+    "rows": 1050
+  },
+  "Aux model kapalı (--noaux)": {
+    "real_all": {
+      "n": 700,
+      "decided": 676,
+      "pos": 382,
+      "neg": 294,
+      "qP": 1.0,
+      "qR": 0.5602,
+      "qF1": 0.7181,
+      "qFPR": 0.0,
+      "wR": 0.7618,
+      "wFPR": 0.0034,
+      "AUC_decided": 0.9946,
+      "AUC_all700": 0.9935,
+      "bands": {
+        "quarantine": 214,
+        "warning": 78,
+        "safe": 384,
+        "insufficient": 24
+      }
+    },
+    "val": {
+      "n": 313,
+      "decided": 302,
+      "pos": 153,
+      "neg": 149,
+      "qP": 1.0,
+      "qR": 0.549,
+      "qF1": 0.7089,
+      "qFPR": 0.0,
+      "wR": 0.7582,
+      "wFPR": 0.0067,
+      "AUC_decided": 0.9917,
+      "AUC_all700": 0.989,
+      "bands": {
+        "quarantine": 84,
+        "warning": 33,
+        "safe": 185,
+        "insufficient": 11
+      }
+    },
+    "rows": 1050
+  }
+}

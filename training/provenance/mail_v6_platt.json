@@ -1,0 +1,83 @@
+{
+ "model": "LinearSVC+Platt",
+ "threshold": 0.5540328349260111,
+ "threshold_rule": "recall@FPR<=1%",
+ "val": {
+  "n": 1693,
+  "pos_rate": 0.2983,
+  "roc_auc": 0.9968,
+  "pr_auc": 0.9938,
+  "recall_at_fpr1": 0.9545,
+  "thr_at_fpr1": 0.554,
+  "fpr_at_recall95": 0.0059,
+  "brier": 0.0151,
+  "ece": 0.0095,
+  "@thr": {
+   "precision": 0.9797,
+   "recall": 0.9545,
+   "fpr": 0.0084,
+   "f1": 0.9669,
+   "tp": 482,
+   "tn": 1178,
+   "fp": 10,
+   "fn": 23
+  }
+ },
+ "test": {
+  "n": 1632,
+  "pos_rate": 0.2904,
+  "roc_auc": 0.9974,
+  "pr_auc": 0.9942,
+  "recall_at_fpr1": 0.9346,
+  "thr_at_fpr1": 0.7412,
+  "fpr_at_recall95": 0.0112,
+  "brier": 0.0168,
+  "ece": 0.013,
+  "@thr": {
+   "precision": 0.9723,
+   "recall": 0.962,
+   "fpr": 0.0112,
+   "f1": 0.9671,
+   "tp": 456,
+   "tn": 1145,
+   "fp": 13,
+   "fn": 18
+  }
+ },
+ "test_calibrated": {
+  "brier": 0.0168,
+  "ece": 0.013
+ },
+ "latency_ms": {
+  "p50": 0.573,
+  "p95": 1.351
+ },
+ "external": {
+  "uci_holdout": {
+   "n": 248,
+   "pos_rate": 0.3992,
+   "roc_auc": 0.978,
+   "pr_auc": 0.97,
+   "recall_at_fpr1": 0.7172,
+   "thr_at_fpr1": 0.9271,
+   "fpr_at_recall95": 0.1611,
+   "brier": 0.0592,
+   "ece": 0.0349,
+   "@thr": {
+    "precision": 0.9263,
+    "recall": 0.8889,
+    "fpr": 0.047,
+    "f1": 0.9072,
+    "tp": 88,
+    "tn": 142,
+    "fp": 7,
+    "fn": 11
+   }
+  }
+ },
+ "reference_3fold": {
+  "test_pr_auc": 0.9933,
+  "test_recall": 0.9578,
+  "test_fpr": 0.0112
+ }
+}

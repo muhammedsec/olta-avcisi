@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-19",
+  "version_note": "Kaynak kod guncel; manifest/dist paketi hala 3.5.14 (paket ve PDF senkronu bekliyor).",
+  "scoring_change": {
+    "short_body_removed": true,
+    "removed": [
+      "SHRINK_K/shrink (k=40)",
+      "strongShort",
+      "shortHigh",
+      "shortCorroborated",
+      "tokens>=40 longTextRule kosulu"
+    ],
+    "text_weight": "textAdj = pText (govde uzunlugu skor girdisi degil)",
+    "added": "Metin-tek uyari esigi, ruleDelta<=-15 iken 0.95 (negatif kural baglami)",
+    "test_fixture_update": "pipeline_headers_test.js mesru LinkedIn ornegi alici kaynakli Gmail API basliklarini modelliyor"
+  },
+  "eval_1050": {
+    "bands_total": {
+      "quarantine": 455,
+      "warning": 124,
+      "safe": 455,
+      "insufficient": 16
+    },
+    "tracks": {
+      "real_phish": {
+        "n": 400,
+        "quarantine": 285,
+        "warning": 84,
+        "safe": 21,
+        "insufficient": 10
+      },
+      "real_ham": {
+        "n": 300,
+        "quarantine": 0,
+        "warning": 1,
+        "safe": 293,
+        "insufficient": 6
+      },
+      "synth_realistic": {
+        "n": 150,
+        "quarantine": 129,
+        "warning": 20,
+        "safe": 1,
+        "insufficient": 0
+      },
+      "synth_crude": {
+        "n": 100,
+        "quarantine": 41,
+        "warning": 19,
+        "safe": 40,
+        "insufficient": 0
+      },
+      "synth_legit": {
+        "n": 100,
+        "quarantine": 0,
+        "warning": 0,
+        "safe": 100,
+        "insufficient": 0
+      }
+    },
+    "real_decided": {
+      "n": 684,
+      "pos": 390,
+      "neg": 294,
+      "quarantine_P": 1.0,
+      "quarantine_R": 0.7308,
+      "quarantine_F1": 0.8444,
+      "quarantine_FPR": 0.0,
+      "warning_plus_R": 0.9462,
+      "warning_plus_FPR": 0.0034,
+      "accuracy": 0.9678
+    },
+    "real_dev": {
+      "n": 378,
+      "accuracy": 0.9762,
+      "quarantine_R": 0.7511,
+      "warning_plus_R": 0.9614,
+      "quarantine_FPR": 0.0,
+      "warning_plus_FPR": 0.0
+    },
+    "real_val": {
+      "n": 306,
+      "accuracy": 0.9575,
+      "quarantine_R": 0.7006,
+      "warning_plus_R": 0.9236,
+      "quarantine_FPR": 0.0,
+      "warning_plus_FPR": 0.0067
+    },
+    "real_score_hist": {
+      "real_phish": {
+        "0-20": 0,
+        "20-40": 5,
+        "40-60": 27,
+        "60-65": 16,
+        "65-80": 86,
+        "80-100": 266,
+        "mean": 77.0,
+        "median": 80.0
+      },
+      "real_ham": {
+        "0-20": 186,
+        "20-40": 106,
+        "40-60": 7,
+        "60-65": 1,
+        "65-80": 0,
+        "80-100": 0,
+        "mean": 19.3,
+        "median": 18.4
+      }
+    }
+  },
+  "unseen_nazario_2015_2022": {
+    "messages": 2163,
+    "parsed": 2063,
+    "parse_error": 94,
+    "folder_skipped": 6,
+    "bands": {
+      "quarantine": 1128,
+      "warning": 763,
+      "safe": 143,
+      "insufficient": 29
+    },
+    "decided": 2034,
+    "warning_plus_R": 0.9297,
+    "quarantine_R": 0.5546,
+    "safe_FN_rate": 0.0703,
+    "score_hist": {
+      "0-20": 0,
+      "20-40": 4,
+      "40-60": 148,
+      "60-65": 122,
+      "65-80": 744,
+      "80-100": 1016
+    },
+    "score_quantiles": {
+      "p10": 61.6,
+      "p25": 68.3,
+      "p50": 79.9,
+      "p75": 80.0,
+      "p90": 85.0,
+      "mean": 75.1
+    }
+  },
+  "cw_l_message_corpus": {
+    "files": 1555,
+    "parsed": 1553,
+    "warning": 622,
+    "safe": 669,
+    "quarantine": 30,
+    "insufficient": 232,
+    "error": 2,
+    "defanged": 1505,
+    "note": "etiketsiz karisik set; dogruluk metri degil"
+  },
+  "fuzz_400": {
+    "warning": 35,
+    "quarantine": 0,
+    "warning_rate": 0.0875,
+    "clean": 365
+  },
+  "security_suites": {
+    "passed": 19,
+    "total": 19
+  },
+  "real_legit_3": {
+    "all_safe": true,
+    "scores": [
+      58.6,
+      35.8,
+      60.3
+    ]
+  },
+  "bulk_10137": {
+    "files_found": 10137,
+    "processed": 10137,
+    "errors": 0,
+    "safe": 8665,
+    "warning": 672,
+    "quarantine": 645,
+    "insufficient": 155,
+    "warning_plus": 1317,
+    "warning_plus_pct": 12.99,
+    "score_p50": 32.2,
+    "score_p90": 71.2,
+    "score_p95": 80.0,
+    "score_max": 99.7
+  },
+  "memorization_review": {
+    "file": "test-results/memorization_review_2026-12-19.json",
+    "val_exact_dup_to_dev": 0,
+    "unseen_exact_dup_to_dev": 5,
+    "val_nn_cos_ge_0_80": 9,
+    "val_n": 313,
+    "unseen_nn_cos_ge_0_80": 20,
+    "unseen_n": 2063,
+    "dev_fused_auc": 1.0,
+    "val_fused_auc": 0.99285,
+    "base_dev_auc": 0.99005,
+    "base_val_auc": 0.98136,
+    "aux_dev_auc": 1.0,
+    "aux_val_auc": 0.99583,
+    "aux_cv5_auc_mean": 0.999,
+    "aux_cv5_auc_std": 0.0008,
+    "aux_train_acc": 1.0,
+    "aux_val_acc": 0.9744,
+    "aux_cv5_acc": 0.9819,
+    "unseen_fused_pos_ge_0_7": 1933,
+    "synth_legit_template_cos_ge_0_70": 14,
+    "verdict": "Zararli phishing ezberi yok; aux modelinde hafif overfit (train 1.000 vs val .974) ama CV/val difference kucuk. synth_legit 14/100 sablon ailesiyle yakin."
+  }
+}

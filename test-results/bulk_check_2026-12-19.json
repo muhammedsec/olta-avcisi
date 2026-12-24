@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-19",
+  "source": "Downloads/**/*.eml (local aggregate only)",
+  "files_found": 10137,
+  "processed": 10137,
+  "errors": 0,
+  "total_bytes": 48349582,
+  "elapsed_s": 504.3,
+  "bands": {
+    "safe": 8665,
+    "warning": 672,
+    "quarantine": 645,
+    "insufficient": 155
+  },
+  "warning_or_quarantine": 1317,
+  "warning_or_quarantine_pct": 12.99,
+  "score_p50": 32.2,
+  "score_p90": 71.2,
+  "score_p95": 80,
+  "score_max": 99.7
+}

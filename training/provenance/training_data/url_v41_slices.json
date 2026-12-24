@@ -1,0 +1,501 @@
+{
+ "model": "LightGBM",
+ "thr": 0.6111111111111112,
+ "by_source": {
+  "usom": {
+   "n": 69100,
+   "pos": 69100,
+   "recall": 0.9993,
+   "fpr": null
+  },
+  "global-popular": {
+   "n": 31824,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0002
+  },
+  "labeled-dataset": {
+   "n": 17312,
+   "pos": 2353,
+   "recall": 0.7726,
+   "fpr": 0.035,
+   "pr_auc": 0.8512
+  },
+  "hardneg-paths": {
+   "n": 13581,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0023
+  },
+  "sgb": {
+   "n": 1841,
+   "pos": 1841,
+   "recall": 0.9419,
+   "fpr": null
+  },
+  "hardneg-http": {
+   "n": 1054,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0
+  },
+  "hardneg-tracking": {
+   "n": 591,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0
+  },
+  "tranco-tr": {
+   "n": 457,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0
+  },
+  "typosquat-synth": {
+   "n": 260,
+   "pos": 260,
+   "recall": 0.8154,
+   "fpr": null
+  },
+  "tr-legit": {
+   "n": 196,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0612
+  },
+  "popular-paths": {
+   "n": 150,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0267
+  },
+  "tr-trusted-paths": {
+   "n": 75,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0
+  },
+  "openphish": {
+   "n": 63,
+   "pos": 63,
+   "recall": 0.7302,
+   "fpr": null
+  },
+  "openphish-local": {
+   "n": 36,
+   "pos": 36,
+   "recall": 0.4444,
+   "fpr": null
+  },
+  "tr-brands": {
+   "n": 11,
+   "pos": 0,
+   "recall": null,
+   "fpr": 0.0
+  }
+ },
+ "fp_top": [
+  {
+   "url": "http://xn--80ag4abjdei4b.xn--p1ai",
+   "p": 1.0,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://umr5023.univ-lyon1.fr",
+   "p": 0.9998066325050758,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://cress-umr1153.fr",
+   "p": 0.9998066325050758,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://fundaciongifet.wordpress.com",
+   "p": 0.9997454499172712,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es",
+   "p": 0.9997454499172712,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://philtbsociety.wordpress.com",
+   "p": 0.9997454499172712,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://jozacpublishers.com",
+   "p": 0.9994490358126722,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://framespa.univ-tlse2.fr",
+   "p": 0.9994490358126722,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://sabotanyblog.wordpress.com",
+   "p": 0.9989545216936748,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://cmadeubi.wordpress.com",
+   "p": 0.9989545216936748,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://communityaid.org",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://magniish.ru",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://alaskaoncology.com",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://ikp-stuttgart.de",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://21csi.wordpress.com",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.clairvoyant-technology.com",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://internationalcinemaeducation.wordpress.com",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.education.rajasthan.gov.in",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.ens-louis-lumiere.fr",
+   "p": 0.998821835318759,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://kba-grafitec.cz",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://virchowbiotech.com",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://prevenciaad.sk",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://mnetnologia.wordpress.com",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://complex-matter.unistra.fr",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.bodylinehospitals.com",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://laequina.com",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://armadaspasy.cz",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://surfacetreat.cz",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.surgimedhospital.com",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://glazunovcons.ru",
+   "p": 0.9983520599250937,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://libryansk.ru",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://metrology.az",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://kcl1994.co.kr",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://bactriacc.org",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://updateinstitute.com",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://www.venator-solutions.com",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://curie.fr/unite/u900",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://unifag.com.br",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://zke-kiel.de",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://lepantofoundation.org",
+   "p": 0.9962753384428049,
+   "source": "labeled-dataset"
+  }
+ ],
+ "fn_top": [
+  {
+   "url": "https://menming.cc/",
+   "p": 0.0002016535591853196,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://lrobl.com/",
+   "p": 0.0002016535591853196,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://sweeply.at/",
+   "p": 0.000250689395838556,
+   "source": "openphish"
+  },
+  {
+   "url": "https://muyiai.com/",
+   "p": 0.00035106196243637,
+   "source": "openphish-local"
+  },
+  {
+   "url": "https://dissas.click/",
+   "p": 0.00035106196243637,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://www.rryyr.net",
+   "p": 0.0007557309597783189,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://overagamecanstrengthen.com/",
+   "p": 0.0007557309597783189,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://mybussa.co.za/wp-login.php",
+   "p": 0.0007557309597783189,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://www.nozomicoach.com/",
+   "p": 0.0007557309597783189,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://hubinva.com/",
+   "p": 0.0007557309597783189,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://aeonverify.com/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://hfbweuibfinmonline.com/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://telegramguard.com/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://steamcomunmitty.com/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://fisdas.click/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://netempresapj.info/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://santandrapp.info/",
+   "p": 0.0009885764499121266,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://www.forthex.top/",
+   "p": 0.0009885764499121266,
+   "source": "openphish"
+  },
+  {
+   "url": "https://l.ead.me/amzjpmduihsues",
+   "p": 0.00099601593625498,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://brasilarcelormittal.com.br/",
+   "p": 0.00099601593625498,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://queroserprime.com.br/",
+   "p": 0.00202020202020202,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://lynpenslimited.com/",
+   "p": 0.00202020202020202,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://soulofcriminals.com/",
+   "p": 0.00202020202020202,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "http://strikeverify.com/",
+   "p": 0.00202020202020202,
+   "source": "openphish"
+  },
+  {
+   "url": "https://echoprint.co.za/",
+   "p": 0.00202020202020202,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://www.wealthguaranteed.org/",
+   "p": 0.00202020202020202,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bfqvgh",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bfvsam",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bfjwca",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bffatf",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://www.centralvendasclaro.com.br/",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://houseoflights.co.za/",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bgfnaz",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bfekvt",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://l.ead.me/bfzefh",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://rainbowcommunication.com.bd/",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://milliyetonline.com.tr/giris",
+   "p": 0.002125,
+   "source": "typosquat-synth"
+  },
+  {
+   "url": "https://milliyetonline.com.tr/hesap",
+   "p": 0.002125,
+   "source": "typosquat-synth"
+  },
+  {
+   "url": "http://www.ales.nysa.pl/media/ppq/",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  },
+  {
+   "url": "https://www.saunamode.com",
+   "p": 0.002125,
+   "source": "labeled-dataset"
+  }
+ ]
+}

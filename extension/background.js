@@ -33,7 +33,7 @@ const DEFAULTS = {
   autoQuarantine: false,
   autoQuarantineMode: "label",   // F-05: otomatik mod yalnız ETİKETLER; INBOX çıkarma = kullanıcı onaylı
   autoMoveSpam: false,           // 3.5.13: otomatik taşıma kaldırıldı; yüksek riskte banner yönlendirme gösterir
-  autoFetchLinkContent: true,    // Dosya uzantılı en riskli linkin içeriğini otomatik indir (statik analiz; yürütülmez)
+  autoFetchLinkContent: false,   // Varsayılan KAPALI: mail açılışında üçüncü tarafa otomatik istek atılmaz; kullanıcı açarsa indirilir (statik analiz; yürütülmez)
   testRecord: false,             // Canlı test kaydı: analiz sonuçlarını cihazda biriktir (varsayılan kapalı)
   tmviewLive: false,             // canlı marka sicili (TMview) — VARSAYILAN KAPALI: tamamen-lokal iddiası korunur
 };

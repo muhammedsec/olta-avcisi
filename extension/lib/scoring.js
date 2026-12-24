@@ -1,6 +1,6 @@
 // lib/scoring.js — Kanıt-ağırlıklı puanlama (domain allowlist/blocklist YOK)
 // İlkeler:
-//  1) Kısa metinde model güveni prior'a doğru küçültülür (shrinkage).
+//  1) Gövde uzunluğu (token sayısı) skor girdisi DEĞİLDİR: kısa ve uzun metin aynı ağırlıkla değerlendirilir.
 //  2) URL skoru yalnız yapısal kanıt sayısıyla ağırlıklandırılır (uzunluk/derinlik tek başına kanıt değil).
 //  3) Karantina için en az İKİ bağımsız kanıt ailesi gerekir (metin + URL veya istihbarat).
 //  4) İstihbarat kaydı (SGB/OpenPhish) tek başına kanıttır; domain listeleri karar vermez.
@@ -11,20 +11,11 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function (root) {
   "use strict";
 
-  const PRIOR = 0.10;          // tipik gelen kutusu phishing önseli
-  const SHRINK_K = 40;         // bu kadar token'da metin kanıtı tam ağırlık
   const W_TEXT = 0.60;
   const W_URL = 0.30;
   const W_RULE = 0.10;
 
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
-  const logit = (p) => Math.log(p / (1 - p));
-  const sigmoid = (x) => 1 / (1 + Math.exp(-x));
-
-  function shrink(p, tokens) {
-    const rel = Math.min(1, Math.max(0, tokens) / SHRINK_K);
-    return sigmoid(rel * logit(clamp(p, 1e-6, 1 - 1e-6)) + (1 - rel) * logit(PRIOR));
-  }
 
   // Marka taklidi: "içinde marka geçiyor" yetmez. Token/typo/rakam eki ara.
   // Böylece paypalobjects.com, googleapis.com, amazonaws.com gibi resmî altyapı
@@ -132,7 +123,9 @@
     const text = String(o.text || "");
     const tokens = text.split(/\s+/).filter(Boolean).length;
     const pText = clamp(Number(o.textProb) || 0, 0, 1);
-    const textAdj = shrink(pText, tokens);
+    // Kısa gövde ayrık bir vektör değildir: insanlar birbirine kısa mesaj da yazar.
+    // Model olasılığı gövde uzunluğundan bağımsız olarak aynı ağırlıkla kullanılır.
+    const textAdj = pText;
 
     const urls = (o.urls && o.urls.urls) || [];
     // URL ağırlığı: model olasılığı tek başına tam ağırlık taşımaz; yapısal bayrak
@@ -249,19 +242,21 @@
       band = "quarantine"; policy = "çok güçlü URL yapısal kanıtı (3+)";
     } else if (score >= 65 || (famUrl && bestFlags.length >= 3)) {
       band = "warning"; policy = "tek güçlü sinyal (uyarı)";
-    } else if ((textAdj >= ((benignNegContext || relayBenign) ? 0.95 : 0.90)) || (urlScore >= 75 && bestFlags.length >= 2)) {
+    } else if ((textAdj >= ((benignNegContext || relayBenign || ruleDelta <= -15) ? 0.95 : 0.90)) || (urlScore >= 75 && bestFlags.length >= 2)) {
+      // Güçlü negatif kural (bülten/OTP/işlemsel) varken metin-tek uyarı eşiği 0,95'e çıkar;
+      // başlık doğrulaması olmasa da kısa işlemsel bildirimlerin FP'sini azaltır.
       band = "warning"; policy = "sınırlı kanıt (uyarı)";
     }
 
-    // KISA METİN + GÜÇLÜ KURAL/URL: 40 kelimeden kısa metin shrink ile önsele çekilse de
-    // BEC/IBAN + aciliyet veya güçlü URL kanıtı varsa uyarıyı kaybetme.
-    const strongShort = tokens < 40 && pText >= 0.90 &&
-      (ruleDelta >= 20 || (urlScore >= 80 && bestFlags.length >= 2));
-    const shortHigh = tokens >= 5 && tokens < 40 && pText >= 0.97;
-    if ((strongShort || shortHigh) && band === "safe") {
+    // Metin + kural birlikte: gövde uzunluğundan bağımsız olarak yüksek model olasılığı (>=0,80)
+    // güçlü kural kanıtıyla (>=15) destekleniyor ve aynı-domain güvenilir link yoksa uyarı bandına çıkar.
+    const sameDomainLink = !!(o.urls && Array.isArray(o.urls.urls) &&
+      o.urls.urls.some((u) => u && u.same_domain === true));
+    const textRuleCorroborated = pText >= 0.80 && ruleDelta >= 15 && !sameDomainLink;
+    if (textRuleCorroborated && band === "safe") {
       band = "warning";
       score = Math.max(score, 65);
-      policy = strongShort ? "kısa metin + güçlü kural/URL kanıtı" : "kısa metin yüksek model olasılığı";
+      policy = "yüksek metin + güçlü kural (aynı-domain link yok)";
     }
 
     // KİMLİK BASTIRMASI: VMC/BIMI ile marka doğrulandıysa ve URL'de yapısal kanıt yoksa,
@@ -373,7 +368,7 @@
     }
     if (attReasons.length) reasons.unshift(...attReasons.slice(0, 3));
 
-    reasons.push(`metin olasılığı %${Math.round(pText * 100)} → kanıt ağırlıklı %${Math.round(textAdj * 100)} (${tokens} token)`);
+    reasons.push(`metin olasılığı %${Math.round(pText * 100)} (${tokens} token; gövde uzunluğu skora girmez)`);
     if (hdr && hdr.available) {
       reasons.push(`başlık: ${hdr.summary}`);
       for (const r of hdr.reasons || []) reasons.push(r);
@@ -424,5 +419,5 @@
     };
   }
 
-  return { scoreMail, urlFlags, shrink, PRIOR, SHRINK_K };
+  return { scoreMail, urlFlags };
 });

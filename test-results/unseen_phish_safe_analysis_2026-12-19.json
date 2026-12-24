@@ -1,0 +1,645 @@
+{
+  "source": "Nazario 2015-2022 (unseen, all phishing)",
+  "messages": 2163,
+  "parsed": 2063,
+  "parseErr": 100,
+  "bands": {
+    "safe": 143,
+    "warning": 763,
+    "quarantine": 1128,
+    "insufficient": 29
+  },
+  "decided": 2034,
+  "warning_plus_recall": 0.9296951819075713,
+  "quarantine_recall": 0.5545722713864307,
+  "safe_count": 143,
+  "safe_pct_of_decided": 0.07030481809242871,
+  "safe_avg": {
+    "tokens": 397.1,
+    "text_prob": 0.675,
+    "url_score": 55.2,
+    "rule_delta": 12.5,
+    "links": 1.24
+  },
+  "safe_buckets": {
+    "short_body_lt40": 49,
+    "tokens_lt15": 13,
+    "text_prob_lt_0_50": 20,
+    "text_prob_0_50_0_70": 60,
+    "text_prob_ge_0_70": 63,
+    "no_links": 12,
+    "has_link_url_lt35": 41,
+    "has_link_url_35_64": 30,
+    "has_link_url_ge_65": 60,
+    "rule_pos": 106,
+    "rule_zero": 30,
+    "rule_neg": 7,
+    "flags_any": 3,
+    "flags_none": 140,
+    "header_avail": 143,
+    "dbHit": 87,
+    "high_text_no_corroboration": 31
+  },
+  "sample_safe": [
+    {
+      "year": 2015,
+      "subject": "РΑYΡАԼ ΑСCОUΝΤ: 804949121",
+      "fromDom": "paypal.com",
+      "tokens": 30,
+      "text_prob": 0.745,
+      "text_adjusted": 0.745,
+      "url_score": 85.8,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://shortn.me/kkgT",
+      "reasons": [
+        "metin olasılığı %75 (30 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 86/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "About your last transaction",
+      "fromDom": "",
+      "tokens": 102,
+      "text_prob": 0.7321,
+      "text_adjusted": 0.7321,
+      "url_score": 61.6,
+      "rule_delta": -25,
+      "links": 2,
+      "flags": [],
+      "top_url": "http://sellam.fr/slm.htm",
+      "reasons": [
+        "metin olasılığı %73 (102 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 62/100; yapısal kanıt: 0",
+        "e-posta kuralı -25"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "Administrative Notice",
+      "fromDom": "helpdesk.org",
+      "tokens": 144,
+      "text_prob": 0.7933,
+      "text_adjusted": 0.7933,
+      "url_score": 0,
+      "rule_delta": 25,
+      "links": 0,
+      "flags": [],
+      "top_url": null,
+      "reasons": [
+        "metin olasılığı %79 (144 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "e-posta kuralı +25"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "USAA: Account Suspension",
+      "fromDom": "epri.com",
+      "tokens": 88,
+      "text_prob": 0.7809,
+      "text_adjusted": 0.7809,
+      "url_score": 16.5,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://www.realestate.co.th/public/assets/plugins/bootstrap/fonts/wx.htm",
+      "reasons": [
+        "metin olasılığı %78 (88 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 17/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "RE: Microsoft WebAccess Update",
+      "fromDom": "clarkson.edu",
+      "tokens": 88,
+      "text_prob": 0.5981,
+      "text_adjusted": 0.5981,
+      "url_score": 42.3,
+      "rule_delta": 25,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://altoedu.com/x3/cache/blueOwa/",
+      "reasons": [
+        "metin olasılığı %60 (88 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 42/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "Your receipt No.197041250138",
+      "fromDom": "aplexusa.com",
+      "tokens": 82,
+      "text_prob": 0.3653,
+      "text_adjusted": 0.3653,
+      "url_score": 9.8,
+      "rule_delta": 0,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://www.frameworksystem.com/cacat/",
+      "reasons": [
+        "metin olasılığı %37 (82 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 10/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "RE: ICT Service Desk",
+      "fromDom": "neric.org",
+      "tokens": 65,
+      "text_prob": 0.6637,
+      "text_adjusted": 0.6637,
+      "url_score": 61.6,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://windalarm.net/OWA/WEBMAIL.html",
+      "reasons": [
+        "metin olasılığı %66 (65 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 62/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "RE:  Outlook Web App Update !!!",
+      "fromDom": "vanderbilt.edu",
+      "tokens": 92,
+      "text_prob": 0.6084,
+      "text_adjusted": 0.6084,
+      "url_score": 42.3,
+      "rule_delta": 0,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://wv-gov.ezweb123.com/",
+      "reasons": [
+        "metin olasılığı %61 (92 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ✓ · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 42/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "STORAGE LIMIT EXCEEDED",
+      "fromDom": "iati.ir",
+      "tokens": 57,
+      "text_prob": 0.7853,
+      "text_adjusted": 0.7853,
+      "url_score": 0,
+      "rule_delta": 15,
+      "links": 0,
+      "flags": [],
+      "top_url": null,
+      "reasons": [
+        "metin olasılığı %79 (57 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "e-posta kuralı +15"
+      ]
+    },
+    {
+      "year": 2015,
+      "subject": "Important Notification",
+      "fromDom": "us.army.mil",
+      "tokens": 6,
+      "text_prob": 0.6933,
+      "text_adjusted": 0.6933,
+      "url_score": 61.6,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://www.vecogest.pt/media/redirect-true.php",
+      "reasons": [
+        "metin olasılığı %69 (6 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 62/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "{jose@monkey.org} Storage Exceeded",
+      "fromDom": "isec.ac.in",
+      "tokens": 47,
+      "text_prob": 0.6706,
+      "text_adjusted": 0.6706,
+      "url_score": 100,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://subornobhumi.com/tk/hbb/hbb/hbb/index.php?userid=jose@monkey.org",
+      "reasons": [
+        "metin olasılığı %67 (47 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 100/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "最終 警告 电子邮件存储限制",
+      "fromDom": "",
+      "tokens": 25,
+      "text_prob": 0.4212,
+      "text_adjusted": 0.4212,
+      "url_score": 100,
+      "rule_delta": 0,
+      "links": 3,
+      "flags": [],
+      "top_url": "http://par-ce-que.com/vasach/Mail_UpgradeCopy.php?email=jose@monkey.org\"",
+      "reasons": [
+        "metin olasılığı %42 (25 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 100/100; yapısal kanıt: 0",
+        "yüksek model skoru tek başına yeterli kanıt sayılmadı (çapraz doğrulama yok)"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Update your email account",
+      "fromDom": "customerservice.com",
+      "tokens": 33,
+      "text_prob": 0.6048,
+      "text_adjusted": 0.6048,
+      "url_score": 100,
+      "rule_delta": 25,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://incaphum.com.mx//wp-includes/SimplePie/Parse/mail.php?email=jose@monkey.org",
+      "reasons": [
+        "metin olasılığı %60 (33 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 100/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "PayPal account unusual sign-in activity",
+      "fromDom": "elissar.fr",
+      "tokens": 104,
+      "text_prob": 0.7665,
+      "text_adjusted": 0.7665,
+      "url_score": 8.8,
+      "rule_delta": 25,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://palipnpay.com/tr",
+      "reasons": [
+        "metin olasılığı %77 (104 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 9/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "VERIFLY从下月邮箱将会取消激活立即更新",
+      "fromDom": "",
+      "tokens": 23,
+      "text_prob": 0.4392,
+      "text_adjusted": 0.4392,
+      "url_score": 100,
+      "rule_delta": 0,
+      "links": 3,
+      "flags": [],
+      "top_url": "http://www.beyondbeijing.org/download/wp-includes/exploit/database/dir/frankwater150/mail.php?email=jose@monkey.org",
+      "reasons": [
+        "metin olasılığı %44 (23 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 100/100; yapısal kanıt: 0",
+        "yüksek model skoru tek başına yeterli kanıt sayılmadı (çapraz doğrulama yok)"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "PayPal Desktop",
+      "fromDom": "colinleeopticians.co.uk",
+      "tokens": 35,
+      "text_prob": 0.6273,
+      "text_adjusted": 0.6273,
+      "url_score": 100,
+      "rule_delta": 25,
+      "links": 2,
+      "flags": [],
+      "top_url": "https://1002-2.filemail.com/api/file/get?fileid=OF3WS53GOVUHQ23KNRTXU43VPR6HYUDBPFIGC3BAIRSXG23UN5YC4ZLYMU",
+      "reasons": [
+        "metin olasılığı %63 (35 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 100/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Тах Refund Νеw Νеssаցe Αlert!: 49635703",
+      "fromDom": "satkarfincorp.com",
+      "tokens": 70,
+      "text_prob": 0.6497,
+      "text_adjusted": 0.6497,
+      "url_score": 19,
+      "rule_delta": 25,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://ebondar.com/hmrc/",
+      "reasons": [
+        "metin olasılığı %65 (70 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 19/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Account Locked Due To Suspicious Activity",
+      "fromDom": "bank.com",
+      "tokens": 32,
+      "text_prob": 0.743,
+      "text_adjusted": 0.743,
+      "url_score": 59.4,
+      "rule_delta": 25,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://er-bos.com/test/fcgi/wellsfargo/index.html",
+      "reasons": [
+        "metin olasılığı %74 (32 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Origin uyuşmazlığı: asıl gönderen (Return-Path/zarf) fatihkalemci.com ≠ From bank.com — gönderen alanı maskelenmiş olabilir",
+        "Kimlik doğrulaması hiç yok (SPF/DKIM/DMARC = none) — gönderen kimliği hiçbir kanalla doğrulanamadı (spoof/generator profili)",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Account Locked Due To Suspicious Activity",
+      "fromDom": "bank.com",
+      "tokens": 32,
+      "text_prob": 0.743,
+      "text_adjusted": 0.743,
+      "url_score": 59.4,
+      "rule_delta": 10,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://er-bos.com/test/fcgi/wellsfargo/index.html",
+      "reasons": [
+        "metin olasılığı %74 (32 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Origin uyuşmazlığı: asıl gönderen (Return-Path/zarf) fatihkalemci.com ≠ From bank.com — gönderen alanı maskelenmiş olabilir",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 59/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Dear valued customer",
+      "fromDom": "gimelnet.rs",
+      "tokens": 123,
+      "text_prob": 0.7652,
+      "text_adjusted": 0.7652,
+      "url_score": 11.1,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://balancedyoga.com.au/samba/public_html/Samba_login-en.html",
+      "reasons": [
+        "metin olasılığı %77 (123 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 11/100; yapısal kanıt: 0",
+        "e-posta kuralı +15"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "عزيزي العميل",
+      "fromDom": "gimelnet.rs",
+      "tokens": 125,
+      "text_prob": 0.4377,
+      "text_adjusted": 0.4377,
+      "url_score": 80.5,
+      "rule_delta": 15,
+      "links": 1,
+      "flags": [],
+      "top_url": "http://headachecenters.us/samba/public_html/Samba_login-en.html",
+      "reasons": [
+        "metin olasılığı %44 (125 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 81/100; yapısal kanıt: 0",
+        "e-posta kuralı +15"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Self-Service Email Password Reset",
+      "fromDom": "canyons.edu",
+      "tokens": 33,
+      "text_prob": 0.825,
+      "text_adjusted": 0.825,
+      "url_score": 0.1,
+      "rule_delta": 0,
+      "links": 1,
+      "flags": [],
+      "top_url": "https://www.powr.io/plugins/form-builder/view?id=4063875&mode=page",
+      "reasons": [
+        "metin olasılığı %83 (33 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 0/100; yapısal kanıt: 0",
+        "yüksek model skoru tek başına yeterli kanıt sayılmadı (çapraz doğrulama yok)"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": ">Email Password Reset",
+      "fromDom": "canyons.edu",
+      "tokens": 25,
+      "text_prob": 0.7196,
+      "text_adjusted": 0.7196,
+      "url_score": 0.1,
+      "rule_delta": 0,
+      "links": 1,
+      "flags": [],
+      "top_url": "https://www.powr.io/plugins/form-builder/view?id=4076202&mode=page",
+      "reasons": [
+        "metin olasılığı %72 (25 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 0/100; yapısal kanıt: 0"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "Review your Account Now",
+      "fromDom": "deutschland.de",
+      "tokens": 93,
+      "text_prob": 0.6899,
+      "text_adjusted": 0.6899,
+      "url_score": 100,
+      "rule_delta": 15,
+      "links": 2,
+      "flags": [],
+      "top_url": "http://rusales.ru/luxmosaic/wp-content/uploads/mon.htm",
+      "reasons": [
+        "metin olasılığı %69 (93 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 100/100; yapısal kanıt: 0",
+        "e-posta kuralı +15"
+      ]
+    },
+    {
+      "year": 2016,
+      "subject": "FROM BIGPOND.COM",
+      "fromDom": "BIGPOND.COM",
+      "tokens": 72,
+      "text_prob": 0.8061,
+      "text_adjusted": 0.8061,
+      "url_score": 53.6,
+      "rule_delta": 10,
+      "links": 1,
+      "flags": [],
+      "top_url": "https://formcrafts.com/a/19222",
+      "reasons": [
+        "metin olasılığı %81 (72 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ? · DKIM ? · DMARC ? · doğrulanmamış beyan",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "en riskli URL 54/100; yapısal kanıt: 0",
+        "e-posta kuralı +10"
+      ]
+    }
+  ],
+  "top_safe_subject_words": [
+    [
+      "monkey",
+      26
+    ],
+    [
+      "org",
+      26
+    ],
+    [
+      "jose",
+      23
+    ],
+    [
+      "notice",
+      8
+    ],
+    [
+      "password",
+      7
+    ],
+    [
+      "alert",
+      7
+    ],
+    [
+      "microsoft",
+      5
+    ],
+    [
+      "information",
+      5
+    ],
+    [
+      "some",
+      5
+    ],
+    [
+      "action",
+      5
+    ],
+    [
+      "last",
+      4
+    ],
+    [
+      "paypal",
+      4
+    ],
+    [
+      "activity",
+      4
+    ],
+    [
+      "reset",
+      4
+    ],
+    [
+      "warning",
+      4
+    ],
+    [
+      "verification",
+      4
+    ],
+    [
+      "required",
+      4
+    ],
+    [
+      "transaction",
+      3
+    ],
+    [
+      "usaa",
+      3
+    ],
+    [
+      "unusual",
+      3
+    ],
+    [
+      "sign",
+      3
+    ],
+    [
+      "upgrade",
+      3
+    ],
+    [
+      "final",
+      3
+    ],
+    [
+      "details",
+      3
+    ],
+    [
+      "mailbox",
+      3
+    ]
+  ]
+}

@@ -1,0 +1,138 @@
+{
+ "model": "v4.1-grouped-LightGBM",
+ "n": 26315,
+ "slices": {
+  "global-popular": {
+   "n": 3000,
+   "pos": 0,
+   "neg": 3000,
+   "recall": 0.0,
+   "fpr": 0.0017
+  },
+  "hardneg-http": {
+   "n": 1054,
+   "pos": 0,
+   "neg": 1054,
+   "recall": 0.0,
+   "fpr": 0.0028
+  },
+  "hardneg-paths": {
+   "n": 13581,
+   "pos": 0,
+   "neg": 13581,
+   "recall": 0.0,
+   "fpr": 0.0066
+  },
+  "hardneg-tracking": {
+   "n": 591,
+   "pos": 0,
+   "neg": 591,
+   "recall": 0.0,
+   "fpr": 0.0017
+  },
+  "labeled-dataset": {
+   "n": 2000,
+   "pos": 261,
+   "neg": 1739,
+   "recall": 0.8314,
+   "fpr": 0.0644
+  },
+  "openphish": {
+   "n": 63,
+   "pos": 63,
+   "neg": 0,
+   "recall": 0.8095,
+   "fpr": 0.0
+  },
+  "openphish-local": {
+   "n": 36,
+   "pos": 36,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": 0.0
+  },
+  "popular-paths": {
+   "n": 150,
+   "pos": 0,
+   "neg": 150,
+   "recall": 0.0,
+   "fpr": 0.0333
+  },
+  "sgb": {
+   "n": 1841,
+   "pos": 1841,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": 0.0
+  },
+  "tr-brands": {
+   "n": 11,
+   "pos": 0,
+   "neg": 11,
+   "recall": 0.0,
+   "fpr": 0.0
+  },
+  "tr-legit": {
+   "n": 196,
+   "pos": 0,
+   "neg": 196,
+   "recall": 0.0,
+   "fpr": 0.0816
+  },
+  "tr-trusted-paths": {
+   "n": 75,
+   "pos": 0,
+   "neg": 75,
+   "recall": 0.0,
+   "fpr": 0.04
+  },
+  "tranco-tr": {
+   "n": 457,
+   "pos": 0,
+   "neg": 457,
+   "recall": 0.0,
+   "fpr": 0.0
+  },
+  "typosquat-synth": {
+   "n": 260,
+   "pos": 260,
+   "neg": 0,
+   "recall": 0.8731,
+   "fpr": 0.0
+  },
+  "usom": {
+   "n": 3000,
+   "pos": 3000,
+   "neg": 0,
+   "recall": 1.0,
+   "fpr": 0.0
+  }
+ },
+ "at35": {
+  "n": 26315,
+  "pos": 5461,
+  "neg": 20854,
+  "recall": 0.9837,
+  "fpr": 0.0113
+ },
+ "at60": {
+  "n": 26315,
+  "pos": 5461,
+  "neg": 20854,
+  "recall": 0.9773,
+  "fpr": 0.0065
+ },
+ "at80": {
+  "n": 26315,
+  "pos": 5461,
+  "neg": 20854,
+  "recall": 0.9733,
+  "fpr": 0.0037
+ },
+ "latency": {
+  "p50": 1.114400000005844,
+  "p95": 1.821100000597653,
+  "max": 123.92980000004172,
+  "mean": 1.1776716435441899
+ }
+}

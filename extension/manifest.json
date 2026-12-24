@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "OltaAvcısı — Oltalama Avcısı",
-  "version": "3.5.14",
+  "version": "3.5.15",
   "description": "Gmail, Proton Mail ve Outlook Web maillerini ve eklerini (OOXML/RTF/OLE/PDF/QR) tamamen cihazda analiz eder; sunucu yok.",
   "icons": {
     "16": "icons/icon16.png",

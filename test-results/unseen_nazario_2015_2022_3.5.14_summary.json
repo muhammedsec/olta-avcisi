@@ -1,0 +1,17 @@
+{
+  "version": "3.5.14",
+  "total_parsed": 2063,
+  "errors": 94,
+  "folder_skipped": 6,
+  "bands": {
+    "quarantine": 1059,
+    "warning": 704,
+    "safe": 246,
+    "insufficient": 54
+  },
+  "decided": 2009,
+  "warning_plus_recall": 0.8776,
+  "quarantine_recall": 0.5271,
+  "safe_fn_rate": 0.1224,
+  "dst": "C:/Users/pentester/AppData/Local/Temp/opencode/unseen_nazario_2015_2022_3.5.14_results.jsonl"
+}
