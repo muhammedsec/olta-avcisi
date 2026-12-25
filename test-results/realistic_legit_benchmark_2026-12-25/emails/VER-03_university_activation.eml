@@ -1,0 +1,78 @@
+From: Anadolu =?utf-8?q?=C3=9Cniversitesi?= <ogrenciisleri@anadolu.edu.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?q?=C3=96=C4=9Frenci_portal=C4=B1_hesap_etkinle=C5=9Ftirme?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <VER-03-university-activation@anadolu.edu.tr>
+Return-Path: <bounce@anadolu.edu.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id VER03_unive for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@anadolu.edu.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@anadolu.edu.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=anadolu.edu.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=anadolu.edu.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=anadolu.edu.tr; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5578068856267710634=="
+
+--===============5578068856267710634==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n Merve =C3=96zt=C3=BCrk,
+
+Anadolu =C3=9Cniversitesi =C3=96=C4=9Frenci Portal=C4=B1 hesab=C4=B1n=C4=B1z =
+olu=C5=9Fturuldu. Hesab=C4=B1n=C4=B1z=C4=B1 etkinle=C5=9Ftirmek ve ilk giri=
+=C5=9Finizi yapmak i=C3=A7in a=C5=9Fa=C4=9F=C4=B1daki ba=C4=9Flant=C4=B1y=C4=
+=B1 kullan=C4=B1n:
+
+https://ogrenciportal.anadolu.edu.tr/hesap/dogrulama?token=3DeyJhbGciOiJIUzI1=
+NiIsInR5cCI6IkpXVCJ9.eyJvZ3JlbmNpTm8iOiIyMDI2MDQ4NzI5MSwiZXhwIjoxNzY2NjQ5NjAw=
+fQ.8nB2vC5xZ1mK4pQ7rT0wY3uI6oP9aS2dF5gH8jL1kM4nR7tV0xA3bE6cD9fG2hJ5kM8
+
+Ba=C4=9Flant=C4=B1 48 saat ge=C3=A7erlidir. Sorular=C4=B1n=C4=B1z i=C3=A7in =
+=C3=B6=C4=9Frenci i=C5=9Fleri birimine yazabilirsiniz.
+
+Sayg=C4=B1lar=C4=B1m=C4=B1zla,
+Anadolu =C3=9Cniversitesi
+
+--===============5578068856267710634==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Say=C4=B1n Merve =C3=96zt=C3=BCrk,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">An=
+adolu =C3=9Cniversitesi =C3=96=C4=9Frenci Portal=C4=B1 hesab=C4=B1n=C4=B1z ol=
+u=C5=9Fturuldu. Hesab=C4=B1n=C4=B1z=C4=B1 etkinle=C5=9Ftirmek ve ilk giri=C5=
+=9Finizi yapmak i=C3=A7in a=C5=9Fa=C4=9F=C4=B1daki ba=C4=9Flant=C4=B1y=C4=B1 =
+kullan=C4=B1n:</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;"><a=
+ href=3D"https://ogrenciportal.anadolu.edu.tr/hesap/dogrulama?token=3DeyJhbGc=
+iOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvZ3JlbmNpTm8iOiIyMDI2MDQ4NzI5MSwiZXhwIjoxNzY=
+2NjQ5NjAwfQ.8nB2vC5xZ1mK4pQ7rT0wY3uI6oP9aS2dF5gH8jL1kM4nR7tV0xA3bE6cD9fG2hJ5k=
+M8" style=3D"color:#1a73e8;text-decoration:none;word-break:break-all;">https:=
+//ogrenciportal.anadolu.edu.tr/hesap/dogrulama?token=3DeyJhbGciOiJIUzI1NiIsIn=
+R5cCI6IkpXVCJ9.eyJvZ3JlbmNpTm8iOiIyMDI2MDQ4NzI5MSwiZXhwIjoxNzY2NjQ5NjAwfQ.8nB=
+2vC5xZ1mK4pQ7rT0wY3uI6oP9aS2dF5gH8jL1kM4nR7tV0xA3bE6cD9fG2hJ5kM8</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ba=
+=C4=9Flant=C4=B1 48 saat ge=C3=A7erlidir. Sorular=C4=B1n=C4=B1z i=C3=A7in =C3=
+=B6=C4=9Frenci i=C5=9Fleri birimine yazabilirsiniz.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Sa=
+yg=C4=B1lar=C4=B1m=C4=B1zla,<br>
+Anadolu =C3=9Cniversitesi</p></td></tr></table></td></tr></table></body></htm=
+l>
+
+--===============5578068856267710634==--

@@ -1,0 +1,88 @@
+From: e-Devlet <bildirim@turkiye.gov.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?q?Ba=C5=9Fvurunuz_sonu=C3=A7land=C4=B1?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <GOV-01-edevlet-result@turkiye.gov.tr>
+Return-Path: <bounce@turkiye.gov.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id GOV01_edevl for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@turkiye.gov.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@turkiye.gov.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=turkiye.gov.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=turkiye.gov.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=turkiye.gov.tr; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2989377144136340470=="
+
+--===============2989377144136340470==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n Merve =C3=96zt=C3=BCrk,
+
+e-Devlet =C3=BCzerinden yapt=C4=B1=C4=9F=C4=B1n=C4=B1z ba=C5=9Fvuru de=C4=9Fe=
+rlendirilmi=C5=9F ve sonu=C3=A7lanm=C4=B1=C5=9Ft=C4=B1r.
+
+Ba=C5=9Fvuru numaras=C4=B1: 2026-8472916
+Ba=C5=9Fvuru konusu: 2204-A Lise =C3=96=C4=9Frencileri Ara=C5=9Ft=C4=B1rma Pr=
+ojeleri Yar=C4=B1=C5=9Fmas=C4=B1
+Sonu=C3=A7: De=C4=9Ferlendirme tamamland=C4=B1
+
+Ba=C5=9Fvuru detaylar=C4=B1n=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek i=C3=A7=
+in:
+https://www.turkiye.gov.tr/edevlet-basvuru-sorgulama?basvuruNo=3D2026-8472916=
+&kurum=3Dtubitak&token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJiYXN2dXJ1Tm8=
+iOiIyMDI2LTg0NzI5MTYiLCJleHAiOjE3NjcyNDcyMDB9.2cD5eF8gH1jK4lM7nP0qR3sT6uV9wX2=
+yZ5aB8cD1eF4gH7jK0lM3nP6qR9sT2uV5wX8yZ
+
+Bu e-posta bilgilendirme ama=C3=A7l=C4=B1d=C4=B1r. Sorular=C4=B1n=C4=B1z i=C3=
+=A7in ilgili kurumla ileti=C5=9Fime ge=C3=A7ebilirsiniz.
+
+e-Devlet
+
+--===============2989377144136340470==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Say=C4=B1n Merve =C3=96zt=C3=BCrk,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">e-=
+Devlet =C3=BCzerinden yapt=C4=B1=C4=9F=C4=B1n=C4=B1z ba=C5=9Fvuru de=C4=9Ferl=
+endirilmi=C5=9F ve sonu=C3=A7lanm=C4=B1=C5=9Ft=C4=B1r.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ba=
+=C5=9Fvuru numaras=C4=B1: 2026-8472916<br>
+Ba=C5=9Fvuru konusu: 2204-A Lise =C3=96=C4=9Frencileri Ara=C5=9Ft=C4=B1rma Pr=
+ojeleri Yar=C4=B1=C5=9Fmas=C4=B1<br>
+Sonu=C3=A7: De=C4=9Ferlendirme tamamland=C4=B1</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ba=
+=C5=9Fvuru detaylar=C4=B1n=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek i=C3=A7in=
+:<br>
+<a href=3D"https://www.turkiye.gov.tr/edevlet-basvuru-sorgulama?basvuruNo=3D2=
+026-8472916&amp;kurum=3Dtubitak&amp;token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXV=
+CJ9.eyJiYXN2dXJ1Tm8iOiIyMDI2LTg0NzI5MTYiLCJleHAiOjE3NjcyNDcyMDB9.2cD5eF8gH1jK=
+4lM7nP0qR3sT6uV9wX2yZ5aB8cD1eF4gH7jK0lM3nP6qR9sT2uV5wX8yZ" style=3D"color:#1a=
+73e8;text-decoration:none;word-break:break-all;">https://www.turkiye.gov.tr/e=
+devlet-basvuru-sorgulama?basvuruNo=3D2026-8472916&amp;kurum=3Dtubitak&amp;tok=
+en=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJiYXN2dXJ1Tm8iOiIyMDI2LTg0NzI5MTY=
+iLCJleHAiOjE3NjcyNDcyMDB9.2cD5eF8gH1jK4lM7nP0qR3sT6uV9wX2yZ5aB8cD1eF4gH7jK0lM=
+3nP6qR9sT2uV5wX8yZ</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Bu=
+ e-posta bilgilendirme ama=C3=A7l=C4=B1d=C4=B1r. Sorular=C4=B1n=C4=B1z i=C3=
+=A7in ilgili kurumla ileti=C5=9Fime ge=C3=A7ebilirsiniz.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">e-=
+Devlet</p></td></tr></table></td></tr></table></body></html>
+
+--===============2989377144136340470==--

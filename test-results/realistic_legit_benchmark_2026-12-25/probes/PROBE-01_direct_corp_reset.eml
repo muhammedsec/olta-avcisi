@@ -1,0 +1,65 @@
+From: BT Destek <bt.destek@ornekfirma.com.tr>
+To: =?utf-8?q?Ay=C5=9Fe?= Demir <ayse.demir@ornekfirma.com.tr>
+Subject: =?utf-8?b?xZ5pZnJlIHPEsWbEsXJsYW1h?= talebiniz
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <probe-01@ornekfirma.com.tr>
+Return-Path: <bounce@ornekfirma.com.tr>
+Received: from mail-sor-f41.google.com ([209.85.220.41]) by mx.google.com;
+ Fri, 25 Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@ornekfirma.com.tr
+ header.s=sel; spf=pass (google.com: domain of bounce@ornekfirma.com.tr
+ designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=ornekfirma.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=ornekfirma.com.tr
+DKIM-Signature:
+ v=1; a=rsa-sha256; d=ornekfirma.com.tr; s=sel; bh=ZmFrZQ==; b=ZmFrZQ==
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1037158531840215457=="
+
+--===============1037158531840215457==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba Ay=C5=9Fe,
+
+Kurumsal hesab=C4=B1n=C4=B1z i=C3=A7in =C5=9Fifre s=C4=B1f=C4=B1rlama talebi =
+ald=C4=B1k. Yeni =C5=9Fifrenizi belirlemek i=C3=A7in a=C5=9Fa=C4=9F=C4=B1daki=
+ ba=C4=9Flant=C4=B1y=C4=B1 kullanabilirsiniz:
+
+https://sso.ornekfirma.com.tr/auth/reset?token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6=
+IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYSIsImV4cCI6MTc2=
+NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH6jK0nP5rT2vX8zA
+
+Ba=C4=9Flant=C4=B1 30 dakika i=C3=A7inde kullan=C4=B1lmal=C4=B1d=C4=B1r ve ya=
+ln=C4=B1zca bir kez ge=C3=A7erlidir.
+
+Bu talebi siz yapmad=C4=B1ysan=C4=B1z BT Destek ile ileti=C5=9Fime ge=C3=A7in=
+. =C5=9Eifrenizi kimseyle payla=C5=9Fmay=C4=B1n.
+
+BT Destek
+
+--===============1037158531840215457==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"></head><body><=
+p>Merhaba Ay=C5=9Fe,</p>
+<p>Kurumsal hesab=C4=B1n=C4=B1z i=C3=A7in =C5=9Fifre s=C4=B1f=C4=B1rlama tale=
+bi ald=C4=B1k. Yeni =C5=9Fifrenizi belirlemek i=C3=A7in a=C5=9Fa=C4=9F=C4=B1d=
+aki ba=C4=9Flant=C4=B1y=C4=B1 kullanabilirsiniz:</p>
+<p><a href=3D"https://sso.ornekfirma.com.tr/auth/reset?token=3DeyJhbGciOiJIUz=
+I1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYS=
+IsImV4cCI6MTc2NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH=
+6jK0nP5rT2vX8zA">https://sso.ornekfirma.com.tr/auth/reset?token=3DeyJhbGciOiJ=
+IUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJ=
+tYSIsImV4cCI6MTc2NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE=
+3gH6jK0nP5rT2vX8zA</a></p>
+<p>Ba=C4=9Flant=C4=B1 30 dakika i=C3=A7inde kullan=C4=B1lmal=C4=B1d=C4=B1r ve=
+ yaln=C4=B1zca bir kez ge=C3=A7erlidir.</p>
+<p>Bu talebi siz yapmad=C4=B1ysan=C4=B1z BT Destek ile ileti=C5=9Fime ge=C3=
+=A7in. =C5=9Eifrenizi kimseyle payla=C5=9Fmay=C4=B1n.</p>
+<p>BT Destek</p></body></html>
+
+--===============1037158531840215457==--

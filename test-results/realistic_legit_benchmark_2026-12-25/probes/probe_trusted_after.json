@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-25",
+  "mode": "trusted-auth (Gmail API receiver A-R)",
+  "extension": "extension (patched)",
+  "pipeline": {
+    "ready": true,
+    "popular": 10036,
+    "brand_tokens": 550958
+  },
+  "total": 1,
+  "ok": 1,
+  "fail": 0,
+  "bands": {
+    "warning": 1
+  },
+  "safe_rate": 0,
+  "warning_plus": 1,
+  "quarantine": 0,
+  "by_category": {
+    "sifre_sifirlama_probe": {
+      "n": 1,
+      "band": {
+        "warning": 1
+      },
+      "max_score": 79.9,
+      "ids": [
+        "PROBE-01_direct_corp_reset (warning, 79.9)"
+      ]
+    }
+  },
+  "non_safe": [
+    {
+      "id": "PROBE-01_direct_corp_reset",
+      "category": "sifre_sifirlama_probe",
+      "band": "warning",
+      "score": 79.9,
+      "text_prob": 0.9807,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "alıcı doğrulandı + aynı domain + güçlü yapısal URL kanıtı yok (karantina → uyarı)",
+      "url_flags": [],
+      "top_url": "https://sso.ornekfirma.com.tr/auth/reset?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYSIsImV4cCI6MTc2NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH6jK0nP5rT2vX8zA",
+      "reasons": [
+        "karantina yerine uyarı: alıcı SPF+DKIM+DMARC hizalı doğrulandı, bağlantı aynı kayıtlı domainde ve güçlü yapısal URL bayrağı yok",
+        "metin olasılığı %98 (44 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ✓ · DKIM ✓ · DMARC ✓ · hizalı · alıcı kanıtı",
+        "Alıcı DMARC pass + alignment bildirdi — domain kimliği doğrulandı; içerik güvenliği garantisi değildir",
+        "en riskli URL 100/100; yapısal kanıt: 0",
+        "kimlik güveni: 30%",
+        "karar gerekçesi: alıcı doğrulandı + aynı domain + güçlü yapısal URL kanıtı yok (karantina → uyarı)"
+      ]
+    }
+  ],
+  "top_scores": [
+    {
+      "id": "PROBE-01_direct_corp_reset",
+      "band": "warning",
+      "score": 79.9,
+      "text_prob": 0.9807,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "alıcı doğrulandı + aynı domain + güçlü yapısal URL kanıtı yok (karantina → uyarı)",
+      "url_flags": []
+    }
+  ]
+}

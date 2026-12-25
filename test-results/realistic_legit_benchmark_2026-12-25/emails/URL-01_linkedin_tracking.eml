@@ -1,0 +1,105 @@
+From: LinkedIn <notifications-noreply@linkedin.com>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?b?R8O2bmRlcmluaXogw7ZuZSDDp8Sxa3TEsTogMTI4IGfDtnLDvG50w7xs?=
+ =?utf-8?q?eme?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <URL-01-linkedin-tracking@linkedin.com>
+Return-Path: <bounce@linkedin.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id URL01_linke for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@linkedin.com
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@linkedin.com designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=linkedin.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=linkedin.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=linkedin.com; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+List-Unsubscribe: =?utf-8?q?=3Chttps=3A//www=2Elinkedin=2Ecom/comm/unsubscri?=
+ =?utf-8?q?be=3Fcode=3DAQG9x2K7pL4mN8vR=26midToken=3DAQG9x2K7pL4mN8vR=3E=2C?=
+ <mailto:unsubscribe@linkedin.com>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8642908079665711128=="
+
+--===============8642908079665711128==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba Merve,
+
+Payla=C5=9Ft=C4=B1=C4=9F=C4=B1n=C4=B1z "Kod incelemesinde dikkat edilmesi ger=
+ekenler" g=C3=B6nderisi bu hafta 128 g=C3=B6r=C3=BCnt=C3=BCleme ald=C4=B1.
+
+G=C3=B6nderinizin performans=C4=B1n=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek i=C3=A7=
+in:
+https://www.linkedin.com/comm/network/subscribe?email=3Dmerve.ozturk%40exampl=
+e.com&lipi=3Durn%3Ali%3Apage%3Aemail_email_guest_digest_01%3B9f2a7c4e-1b3d-4f=
+6a-8c2e-7d9b1a5e3f60&midToken=3DAQG9x2K7pL4mN8vR&midSig=3D3tY6uI9oP2aS5dF8gH1=
+jK4lM7nQ0wE3rT6yU9iO2pA5sD8fG1hJ4kL7zX0cV3bN6m&trk=3Deml-email_guest_digest_0=
+1-header-0-profile_generic&trkEmail=3Deml-email_guest_digest_01-header-0-prof=
+ile_generic-null-9f2a7c4e%7E1b3d%7E4f6a%7E8c2e%7E7d9b1a5e3f60%7Eroot
+
+Bu bildirimi almak istemiyorsan=C4=B1z hesap ayarlar=C4=B1n=C4=B1zdan e-posta=
+ tercihlerinizi g=C3=BCncelleyebilirsiniz. Abonelikten =C3=A7=C4=B1kmak i=C3=
+=A7in:
+https://www.linkedin.com/comm/unsubscribe?code=3DAQG9x2K7pL4mN8vR&midToken=3D=
+AQG9x2K7pL4mN8vR&lipi=3Durn%3Ali%3Apage%3Aemail_email_guest_digest_01%3B9f2a7=
+c4e-1b3d-4f6a-8c2e-7d9b1a5e3f60&trk=3Deml-email_guest_digest_01-footer-0-unsu=
+bscribe
+
+LinkedIn
+
+--===============8642908079665711128==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Merhaba Merve,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Pa=
+yla=C5=9Ft=C4=B1=C4=9F=C4=B1n=C4=B1z &quot;Kod incelemesinde dikkat edilmesi =
+gerekenler&quot; g=C3=B6nderisi bu hafta 128 g=C3=B6r=C3=BCnt=C3=BCleme ald=
+=C4=B1.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">G=
+=C3=B6nderinizin performans=C4=B1n=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek i=C3=A7i=
+n:<br>
+<a href=3D"https://www.linkedin.com/comm/network/subscribe?email=3Dmerve.oztu=
+rk%40example.com&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_guest_digest_01%3B9=
+f2a7c4e-1b3d-4f6a-8c2e-7d9b1a5e3f60&amp;midToken=3DAQG9x2K7pL4mN8vR&amp;midSi=
+g=3D3tY6uI9oP2aS5dF8gH1jK4lM7nQ0wE3rT6yU9iO2pA5sD8fG1hJ4kL7zX0cV3bN6m&amp;trk=
+=3Deml-email_guest_digest_01-header-0-profile_generic&amp;trkEmail=3Deml-emai=
+l_guest_digest_01-header-0-profile_generic-null-9f2a7c4e%7E1b3d%7E4f6a%7E8c2e=
+%7E7d9b1a5e3f60%7Eroot" style=3D"color:#1a73e8;text-decoration:none;word-brea=
+k:break-all;">https://www.linkedin.com/comm/network/subscribe?email=3Dmerve.o=
+zturk%40example.com&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_guest_digest_01%=
+3B9f2a7c4e-1b3d-4f6a-8c2e-7d9b1a5e3f60&amp;midToken=3DAQG9x2K7pL4mN8vR&amp;mi=
+dSig=3D3tY6uI9oP2aS5dF8gH1jK4lM7nQ0wE3rT6yU9iO2pA5sD8fG1hJ4kL7zX0cV3bN6m&amp;=
+trk=3Deml-email_guest_digest_01-header-0-profile_generic&amp;trkEmail=3Deml-e=
+mail_guest_digest_01-header-0-profile_generic-null-9f2a7c4e%7E1b3d%7E4f6a%7E8=
+c2e%7E7d9b1a5e3f60%7Eroot</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Bu=
+ bildirimi almak istemiyorsan=C4=B1z hesap ayarlar=C4=B1n=C4=B1zdan e-posta t=
+ercihlerinizi g=C3=BCncelleyebilirsiniz. Abonelikten =C3=A7=C4=B1kmak i=C3=A7=
+in:<br>
+<a href=3D"https://www.linkedin.com/comm/unsubscribe?code=3DAQG9x2K7pL4mN8vR&=
+amp;midToken=3DAQG9x2K7pL4mN8vR&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_gues=
+t_digest_01%3B9f2a7c4e-1b3d-4f6a-8c2e-7d9b1a5e3f60&amp;trk=3Deml-email_guest_=
+digest_01-footer-0-unsubscribe" style=3D"color:#1a73e8;text-decoration:none;w=
+ord-break:break-all;">https://www.linkedin.com/comm/unsubscribe?code=3DAQG9x2=
+K7pL4mN8vR&amp;midToken=3DAQG9x2K7pL4mN8vR&amp;lipi=3Durn%3Ali%3Apage%3Aemail=
+_email_guest_digest_01%3B9f2a7c4e-1b3d-4f6a-8c2e-7d9b1a5e3f60&amp;trk=3Deml-e=
+mail_guest_digest_01-footer-0-unsubscribe</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Li=
+nkedIn</p></td></tr></table></td></tr></table></body></html>
+
+--===============8642908079665711128==--

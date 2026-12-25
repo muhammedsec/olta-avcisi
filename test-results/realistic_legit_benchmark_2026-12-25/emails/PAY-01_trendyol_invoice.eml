@@ -1,0 +1,83 @@
+From: Trendyol <siparis@trendyol.com>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?q?Sipari=C5=9Finiz_i=C3=A7in_e-Ar=C5=9Fiv_Faturan=C4=B1z?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <PAY-01-trendyol-invoice@trendyol.com>
+Return-Path: <bounce@trendyol.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id PAY01_trend for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@trendyol.com
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@trendyol.com designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=trendyol.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=trendyol.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=trendyol.com; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8682487467696669692=="
+
+--===============8682487467696669692==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba Merve,
+
+24 Aral=C4=B1k 2026 tarihli TY-84729163 numaral=C4=B1 sipari=C5=9Finizin e-Ar=
+=C5=9Fiv Faturan=C4=B1z haz=C4=B1rland=C4=B1.
+
+Fatura tutar=C4=B1: 1.249,90 TL
+=C3=96deme y=C3=B6ntemi: Kredi kart=C4=B1 (tek =C3=A7ekim)
+Teslimat: Standart teslimat
+
+Faturan=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek veya indirmek i=C3=A7in:
+https://www.trendyol.com/siparislerim/fatura?orderId=3D84729163&invoiceId=3DI=
+NV-2026-84729163&token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcmRlcklkIjo=
+4NDcyOTE2MywiZXhwIjoxNzY3MjQ3MjAwfQ.9qW2eR5tY8uI1oP4aS7dF0gH3jK6lZ9xC2vB5nM8m=
+Q1wE4rT7yU0iO3pA6sD9fG2h
+
+Faturan=C4=B1zla ilgili sorular=C4=B1n=C4=B1z i=C3=A7in Yard=C4=B1m Merkezi'n=
+i ziyaret edebilirsiniz.
+
+Trendyol
+
+--===============8682487467696669692==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Merhaba Merve,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">24=
+ Aral=C4=B1k 2026 tarihli TY-84729163 numaral=C4=B1 sipari=C5=9Finizin e-Ar=
+=C5=9Fiv Faturan=C4=B1z haz=C4=B1rland=C4=B1.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+tura tutar=C4=B1: 1.249,90 TL<br>
+=C3=96deme y=C3=B6ntemi: Kredi kart=C4=B1 (tek =C3=A7ekim)<br>
+Teslimat: Standart teslimat</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+turan=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek veya indirmek i=C3=A7in:<br>
+<a href=3D"https://www.trendyol.com/siparislerim/fatura?orderId=3D84729163&am=
+p;invoiceId=3DINV-2026-84729163&amp;token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXV=
+CJ9.eyJvcmRlcklkIjo4NDcyOTE2MywiZXhwIjoxNzY3MjQ3MjAwfQ.9qW2eR5tY8uI1oP4aS7dF0=
+gH3jK6lZ9xC2vB5nM8mQ1wE4rT7yU0iO3pA6sD9fG2h" style=3D"color:#1a73e8;text-deco=
+ration:none;word-break:break-all;">https://www.trendyol.com/siparislerim/fatu=
+ra?orderId=3D84729163&amp;invoiceId=3DINV-2026-84729163&amp;token=3DeyJhbGciO=
+iJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcmRlcklkIjo4NDcyOTE2MywiZXhwIjoxNzY3MjQ3MjAwf=
+Q.9qW2eR5tY8uI1oP4aS7dF0gH3jK6lZ9xC2vB5nM8mQ1wE4rT7yU0iO3pA6sD9fG2h</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+turan=C4=B1zla ilgili sorular=C4=B1n=C4=B1z i=C3=A7in Yard=C4=B1m Merkezi&#x2=
+7;ni ziyaret edebilirsiniz.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Tr=
+endyol</p></td></tr></table></td></tr></table></body></html>
+
+--===============8682487467696669692==--

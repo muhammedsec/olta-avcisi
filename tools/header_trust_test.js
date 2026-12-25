@@ -159,4 +159,30 @@ test("trusted genuine sender produces no negative risk bonus", () => {
   assert.equal(r.safe, undefined);
 });
 
+test("Gmail A-R with multiple DKIM passes (ESP + sender) is trusted and aligned", () => {
+  const hawkHostFrom = "Hawk Host <sales@hawkhost.com>";
+  const h = {
+    "authentication-results": "mx.google.com; dkim=pass header.i=@mandrillapp.com header.s=mte1; " +
+      "dkim=pass header.i=@hawkhost.com header.s=mte1; " +
+      "spf=pass (google.com: domain of bounce@mandrill.hawkhost.com designates 198.2.180.28 as permitted sender) smtp.mailfrom=bounce@mandrill.hawkhost.com; " +
+      "dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=hawkhost.com",
+    "dkim-signature": "v=1; a=rsa-sha256; d=hawkhost.com; s=mte1; b=abc",
+  };
+  const r = H.analyze(h, hawkHostFrom, context(h));
+  assert.equal(r.trusted, true);
+  assert.equal(r.auth.dkim, true);
+  assert.equal(r.aligned, true);
+  assert.deepEqual(r.verified_dkim_domains.sort(), ["hawkhost.com", "mandrillapp.com"]);
+});
+
+test("multiple DKIM clauses with a fail still fail closed on auth result", () => {
+  const h = {
+    "authentication-results": "mx.google.com; dkim=fail header.i=@mandrillapp.com; dkim=fail header.i=@hawkhost.com; " +
+      "spf=pass smtp.mailfrom=bounce@mandrill.hawkhost.com; dmarc=pass header.from=hawkhost.com",
+    "dkim-signature": "v=1; a=rsa-sha256; d=hawkhost.com; s=mte1; b=abc",
+  };
+  const r = H.analyze(h, "Hawk Host <sales@hawkhost.com>", context(h));
+  assert.equal(r.auth.dkim, false);
+});
+
 console.log(`\n${passed} header trust tests passed`);

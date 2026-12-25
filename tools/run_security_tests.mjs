@@ -20,6 +20,7 @@ const cases=[
  ["node",["tools/adapter_test.js"]],
  ["node",["tools/eml_test.js"]],
  ["node",["tools/url_defang_test.js"]],
+ ["node",["tools/realistic_legit_regression_test.js"]],
  ["python",["tools/browser_security_test.py"]]
 ];
 let failures=0;

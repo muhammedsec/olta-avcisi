@@ -1,0 +1,81 @@
+From: =?utf-8?q?=C4=B0nsan_Kaynaklar=C4=B1?= <ik@ornekfirma.com.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?q?Aral=C4=B1k_2026_maa=C5=9F_bordronuz_yay=C4=B1nland=C4=B1?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <CORP-01-hr-payslip@ornekfirma.com.tr>
+Return-Path: <bounce@ornekfirma.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id CORP01_hr_p for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@ornekfirma.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@ornekfirma.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=ornekfirma.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=ornekfirma.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ornekfirma.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5590267401198095560=="
+
+--===============5590267401198095560==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n Merve =C3=96zt=C3=BCrk,
+
+Aral=C4=B1k 2026 d=C3=B6nemine ait maa=C5=9F bordronuz =C4=B0K portal=C4=B1nd=
+a yay=C4=B1nlanm=C4=B1=C5=9Ft=C4=B1r. Bordronuzu g=C3=B6r=C3=BCnt=C3=BClemek =
+i=C3=A7in a=C5=9Fa=C4=9F=C4=B1daki ba=C4=9Flant=C4=B1y=C4=B1 kullanabilirsini=
+z:
+
+https://portal.ornekfirma.com.tr/ik/bordro/2026-12?token=3DeyJhbGciOiJIUzI1Ni=
+IsInR5cCI6IkpXVCJ9.eyJlbXBsb3llZUlkIjoiNDg3MjkxNjMiLCJkb25lbSI6IjIwMjYtMTIiLC=
+JleHAiOjE3NjcyNDcyMDB9.7kL2mN5pQ8rS1tU4vW7xY0zA3bC6dE9fG2hJ5kM8nP1qR4sT7uV0wX=
+3yZ6aB9cD2eF5gH8jK1
+
+Ba=C4=9Flant=C4=B1 7 g=C3=BCn ge=C3=A7erlidir. Bordro bilgileriniz gizlidir; =
+ba=C4=9Flant=C4=B1y=C4=B1 ba=C5=9Fkalar=C4=B1yla payla=C5=9Fmay=C4=B1n=C4=B1z.
+
+=C4=B0nsan Kaynaklar=C4=B1 Departman=C4=B1
+=C3=96rnek Firma A.=C5=9E.
+
+--===============5590267401198095560==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Say=C4=B1n Merve =C3=96zt=C3=BCrk,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ar=
+al=C4=B1k 2026 d=C3=B6nemine ait maa=C5=9F bordronuz =C4=B0K portal=C4=B1nda =
+yay=C4=B1nlanm=C4=B1=C5=9Ft=C4=B1r. Bordronuzu g=C3=B6r=C3=BCnt=C3=BClemek i=
+=C3=A7in a=C5=9Fa=C4=9F=C4=B1daki ba=C4=9Flant=C4=B1y=C4=B1 kullanabilirsiniz=
+:</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;"><a=
+ href=3D"https://portal.ornekfirma.com.tr/ik/bordro/2026-12?token=3DeyJhbGciO=
+iJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbXBsb3llZUlkIjoiNDg3MjkxNjMiLCJkb25lbSI6IjIwM=
+jYtMTIiLCJleHAiOjE3NjcyNDcyMDB9.7kL2mN5pQ8rS1tU4vW7xY0zA3bC6dE9fG2hJ5kM8nP1qR=
+4sT7uV0wX3yZ6aB9cD2eF5gH8jK1" style=3D"color:#1a73e8;text-decoration:none;wor=
+d-break:break-all;">https://portal.ornekfirma.com.tr/ik/bordro/2026-12?token=
+=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbXBsb3llZUlkIjoiNDg3MjkxNjMiLCJkb=
+25lbSI6IjIwMjYtMTIiLCJleHAiOjE3NjcyNDcyMDB9.7kL2mN5pQ8rS1tU4vW7xY0zA3bC6dE9fG=
+2hJ5kM8nP1qR4sT7uV0wX3yZ6aB9cD2eF5gH8jK1</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ba=
+=C4=9Flant=C4=B1 7 g=C3=BCn ge=C3=A7erlidir. Bordro bilgileriniz gizlidir; ba=
+=C4=9Flant=C4=B1y=C4=B1 ba=C5=9Fkalar=C4=B1yla payla=C5=9Fmay=C4=B1n=C4=B1z.<=
+/p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">=
+=C4=B0nsan Kaynaklar=C4=B1 Departman=C4=B1<br>
+=C3=96rnek Firma A.=C5=9E.</p></td></tr></table></td></tr></table></body></ht=
+ml>
+
+--===============5590267401198095560==--

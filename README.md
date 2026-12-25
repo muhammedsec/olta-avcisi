@@ -90,6 +90,9 @@ node run_eval.js --out results.jsonl
 python final.py results.jsonl
 ```
 
+Realist meşru (HAM) e-posta benchmark raporu (20 sentetik zor e-posta, önce/sonra):
+[test-results/realistic_legit_benchmark_2026-12-25/REPORT.md](test-results/realistic_legit_benchmark_2026-12-25/REPORT.md)
+
 ## Gizlilik ve güvenlik
 
 - E-posta gövdesi, başlıkları, bağlantıları ve ek baytları hiçbir sunucuya gönderilmez.

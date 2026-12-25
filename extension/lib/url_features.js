@@ -15,6 +15,15 @@
     "facebook","whatsapp","netflix","spotify","google","gmail","microsoft","outlook",
     "apple","icloud","openai","chatgpt","github","binance","coinbase","edevlet","sgk","gib","uyap"];
 
+  // Resmî marka→domain eşlemesi (path/subdomain marka bayrağının yanlış ateşlenmesini önler).
+  // Ör. turkiye.gov.tr/edevlet-basvuru... resmî e-Devlet yoludur; "path'te marka" değildir.
+  const OFFICIAL_BRAND_DOMAINS = {
+    edevlet: ["turkiye.gov.tr", "edevlet.gov.tr"],
+    sgk: ["sgk.gov.tr"],
+    gib: ["gib.gov.tr"],
+    uyap: ["uyap.gov.tr"],
+  };
+
   const SHORTENERS = new Set(["bit.ly","tinyurl.com","goo.gl","t.co","ow.ly","is.gd","buff.ly","rebrand.ly",
     "cutt.ly","rb.gy","shorturl.at","tiny.cc","lnkd.in","t.ly","kisa.link","etk.link","kisalt.co",
     "s4w.in","qrc.sh"]);
@@ -102,6 +111,18 @@
   }
 
   function sld(host) { return splitHost(host).domain; }
+
+  function registeredHost(host) {
+    const hs = splitHost(host);
+    return hs.suffix ? hs.domain + "." + hs.suffix : hs.domain;
+  }
+
+  function isOfficialBrandHost(brand, host) {
+    const regHost = registeredHost(host);
+    const fam = (root.PGMailRules && root.PGMailRules.BRAND_FAMILY_DOMAINS &&
+      root.PGMailRules.BRAND_FAMILY_DOMAINS[brand]) || OFFICIAL_BRAND_DOMAINS[brand] || [];
+    return fam.some((d) => d === regHost || d === host);
+  }
 
   // ─────────────────────────── yardımcılar ───────────────────────────
   function entropy(s) {
@@ -250,7 +271,7 @@
     const sldv = sld(domain);
     if (!BRANDS.some((b) => b && sldv.includes(b))) {
       const np = trNorm(pathLower);
-      if (BRANDS.some((b) => b && b.length >= 5 && np.includes(b))) hit = 1;
+      if (BRANDS.some((b) => b && b.length >= 5 && np.includes(b) && !isOfficialBrandHost(b, domain))) hit = 1;
     }
     f.path_brand_hit = hit;
 
@@ -270,7 +291,7 @@
         subPart = parts.length >= 4 ? parts.slice(0, -3).join(".") : "";
       }
       const subNorm = trNorm(subPart.replace(/[-._]/g, ""));
-      if (BRANDS.some((b) => b && b.length >= 4 && subNorm.includes(b))) subHit = 1;
+      if (BRANDS.some((b) => b && b.length >= 4 && subNorm.includes(b) && !isOfficialBrandHost(b, domain))) subHit = 1;
     }
     f.subdomain_brand_hit = subHit;
 

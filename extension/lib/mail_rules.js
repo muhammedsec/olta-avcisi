@@ -77,6 +77,13 @@
     linkedin: ["linkedin.com", "microsoft.com"],
     proton: ["proton.me", "protonmail.com"],
     protonmail: ["proton.me", "protonmail.com"],
+    // Resmî kamu markaları: görünen ad ile alan adı aynı kuruma ait olabilir.
+    // (Ör. "e-Devlet" ↔ turkiye.gov.tr; aksi hâlde sicil katmanı resmî göndereni
+    // display-name spoof sanıp güvenilir alıcı başlığında gereksiz uyarı üretiyordu.)
+    edevlet: ["turkiye.gov.tr", "edevlet.gov.tr"],
+    sgk: ["sgk.gov.tr"],
+    gib: ["gib.gov.tr"],
+    uyap: ["uyap.gov.tr"],
   };
   // ESP / ödeme aracısı domainleri: marka adına işlem maili gönderirken From kendi domainidir.
   const RELAY_DOMAINS = new Set([
@@ -417,6 +424,13 @@
         if (rest && rest.length >= 3 && /^[a-z]+$/.test(rest)) return true;
         const pre = regSld.endsWith(tok) ? regSld.slice(0, regSld.length - tok.length) : null;
         if (pre && pre.length >= 3 && /^[a-z]+$/.test(pre)) return true;
+        // Ters yön: sicil token'ı, kayıtlı alan adının Türkçe ek almış hâli olabilir.
+        // Ör. "Türkiye İş Bankası" → isbankasi; kayıtlı SLD = isbank (resmî domain).
+        // Yalnız kısa (2–6 harf) ve yalnız harflerden oluşan ek kabul edilir; böylece
+        // "isbank" önekini taşıyan rastgele saldırgan domainleri (isbank-security vb.)
+        // bu istisnadan yararlanamaz.
+        const suffix = tok.startsWith(regSld) ? tok.slice(regSld.length) : null;
+        if (suffix && suffix.length >= 2 && suffix.length <= 6 && /^[a-z]+$/.test(suffix)) return true;
         return false;
       };
       if (!legitRelay) {

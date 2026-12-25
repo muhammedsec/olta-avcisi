@@ -1,0 +1,83 @@
+From: Mehmet Kaya <mehmet.kaya@ornekfirma.com.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?b?VG9wbGFudMSxIGRhdmV0aTogMjAyNyBiw7x0w6dlIGRlxJ9lcmxl?=
+ =?utf-8?q?ndirmesi?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <CORP-02-teams-meeting@ornekfirma.com.tr>
+Return-Path: <bounce@ornekfirma.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id CORP02_team for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@ornekfirma.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@ornekfirma.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=ornekfirma.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=ornekfirma.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ornekfirma.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0693426663288002218=="
+
+--===============0693426663288002218==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba Merve,
+
+26 Aral=C4=B1k 2026 Cuma g=C3=BCn=C3=BC 10:00=E2=80=9311:30 aras=C4=B1nda 202=
+7 b=C3=BCt=C3=A7e de=C4=9Ferlendirmesi i=C3=A7in =C3=A7evrimi=C3=A7i toplant=
+=C4=B1 yapaca=C4=9F=C4=B1z. Kat=C4=B1l=C4=B1m=C4=B1n=C4=B1z=C4=B1 bekliyorum.
+
+Toplant=C4=B1ya kat=C4=B1lmak i=C3=A7in:
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTk4NzI5MTYzLWI2YzQtNG=
+Y1Mi1hOGQ3LTViM2M0ZDU2YjEyM%40thread.v2/0?context=3D%7B%22Tid%22%3A%22a1b2c3d=
+4-e5f6-4789-abcd-0123456789ab%22%2C%22Oid%22%3A%2284729163-1234-4567-89ab-cde=
+f01234567%22%7D
+
+Toplant=C4=B1 kimli=C4=9Fi: 418 739 265 02
+Parola: 7Qm2Xr
+
+G=C3=B6r=C3=BC=C5=9Fmek =C3=BCzere,
+Mehmet Kaya
+Finans Direkt=C3=B6r=C3=BC
+
+--===============0693426663288002218==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Merhaba Merve,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">26=
+ Aral=C4=B1k 2026 Cuma g=C3=BCn=C3=BC 10:00=E2=80=9311:30 aras=C4=B1nda 2027 =
+b=C3=BCt=C3=A7e de=C4=9Ferlendirmesi i=C3=A7in =C3=A7evrimi=C3=A7i toplant=C4=
+=B1 yapaca=C4=9F=C4=B1z. Kat=C4=B1l=C4=B1m=C4=B1n=C4=B1z=C4=B1 bekliyorum.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">To=
+plant=C4=B1ya kat=C4=B1lmak i=C3=A7in:<br>
+<a href=3D"https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTk4NzI5MTY=
+zLWI2YzQtNGY1Mi1hOGQ3LTViM2M0ZDU2YjEyM%40thread.v2/0?context=3D%7B%22Tid%22%3=
+A%22a1b2c3d4-e5f6-4789-abcd-0123456789ab%22%2C%22Oid%22%3A%2284729163-1234-45=
+67-89ab-cdef01234567%22%7D" style=3D"color:#1a73e8;text-decoration:none;word-=
+break:break-all;">https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTk4=
+NzI5MTYzLWI2YzQtNGY1Mi1hOGQ3LTViM2M0ZDU2YjEyM%40thread.v2/0?context=3D%7B%22T=
+id%22%3A%22a1b2c3d4-e5f6-4789-abcd-0123456789ab%22%2C%22Oid%22%3A%2284729163-=
+1234-4567-89ab-cdef01234567%22%7D</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">To=
+plant=C4=B1 kimli=C4=9Fi: 418 739 265 02<br>
+Parola: 7Qm2Xr</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">G=
+=C3=B6r=C3=BC=C5=9Fmek =C3=BCzere,<br>
+Mehmet Kaya<br>
+Finans Direkt=C3=B6r=C3=BC</p></td></tr></table></td></tr></table></body></ht=
+ml>
+
+--===============0693426663288002218==--

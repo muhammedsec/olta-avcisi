@@ -1,0 +1,88 @@
+From: Enerjisa <bilgi@enerjisa.com.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: Elektrik =?utf-8?b?ZmF0dXJhbsSxeiBoYXrEsXIg4oCUIHNvbiDDtmRlbWUgMzAg?=
+ =?utf-8?q?Aral=C4=B1k?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <PAY-02-enerjisa-bill@enerjisa.com.tr>
+Return-Path: <bounce@enerjisa.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id PAY02_enerj for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@enerjisa.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@enerjisa.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=enerjisa.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=enerjisa.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=enerjisa.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6847418923624712783=="
+
+--===============6847418923624712783==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n Merve =C3=96zt=C3=BCrk,
+
+01=E2=80=9330 Kas=C4=B1m 2026 d=C3=B6nemine ait elektrik faturan=C4=B1z haz=
+=C4=B1rlanm=C4=B1=C5=9Ft=C4=B1r.
+
+Fatura tutar=C4=B1: 842,60 TL
+Son =C3=B6deme tarihi: 30 Aral=C4=B1k 2026
+Tesisat numaras=C4=B1: 847291635001
+
+Faturan=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek ve =C3=B6deme yapmak i=C3=A7=
+in:
+https://www.enerjisa.com.tr/hesabim/fatura/odeme?tesisatNo=3D847291635001&don=
+em=3D202611&tutar=3D842.60&token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0Z=
+XNpc2F0IjoiODQ3MjkxNjM1MDAxIiwiZXhwIjoxNzY3MTUwODAwfQ.3cF6hJ9kL2mN5pQ8rS1tV4w=
+X7yZ0aB3cD6eF9gH2jK5lM8nP1qR4sT7uV0wX3yZ6a
+
+Otomatik =C3=B6deme talimat=C4=B1n=C4=B1z varsa bu bildirimi dikkate almay=C4=
+=B1n=C4=B1z.
+
+Enerjisa M=C3=BC=C5=9Fteri Hizmetleri
+
+--===============6847418923624712783==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Say=C4=B1n Merve =C3=96zt=C3=BCrk,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">01=
+=E2=80=9330 Kas=C4=B1m 2026 d=C3=B6nemine ait elektrik faturan=C4=B1z haz=C4=
+=B1rlanm=C4=B1=C5=9Ft=C4=B1r.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+tura tutar=C4=B1: 842,60 TL<br>
+Son =C3=B6deme tarihi: 30 Aral=C4=B1k 2026<br>
+Tesisat numaras=C4=B1: 847291635001</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+turan=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek ve =C3=B6deme yapmak i=C3=A7in=
+:<br>
+<a href=3D"https://www.enerjisa.com.tr/hesabim/fatura/odeme?tesisatNo=3D84729=
+1635001&amp;donem=3D202611&amp;tutar=3D842.60&amp;token=3DeyJhbGciOiJIUzI1NiI=
+sInR5cCI6IkpXVCJ9.eyJ0ZXNpc2F0IjoiODQ3MjkxNjM1MDAxIiwiZXhwIjoxNzY3MTUwODAwfQ.=
+3cF6hJ9kL2mN5pQ8rS1tV4wX7yZ0aB3cD6eF9gH2jK5lM8nP1qR4sT7uV0wX3yZ6a" style=3D"c=
+olor:#1a73e8;text-decoration:none;word-break:break-all;">https://www.enerjisa=
+.com.tr/hesabim/fatura/odeme?tesisatNo=3D847291635001&amp;donem=3D202611&amp;=
+tutar=3D842.60&amp;token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZXNpc2F0I=
+joiODQ3MjkxNjM1MDAxIiwiZXhwIjoxNzY3MTUwODAwfQ.3cF6hJ9kL2mN5pQ8rS1tV4wX7yZ0aB3=
+cD6eF9gH2jK5lM8nP1qR4sT7uV0wX3yZ6a</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ot=
+omatik =C3=B6deme talimat=C4=B1n=C4=B1z varsa bu bildirimi dikkate almay=C4=
+=B1n=C4=B1z.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">En=
+erjisa M=C3=BC=C5=9Fteri Hizmetleri</p></td></tr></table></td></tr></table></=
+body></html>
+
+--===============6847418923624712783==--

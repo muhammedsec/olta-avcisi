@@ -1,0 +1,1 @@
+{"id": "PROBE-01_direct_corp_reset", "path": "probes/PROBE-01_direct_corp_reset.eml", "label": 0, "track": "probe", "category": "sifre_sifirlama_probe", "difficulty": "hard", "note": "Popüler olmayan şirket domaininden doğrudan şifre sıfırlama; aynı-domain uzun token URL."}

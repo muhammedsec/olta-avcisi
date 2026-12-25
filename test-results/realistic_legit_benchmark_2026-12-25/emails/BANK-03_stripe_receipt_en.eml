@@ -1,0 +1,77 @@
+From: Stripe <receipts@stripe.com>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: Your receipt from Acme Cloud
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <BANK-03-stripe-receipt-en@stripe.com>
+Return-Path: <bounce@stripe.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id BANK03_stri for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@stripe.com
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@stripe.com designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=stripe.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=stripe.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=stripe.com; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1485400329659760319=="
+
+--===============1485400329659760319==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Merve,
+
+Thanks for your payment of =E2=82=BA1,249.90 to Acme Cloud on December 24, 20=
+26.
+
+Invoice number: AC-2026-1248
+Payment method: Visa =E2=80=A2=E2=80=A2=E2=80=A2=E2=80=A2 4821
+Receipt URL:
+https://pay.stripe.com/receipts/acct_1Nx8K2LkP9qR/Ch2k9v4mT7xQ?receipt_token=
+=3Dch_3Q2k9v4mT7xQ1r5s6t7u8v9w&utm_source=3Demail&utm_medium=3Dreceipt
+
+You can view or download your receipt at any time using the link above. If yo=
+u have questions about this charge, reply to this email or contact Acme Cloud=
+ support.
+
+Stripe, Inc.
+
+--===============1485400329659760319==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Hi Merve,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Th=
+anks for your payment of =E2=82=BA1,249.90 to Acme Cloud on December 24, 2026=
+.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">In=
+voice number: AC-2026-1248<br>
+Payment method: Visa =E2=80=A2=E2=80=A2=E2=80=A2=E2=80=A2 4821<br>
+Receipt URL:<br>
+<a href=3D"https://pay.stripe.com/receipts/acct_1Nx8K2LkP9qR/Ch2k9v4mT7xQ?rec=
+eipt_token=3Dch_3Q2k9v4mT7xQ1r5s6t7u8v9w&amp;utm_source=3Demail&amp;utm_mediu=
+m=3Dreceipt" style=3D"color:#1a73e8;text-decoration:none;word-break:break-all=
+;">https://pay.stripe.com/receipts/acct_1Nx8K2LkP9qR/Ch2k9v4mT7xQ?receipt_tok=
+en=3Dch_3Q2k9v4mT7xQ1r5s6t7u8v9w&amp;utm_source=3Demail&amp;utm_medium=3Drece=
+ipt</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Yo=
+u can view or download your receipt at any time using the link above. If you =
+have questions about this charge, reply to this email or contact Acme Cloud s=
+upport.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">St=
+ripe, Inc.</p></td></tr></table></td></tr></table></body></html>
+
+--===============1485400329659760319==--

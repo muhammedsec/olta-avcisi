@@ -1,0 +1,36 @@
+From: Garanti BBVA <bilgi@garantibbva.com.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: Kart harcama bildirimi
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <BANK-01-garanti-card-alert@garantibbva.com.tr>
+Return-Path: <bounce@garantibbva.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id BANK01_gara for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@garantibbva.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@garantibbva.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=garantibbva.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=garantibbva.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=garantibbva.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Say=C4=B1n Merve =C3=96zt=C3=BCrk,
+
+Garanti BBVA kredi kart=C4=B1n=C4=B1zla 1.249,90 TL tutar=C4=B1nda harcama ya=
+p=C4=B1lm=C4=B1=C5=9Ft=C4=B1r.
+
+=C4=B0=C5=9Fyeri: TEKNOLOJ=C4=B0 MARKET A.=C5=9E.
+Tarih: 24.12.2026 18:42
+Kart: **** **** **** 4821
+
+Kart=C4=B1n=C4=B1z=C4=B1 siz kullanmad=C4=B1ysan=C4=B1z mobil uygulamam=C4=B1=
+zdaki "Kart=C4=B1m=C4=B1 Dondur" =C3=B6zelli=C4=9Fini kullanabilir veya 444 0=
+ 333'=C3=BC arayabilirsiniz.
+
+Garanti BBVA

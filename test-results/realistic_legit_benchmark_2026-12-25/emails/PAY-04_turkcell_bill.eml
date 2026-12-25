@@ -1,0 +1,80 @@
+From: Turkcell <bilgi@turkcell.com.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?q?Ayl=C4=B1k_faturan=C4=B1z_haz=C4=B1r?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <PAY-04-turkcell-bill@turkcell.com.tr>
+Return-Path: <bounce@turkcell.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id PAY04_turkc for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@turkcell.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@turkcell.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=turkcell.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=turkcell.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=turkcell.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0609822902805199374=="
+
+--===============0609822902805199374==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n Merve =C3=96zt=C3=BCrk,
+
+2026 Aral=C4=B1k d=C3=B6nemi Turkcell faturan=C4=B1z 489,75 TL olarak haz=C4=
+=B1rlanm=C4=B1=C5=9Ft=C4=B1r. Son =C3=B6deme tarihi 28 Aral=C4=B1k 2026'd=C4=
+=B1r.
+
+Fatura detaylar=C4=B1n=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek ve =C3=B6deme=
+ yapmak i=C3=A7in:
+https://www.turkcell.com.tr/hesabim/fatura?donem=3D202612&hatNo=3D05320000000=
+&tutar=3D489.75&token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb25lbSI6IjIw=
+MjYxMiIsImV4cCI6MTc2NzE1MDgwMH0.2bE5gH8jK1lM4nP7qR0sT3uV6wX9yZ2aB5cD8eF1gH4jK=
+7lM0nP3qR6sT9uV2wX5yZ8aB
+
+Faturan=C4=B1zla ilgili sorular=C4=B1n=C4=B1z i=C3=A7in 532'yi arayabilirsini=
+z.
+
+Turkcell
+
+--===============0609822902805199374==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Say=C4=B1n Merve =C3=96zt=C3=BCrk,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">20=
+26 Aral=C4=B1k d=C3=B6nemi Turkcell faturan=C4=B1z 489,75 TL olarak haz=C4=B1=
+rlanm=C4=B1=C5=9Ft=C4=B1r. Son =C3=B6deme tarihi 28 Aral=C4=B1k 2026&#x27;d=
+=C4=B1r.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+tura detaylar=C4=B1n=C4=B1z=C4=B1 g=C3=B6r=C3=BCnt=C3=BClemek ve =C3=B6deme y=
+apmak i=C3=A7in:<br>
+<a href=3D"https://www.turkcell.com.tr/hesabim/fatura?donem=3D202612&amp;hatN=
+o=3D05320000000&amp;tutar=3D489.75&amp;token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6Ik=
+pXVCJ9.eyJkb25lbSI6IjIwMjYxMiIsImV4cCI6MTc2NzE1MDgwMH0.2bE5gH8jK1lM4nP7qR0sT3=
+uV6wX9yZ2aB5cD8eF1gH4jK7lM0nP3qR6sT9uV2wX5yZ8aB" style=3D"color:#1a73e8;text-=
+decoration:none;word-break:break-all;">https://www.turkcell.com.tr/hesabim/fa=
+tura?donem=3D202612&amp;hatNo=3D05320000000&amp;tutar=3D489.75&amp;token=3Dey=
+JhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb25lbSI6IjIwMjYxMiIsImV4cCI6MTc2NzE1MD=
+gwMH0.2bE5gH8jK1lM4nP7qR0sT3uV6wX9yZ2aB5cD8eF1gH4jK7lM0nP3qR6sT9uV2wX5yZ8aB</=
+a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+turan=C4=B1zla ilgili sorular=C4=B1n=C4=B1z i=C3=A7in 532&#x27;yi arayabilirs=
+iniz.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Tu=
+rkcell</p></td></tr></table></td></tr></table></body></html>
+
+--===============0609822902805199374==--

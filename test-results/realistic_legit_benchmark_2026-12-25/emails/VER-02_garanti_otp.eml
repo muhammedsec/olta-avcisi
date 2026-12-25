@@ -1,0 +1,29 @@
+From: Garanti BBVA <bilgi@garantibbva.com.tr>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: =?utf-8?b?xLDFn2xlbSBkb8SfcnVsYW1h?= kodunuz
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <VER-02-garanti-otp@garantibbva.com.tr>
+Return-Path: <bounce@garantibbva.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id VER02_garan for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@garantibbva.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@garantibbva.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=garantibbva.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=garantibbva.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=garantibbva.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Say=C4=B1n m=C3=BC=C5=9Fterimiz,
+
+=C4=B0nternet bankac=C4=B1l=C4=B1=C4=9F=C4=B1 i=C5=9Fleminizi onaylaman=C4=B1=
+z i=C3=A7in tek kullan=C4=B1ml=C4=B1k do=C4=9Frulama kodunuz: 736284
+
+Bu kodu banka =C3=A7al=C4=B1=C5=9Fanlar=C4=B1 dahil kimseyle payla=C5=9Fmay=
+=C4=B1n.

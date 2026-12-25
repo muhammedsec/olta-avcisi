@@ -111,6 +111,13 @@
     return "düşük";
   }
 
+  function urlRegisteredDomain(rawUrl) {
+    try {
+      const h = new URL(rawUrl).hostname.toLowerCase();
+      return root.PGMailRules ? root.PGMailRules.registeredDomain(h) : h;
+    } catch { return ""; }
+  }
+
   /**
    * @param {object} o
    *  textProb   : metin modeli olasılığı (0-1)
@@ -173,6 +180,15 @@
     const famText = textAdj >= 0.70;
     const famUrl = intel || (urlScore >= 80 && bestFlags.length >= 2);
     const famRule = ruleDelta >= 20;
+    // Aynı gönderen alan adı + sıfır yapısal URL bayrağı: URL modelinin ham skoru (uzun token/
+    // query nedeniyle 90–100 çıkabilir) tek başına karantina kanıtı sayılmaz. Güçlü BEC/işlem
+    // kuralı veya güçlü negatif işlemsel bağlam varsa karantina yerine uyarı bandına düşer.
+    const bestHostReg = best ? urlRegisteredDomain(best.effective_url || best.url) : "";
+    const fromReg = o.mail_from_domain && root.PGMailRules
+      ? root.PGMailRules.registeredDomain(o.mail_from_domain) : "";
+    const sameSenderReg = !!(fromReg && bestHostReg && fromReg === bestHostReg);
+    const sameSenderNoFlags = nFlags === 0 && sameSenderReg;
+    const rawUrlQuarantineBlocked = sameSenderNoFlags && (famRule || ruleDelta <= -25);
 
     // ── F-GENEL yamalar (domain allowlist YOK, kanıt bazlı) ──
     const hdrOk = !!(hdr && hdr.trusted === true && hdr.available && hdr.auth.spf === true && hdr.auth.dkim === true &&
@@ -185,6 +201,12 @@
     // 550k'lık sicil havuzu kişi adı/genel kelime de içerdiği için tek başına yetmez.
     const dbVerifiedContext = !!(hdr && hdr.trusted === true);
     const dbFloor = dbHit && (o.display_brand_tier === "curated" || dbVerifiedContext);
+    // Politika (gerçek vaka: SaaS e-posta doğrulama): alıcı kaynaklı SPF+DKIM+DMARC hizalı
+    // doğrulanmış + bağlantı gönderenle aynı kayıtlı domainde + güçlü yapısal URL bayrağı yok
+    // ise karantina yerine uyarı bandı. Otomatik safe YAPILMAZ: saldırgan kendi domainini
+    // aynı yapıyla kullanabilir; uyarı bandı kullanıcıyı bilgilendirmeye devam eder.
+    const verifiedSameDomainNoStrong = !!(hdrOk && sameSenderReg && nStrong === 0 &&
+      !intel && !dbHit);
     // Meşru bülten/bildirim bağlamı: aynı alan adından unsubscribe/preference URL'si + güçlü
     // negatif kural (list-unsubscribe/newsletter) + hiç yapısal URL bayrağı yoksa metin-tek
     // uyarı eşiği 0,95'e yükselir. Auth beyanına güvenmez; yalnız aynı domain ve URL yapısına bakar.
@@ -203,6 +225,7 @@
 
     let band = "safe";
     let policy = "";
+    let downgradedScore = null;
     if (intel) {
       band = "quarantine"; policy = "istihbarat kaydı (kanıt)";
     } else if (dbFloor && famText && archiveDownload) {
@@ -211,10 +234,11 @@
       policy = "display-name marka taklidi + arşiv indirme + yüksek metin kanıtı";
     } else if (famText && famUrl) {
       band = "quarantine"; policy = "metin + URL yapısal kanıtı";
-    } else if (famText && famRule && (urlScore >= 90 || hasNonPathFlag)) {
+    } else if (famText && famRule && (hasNonPathFlag || (urlScore >= 90 && !rawUrlQuarantineBlocked))) {
       // 3.5.10 (FP fuzz): eski kapı urlScore >= 50 idi; meşru bir IBAN/ödeme maili + popüler
       // bir dosya linki (ör. drive.google.com, 72 puan, 0 bayrak) bu kapıyı açıp karantinaya
-      // düşüyordu. Artık model skoru >= 90 veya en az bir yapısal URL bayrağı şart.
+      // düşüyordu. Artık model skoru >= 90 veya en az bir yapısal URL bayrağı şart;
+      // ayrıca aynı-domain + sıfır bayrakta ham model skoru karantina açamaz (rawUrlQuarantineBlocked).
       // 3.5.14: zayıf "giriş/ödeme yolu" path bayrağı tek başına URL kanıtı sayılmaz
       // (FP avı: Powerlife 69); ücretsiz hosting gibi diğer tek bayraklar korunur.
       band = "quarantine"; policy = "metin + güçlü kural + URL";
@@ -224,10 +248,11 @@
       band = "quarantine";
       score = Math.max(score, 85);
       policy = "yüksek metin + yüksek URL + yapısal kanıt";
-    } else if (urlScore >= 95 && (nStrong >= 1 || famText)) {
+    } else if (urlScore >= 95 && (nStrong >= 1 || (famText && !rawUrlQuarantineBlocked))) {
       // URL modeli neredeyse kesin + bağımsız bir doğrulama: ya yüksek kesinlikli
       // yapısal bayrak (punycode, marka taklidi, kısaltıcı hedefi, şüpheli TLD …)
-      // ya da metin modelinin aynı yöndeki kanıtı. Model tek başına karar vermez.
+      // ya da metin modelinin aynı yöndeki kanıtı. Model tek başına karar vermez;
+      // aynı-domain + sıfır bayrakta güçlü kural/negatif bağlam varsa ham skor yetmez.
       band = "quarantine";
       score = Math.max(score, 80);
       policy = nStrong >= 1
@@ -246,6 +271,14 @@
       // Güçlü negatif kural (bülten/OTP/işlemsel) varken metin-tek uyarı eşiği 0,95'e çıkar;
       // başlık doğrulaması olmasa da kısa işlemsel bildirimlerin FP'sini azaltır.
       band = "warning"; policy = "sınırlı kanıt (uyarı)";
+    }
+
+    if (band === "quarantine" && verifiedSameDomainNoStrong) {
+      band = "warning";
+      downgradedScore = Math.min(score, 79.9);
+      score = downgradedScore;
+      policy = "alıcı doğrulandı + aynı domain + güçlü yapısal URL kanıtı yok (karantina → uyarı)";
+      reasons.push("karantina yerine uyarı: alıcı SPF+DKIM+DMARC hizalı doğrulandı, bağlantı aynı kayıtlı domainde ve güçlü yapısal URL bayrağı yok");
     }
 
     // Metin + kural birlikte: gövde uzunluğundan bağımsız olarak yüksek model olasılığı (>=0,80)
@@ -293,6 +326,14 @@
       band = "safe";
       score = Math.min(score, 34);
       policy = "gönderen doğrulandı (SPF+DKIM+alignment) — metin şüphesi bastırıldı";
+    }
+
+    // Karantinadan uyarıya indirilen doğrulanmış aynı-domain vakası, sonraki bastırma
+    // adımlarıyla tekrar safe'e düşürülmez (politika: en fazla uyarı).
+    if (downgradedScore != null && band === "safe") {
+      band = "warning";
+      score = Math.max(score, downgradedScore);
+      policy = "alıcı doğrulandı + aynı domain + güçlü yapısal URL kanıtı yok (karantina → uyarı)";
     }
 
     // DISPLAY-NAME MARKA SPOOF: auth PASS ama görünen ad başka marka — klasik Gmail-relay

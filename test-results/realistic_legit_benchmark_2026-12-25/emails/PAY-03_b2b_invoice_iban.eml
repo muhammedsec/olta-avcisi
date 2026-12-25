@@ -1,0 +1,93 @@
+From: Muhasebe <muhasebe@ornekfirma.com.tr>
+To: =?utf-8?q?Sat=C4=B1n?= Alma <satin.alma@example.com>
+Subject: =?utf-8?q?=C3=96deme_bildirimi=3A_Aral=C4=B1k_faturas=C4=B1_ve_g?=
+ =?utf-8?q?=C3=BCncel?= IBAN bilgisi
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <PAY-03-b2b-invoice-iban@ornekfirma.com.tr>
+Return-Path: <bounce@ornekfirma.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id PAY03_b2b_i for 
+ =?utf-8?q?_?==?utf-8?q?=3CSat=C4=B1n?= Alma <satin.alma@example.com>>; Fri,
+ 25 Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@ornekfirma.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@ornekfirma.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=ornekfirma.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=ornekfirma.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ornekfirma.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1389077790185181318=="
+
+--===============1389077790185181318==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Say=C4=B1n yetkili,
+
+Aral=C4=B1k 2026 d=C3=B6nemine ait faturam=C4=B1z=C4=B1 ve =C3=B6deme talimat=
+=C4=B1m=C4=B1z=C4=B1 bilginize sunar=C4=B1z. Banka hesab=C4=B1m=C4=B1z de=C4=
+=9Fi=C5=9Fti=C4=9Fi i=C3=A7in bundan sonraki =C3=B6demelerinizi a=C5=9Fa=C4=
+=9F=C4=B1daki yeni IBAN numaram=C4=B1za yapman=C4=B1z=C4=B1 rica ederiz.
+
+Yeni IBAN numaram=C4=B1z: TR00 0000 0000 0000 0000 0000 00
+=C3=96denecek tutar: 18.450,00 TL
+Fatura numaras=C4=B1: ORN-2026-1248
+
+Fatura detaylar=C4=B1 i=C3=A7in:
+https://portal.ornekfirma.com.tr/fatura/2026-12?faturaNo=3DORN-2026-1248&toke=
+n=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmYXR1cmFObyI6Ik9STi0yMDI2LTEyNDgi=
+LCJleHAiOjE3NjcyNDcyMDB9.5dH8jK1lM4nP7qR0sT3uV6wX9yZ2aB5cD8eF1gH4jK7lM0nP3qR6=
+sT9uV2wX5yZ8a
+
+Ekteki faturay=C4=B1 kontrol edip =C3=B6deme talimat=C4=B1n=C4=B1z=C4=B1 g=C3=
+=BCncellemenizi rica ederiz.
+
+Sayg=C4=B1lar=C4=B1m=C4=B1zla,
+Muhasebe Departman=C4=B1
+=C3=96rnek Firma A.=C5=9E.
+
+--===============1389077790185181318==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Say=C4=B1n yetkili,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ar=
+al=C4=B1k 2026 d=C3=B6nemine ait faturam=C4=B1z=C4=B1 ve =C3=B6deme talimat=
+=C4=B1m=C4=B1z=C4=B1 bilginize sunar=C4=B1z. Banka hesab=C4=B1m=C4=B1z de=C4=
+=9Fi=C5=9Fti=C4=9Fi i=C3=A7in bundan sonraki =C3=B6demelerinizi a=C5=9Fa=C4=
+=9F=C4=B1daki yeni IBAN numaram=C4=B1za yapman=C4=B1z=C4=B1 rica ederiz.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ye=
+ni IBAN numaram=C4=B1z: TR00 0000 0000 0000 0000 0000 00<br>
+=C3=96denecek tutar: 18.450,00 TL<br>
+Fatura numaras=C4=B1: ORN-2026-1248</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Fa=
+tura detaylar=C4=B1 i=C3=A7in:<br>
+<a href=3D"https://portal.ornekfirma.com.tr/fatura/2026-12?faturaNo=3DORN-202=
+6-1248&amp;token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmYXR1cmFObyI6Ik9ST=
+i0yMDI2LTEyNDgiLCJleHAiOjE3NjcyNDcyMDB9.5dH8jK1lM4nP7qR0sT3uV6wX9yZ2aB5cD8eF1=
+gH4jK7lM0nP3qR6sT9uV2wX5yZ8a" style=3D"color:#1a73e8;text-decoration:none;wor=
+d-break:break-all;">https://portal.ornekfirma.com.tr/fatura/2026-12?faturaNo=
+=3DORN-2026-1248&amp;token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmYXR1cmF=
+ObyI6Ik9STi0yMDI2LTEyNDgiLCJleHAiOjE3NjcyNDcyMDB9.5dH8jK1lM4nP7qR0sT3uV6wX9yZ=
+2aB5cD8eF1gH4jK7lM0nP3qR6sT9uV2wX5yZ8a</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ek=
+teki faturay=C4=B1 kontrol edip =C3=B6deme talimat=C4=B1n=C4=B1z=C4=B1 g=C3=
+=BCncellemenizi rica ederiz.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Sa=
+yg=C4=B1lar=C4=B1m=C4=B1zla,<br>
+Muhasebe Departman=C4=B1<br>
+=C3=96rnek Firma A.=C5=9E.</p></td></tr></table></td></tr></table></body></ht=
+ml>
+
+--===============1389077790185181318==--

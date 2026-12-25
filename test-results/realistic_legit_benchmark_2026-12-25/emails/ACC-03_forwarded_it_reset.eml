@@ -1,0 +1,99 @@
+From: =?utf-8?q?Ay=C5=9Fe?= Demir <ayse.demir@ornekfirma.com.tr>
+To: BT Destek <bt.destek@ornekfirma.com.tr>
+Subject: Fwd: =?utf-8?b?xZ5pZnJlIHPEsWbEsXJsYW1hIGJhxJ9sYW50xLFuxLF6?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <ACC-03-forwarded-it-reset@ornekfirma.com.tr>
+Return-Path: <bounce@ornekfirma.com.tr>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id ACC03_forwa for <BT Destek
+ <bt.destek@ornekfirma.com.tr>>; Fri, 25 Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@ornekfirma.com.tr
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@ornekfirma.com.tr designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=ornekfirma.com.tr; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=ornekfirma.com.tr
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ornekfirma.com.tr;
+ s=sel; t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3711919807674093015=="
+
+--===============3711919807674093015==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba,
+
+BT ekibinin g=C3=B6nderdi=C4=9Fi =C5=9Fifre s=C4=B1f=C4=B1rlama e-postas=C4=
+=B1n=C4=B1 iletiyorum. D=C3=BCn ak=C5=9Fam yeni i=C5=9F istasyonu kurulumu so=
+nras=C4=B1 hesab=C4=B1m kilitlenmi=C5=9Fti, ba=C4=9Flant=C4=B1 h=C3=A2l=C3=A2=
+ ge=C3=A7erli olabilir.
+
+=C4=B0yi =C3=A7al=C4=B1=C5=9Fmalar,
+Ay=C5=9Fe
+
+---------- Forwarded message ---------
+From: BT Destek <bt.destek@ornekfirma.com.tr>
+Date: 24 Aral=C4=B1k 2026 Per=C5=9Fembe 16:42
+Subject: =C5=9Eifre s=C4=B1f=C4=B1rlama ba=C4=9Flant=C4=B1n=C4=B1z
+To: Ay=C5=9Fe Demir <ayse.demir@ornekfirma.com.tr>
+
+Merhaba Ay=C5=9Fe,
+
+Kurumsal hesab=C4=B1n=C4=B1z i=C3=A7in =C5=9Fifre s=C4=B1f=C4=B1rlama ba=C4=
+=9Flant=C4=B1n=C4=B1z a=C5=9Fa=C4=9F=C4=B1dad=C4=B1r. Ba=C4=9Flant=C4=B1 30 d=
+akika i=C3=A7inde kullan=C4=B1lmal=C4=B1d=C4=B1r:
+https://sso.ornekfirma.com.tr/auth/reset?token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6=
+IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYSIsImV4cCI6MTc2=
+NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH6jK0nP5rT2vX8zA
+
+Sayg=C4=B1lar=C4=B1m=C4=B1zla,
+BT Destek
+
+--===============3711919807674093015==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Merhaba,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">BT=
+ ekibinin g=C3=B6nderdi=C4=9Fi =C5=9Fifre s=C4=B1f=C4=B1rlama e-postas=C4=B1n=
+=C4=B1 iletiyorum. D=C3=BCn ak=C5=9Fam yeni i=C5=9F istasyonu kurulumu sonras=
+=C4=B1 hesab=C4=B1m kilitlenmi=C5=9Fti, ba=C4=9Flant=C4=B1 h=C3=A2l=C3=A2 ge=
+=C3=A7erli olabilir.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">=
+=C4=B0yi =C3=A7al=C4=B1=C5=9Fmalar,<br>
+Ay=C5=9Fe</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">--=
+-------- Forwarded message ---------<br>
+From: BT Destek &lt;bt.destek@ornekfirma.com.tr&gt;<br>
+Date: 24 Aral=C4=B1k 2026 Per=C5=9Fembe 16:42<br>
+Subject: =C5=9Eifre s=C4=B1f=C4=B1rlama ba=C4=9Flant=C4=B1n=C4=B1z<br>
+To: Ay=C5=9Fe Demir &lt;ayse.demir@ornekfirma.com.tr&gt;</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Me=
+rhaba Ay=C5=9Fe,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ku=
+rumsal hesab=C4=B1n=C4=B1z i=C3=A7in =C5=9Fifre s=C4=B1f=C4=B1rlama ba=C4=9Fl=
+ant=C4=B1n=C4=B1z a=C5=9Fa=C4=9F=C4=B1dad=C4=B1r. Ba=C4=9Flant=C4=B1 30 dakik=
+a i=C3=A7inde kullan=C4=B1lmal=C4=B1d=C4=B1r:<br>
+<a href=3D"https://sso.ornekfirma.com.tr/auth/reset?token=3DeyJhbGciOiJIUzI1N=
+iIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYSIsI=
+mV4cCI6MTc2NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH6jK=
+0nP5rT2vX8zA" style=3D"color:#1a73e8;text-decoration:none;word-break:break-al=
+l;">https://sso.ornekfirma.com.tr/auth/reset?token=3DeyJhbGciOiJIUzI1NiIsInR5=
+cCI6IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYSIsImV4cCI6=
+MTc2NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH6jK0nP5rT2=
+vX8zA</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Sa=
+yg=C4=B1lar=C4=B1m=C4=B1zla,<br>
+BT Destek</p></td></tr></table></td></tr></table></body></html>
+
+--===============3711919807674093015==--

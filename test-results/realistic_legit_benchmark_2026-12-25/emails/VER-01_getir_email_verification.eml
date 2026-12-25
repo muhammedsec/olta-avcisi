@@ -1,0 +1,71 @@
+From: Getir <no-reply@getir.com>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: Getir =?utf-8?q?hesab=C4=B1n=C4=B1z_i=C3=A7in_do=C4=9Frulama?=
+ kodunuz
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <VER-01-getir-email-verification@getir.com>
+Return-Path: <bounce@getir.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id VER01_getir for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@getir.com
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@getir.com designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=getir.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=getir.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=getir.com; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7788760798246436369=="
+
+--===============7788760798246436369==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba,
+
+Getir hesab=C4=B1n=C4=B1z=C4=B1 do=C4=9Frulamak i=C3=A7in tek kullan=C4=B1ml=
+=C4=B1k do=C4=9Frulama kodunuz: 482913
+
+Kodu uygulamadaki ilgili alana girin veya a=C5=9Fa=C4=9F=C4=B1daki ba=C4=9Fla=
+nt=C4=B1y=C4=B1 kullan=C4=B1n:
+https://www.getir.com/hesap/dogrulama?code=3D482913&email=3Dmerve.ozturk%40ex=
+ample.com&utm_source=3Demail&utm_medium=3Dtransactional
+
+Bu kodu kimseyle payla=C5=9Fmay=C4=B1n. Kod 10 dakika ge=C3=A7erlidir.
+
+Getir
+
+--===============7788760798246436369==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Merhaba,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ge=
+tir hesab=C4=B1n=C4=B1z=C4=B1 do=C4=9Frulamak i=C3=A7in tek kullan=C4=B1ml=C4=
+=B1k do=C4=9Frulama kodunuz: 482913</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ko=
+du uygulamadaki ilgili alana girin veya a=C5=9Fa=C4=9F=C4=B1daki ba=C4=9Flant=
+=C4=B1y=C4=B1 kullan=C4=B1n:<br>
+<a href=3D"https://www.getir.com/hesap/dogrulama?code=3D482913&amp;email=3Dme=
+rve.ozturk%40example.com&amp;utm_source=3Demail&amp;utm_medium=3Dtransactiona=
+l" style=3D"color:#1a73e8;text-decoration:none;word-break:break-all;">https:/=
+/www.getir.com/hesap/dogrulama?code=3D482913&amp;email=3Dmerve.ozturk%40examp=
+le.com&amp;utm_source=3Demail&amp;utm_medium=3Dtransactional</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Bu=
+ kodu kimseyle payla=C5=9Fmay=C4=B1n. Kod 10 dakika ge=C3=A7erlidir.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Ge=
+tir</p></td></tr></table></td></tr></table></body></html>
+
+--===============7788760798246436369==--

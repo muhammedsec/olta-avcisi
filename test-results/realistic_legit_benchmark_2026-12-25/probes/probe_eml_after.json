@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "mode": "eml-import (offline harness parity)",
+  "extension": "extension (patched)",
+  "pipeline": {
+    "ready": true,
+    "popular": 10036,
+    "brand_tokens": 550958
+  },
+  "total": 1,
+  "ok": 1,
+  "fail": 0,
+  "bands": {
+    "quarantine": 1
+  },
+  "safe_rate": 0,
+  "warning_plus": 1,
+  "quarantine": 1,
+  "by_category": {
+    "sifre_sifirlama_probe": {
+      "n": 1,
+      "band": {
+        "quarantine": 1
+      },
+      "max_score": 80,
+      "ids": [
+        "PROBE-01_direct_corp_reset (quarantine, 80)"
+      ]
+    }
+  },
+  "non_safe": [
+    {
+      "id": "PROBE-01_direct_corp_reset",
+      "category": "sifre_sifirlama_probe",
+      "band": "quarantine",
+      "score": 80,
+      "text_prob": 0.9807,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "URL modeli çok yüksek + metin modeli kanıtı",
+      "url_flags": [],
+      "top_url": "https://sso.ornekfirma.com.tr/auth/reset?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJheXNlLmRlbWlyIiwidGVuYW50Ijoib3JuZWtmaXJtYSIsImV4cCI6MTc2NjY0MjQwMH0.7fK2mQ9xR4vT8nB1cD5eG0hJ3kL6pS2uW8yZ4aF7bM1qC9dE3gH6jK0nP5rT2vX8zA",
+      "reasons": [
+        "metin olasılığı %98 (44 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ✓ · DKIM ✓ · DMARC ✓ · hizalama beyanı · doğrulanmamış beyan",
+        "Başlık DMARC pass beyan ediyor — alıcı kanıtı yok, kimlik doğrulanmadı",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "DKIM d= yalnız imza domaini iddiasıdır; doğrulanmış dkim=pass sonucu ile ilişkilendirilmedi",
+        "en riskli URL 100/100; yapısal kanıt: 0",
+        "karar gerekçesi: URL modeli çok yüksek + metin modeli kanıtı",
+        "karantina gerekçesi: URL modeli çok yüksek + metin modeli kanıtı"
+      ]
+    }
+  ],
+  "top_scores": [
+    {
+      "id": "PROBE-01_direct_corp_reset",
+      "band": "quarantine",
+      "score": 80,
+      "text_prob": 0.9807,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "URL modeli çok yüksek + metin modeli kanıtı",
+      "url_flags": []
+    }
+  ]
+}

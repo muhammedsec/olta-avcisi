@@ -94,7 +94,10 @@
     if (parsed === null) return "";
     const clauses = parsed.split(";").slice(1).map((s) => s.trim()).filter(Boolean);
     if (!clauses.length || clauses.some((s) => !/^(?:none|[a-z][a-z0-9_-]*(?:\/\d+)?\s*=\s*[a-z][a-z0-9_-]*)(?=\s|$)/i.test(s))) return "";
-    for (const name of ["spf", "dkim", "dmarc", "arc"]) {
+    // Gmail A-R'de birden fazla DKIM imzası (ör. ESP + gönderen domaini) normaldir;
+    // her imza için ayrı dkim=pass satırı gelir. Diğer yöntemlerde çoklu kayıt
+    // (ör. iki dmarc=...) belirsizlik/spoof sinyali sayılmaya devam eder.
+    for (const name of ["spf", "dmarc", "arc"]) {
       if ((parsed.match(new RegExp(";\\s*" + name + "(?:/\\d+)?\\s*=", "gi")) || []).length > 1) return "";
     }
     return parsed;

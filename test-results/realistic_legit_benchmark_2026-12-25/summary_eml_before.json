@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-25",
+  "mode": "eml-import (offline harness parity)",
+  "extension": "extension (baseline 1c442b1)",
+  "pipeline": {
+    "ready": true,
+    "popular": 10036,
+    "brand_tokens": 550958
+  },
+  "total": 20,
+  "ok": 20,
+  "fail": 0,
+  "bands": {
+    "safe": 17,
+    "warning": 2,
+    "quarantine": 1
+  },
+  "safe_rate": 0.85,
+  "warning_plus": 3,
+  "quarantine": 1,
+  "by_category": {
+    "sifre_sifirlama": {
+      "n": 3,
+      "band": {
+        "safe": 2,
+        "warning": 1
+      },
+      "max_score": 62.5,
+      "ids": [
+        "ACC-04_trendyol_password_reset (warning, 62.5)"
+      ]
+    },
+    "sifre_sifirlama_iletme": {
+      "n": 1,
+      "band": {
+        "safe": 1
+      },
+      "max_score": 35.9,
+      "ids": []
+    },
+    "eposta_dogrulama": {
+      "n": 3,
+      "band": {
+        "safe": 3
+      },
+      "max_score": 50.8,
+      "ids": []
+    },
+    "odeme_fatura": {
+      "n": 4,
+      "band": {
+        "safe": 3,
+        "quarantine": 1
+      },
+      "max_score": 68.4,
+      "ids": [
+        "PAY-03_b2b_invoice_iban (quarantine, 68.4)"
+      ]
+    },
+    "uzun_guvenli_url": {
+      "n": 3,
+      "band": {
+        "safe": 3
+      },
+      "max_score": 54.6,
+      "ids": []
+    },
+    "banka_islem": {
+      "n": 3,
+      "band": {
+        "safe": 2,
+        "warning": 1
+      },
+      "max_score": 64.7,
+      "ids": [
+        "BANK-02_isbank_password_reset (warning, 64.7)"
+      ]
+    },
+    "kurumsal_ik": {
+      "n": 1,
+      "band": {
+        "safe": 1
+      },
+      "max_score": 43.8,
+      "ids": []
+    },
+    "kurumsal_toplanti": {
+      "n": 1,
+      "band": {
+        "safe": 1
+      },
+      "max_score": 33.5,
+      "ids": []
+    },
+    "kamu_edevlet": {
+      "n": 1,
+      "band": {
+        "safe": 1
+      },
+      "max_score": 35.1,
+      "ids": []
+    }
+  },
+  "non_safe": [
+    {
+      "id": "PAY-03_b2b_invoice_iban",
+      "category": "odeme_fatura",
+      "band": "quarantine",
+      "score": 68.4,
+      "text_prob": 0.7236,
+      "url_score": 100,
+      "rule_delta": 25,
+      "policy": "metin + güçlü kural + URL",
+      "url_flags": [],
+      "top_url": "https://portal.ornekfirma.com.tr/fatura/2026-12?faturaNo=ORN-2026-1248&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmYXR1cmFObyI6Ik9STi0yMDI2LTEyNDgiLCJleHAiOjE3NjcyNDcyMDB9.5dH8jK1lM4nP7qR0sT3uV6wX9yZ2aB5cD8eF1gH4jK7lM0nP3qR6sT9uV2wX5yZ8a",
+      "reasons": [
+        "metin olasılığı %72 (64 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ✓ · DKIM ✓ · DMARC ✓ · hizalama beyanı · doğrulanmamış beyan",
+        "Başlık DMARC pass beyan ediyor — alıcı kanıtı yok, kimlik doğrulanmadı",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "DKIM d= yalnız imza domaini iddiasıdır; doğrulanmış dkim=pass sonucu ile ilişkilendirilmedi",
+        "en riskli URL 100/100; yapısal kanıt: 0",
+        "e-posta kuralı +25",
+        "karar gerekçesi: metin + güçlü kural + URL"
+      ]
+    },
+    {
+      "id": "BANK-02_isbank_password_reset",
+      "category": "banka_islem",
+      "band": "warning",
+      "score": 64.7,
+      "text_prob": 0.9698,
+      "url_score": 43.7,
+      "rule_delta": -15,
+      "policy": "sınırlı kanıt (uyarı)",
+      "url_flags": [],
+      "top_url": "https://www.isbank.com.tr/tr/hesabim/sifre-sifirla?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrdWxsYW5pY2lJZCI6Ijg0NzI5MTYzIiwiZXhwIjoxNzY2NjQ2MDAwfQ.4aB7cD0eF3gH6jK9lM2nP5qR8sT1uV4wX7yZ0aB3cD6eF9gH2jK5lM8nP1qR4sT7uV0wX3yZ",
+      "reasons": [
+        "metin olasılığı %97 (36 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ✓ · DKIM ✓ · DMARC ✓ · hizalama beyanı · doğrulanmamış beyan",
+        "Başlık DMARC pass beyan ediyor — alıcı kanıtı yok, kimlik doğrulanmadı",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "DKIM d= yalnız imza domaini iddiasıdır; doğrulanmış dkim=pass sonucu ile ilişkilendirilmedi",
+        "en riskli URL 44/100; yapısal kanıt: 0",
+        "e-posta kuralı -15",
+        "karar gerekçesi: sınırlı kanıt (uyarı)"
+      ]
+    },
+    {
+      "id": "ACC-04_trendyol_password_reset",
+      "category": "sifre_sifirlama",
+      "band": "warning",
+      "score": 62.5,
+      "text_prob": 0.9509,
+      "url_score": 36.5,
+      "rule_delta": -25,
+      "policy": "sınırlı kanıt (uyarı)",
+      "url_flags": [],
+      "top_url": "https://www.trendyol.com/uyelik/sifre-sifirla?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQ4NzI5MTYzLCJleHAiOjE3NjY2NDYwMDAsImlhdCI6MTc2NjY0MjQwMH0.k3M9pQ2rT7vX1zB4cD8eF0gH5jL2nS6uW9yA3bC7dE1fG4hJ8kM2pR5tV9xZ3aB6cD",
+      "reasons": [
+        "metin olasılığı %95 (36 token; gövde uzunluğu skora girmez)",
+        "başlık: SPF ✓ · DKIM ✓ · DMARC ✓ · hizalama beyanı · doğrulanmamış beyan",
+        "Başlık DMARC pass beyan ediyor — alıcı kanıtı yok, kimlik doğrulanmadı",
+        "Başlık doğrulama sonuçları güvenilmeyen beyanlardır (alıcı kaynağı doğrulanmadı)",
+        "DKIM d= yalnız imza domaini iddiasıdır; doğrulanmış dkim=pass sonucu ile ilişkilendirilmedi",
+        "en riskli URL 37/100; yapısal kanıt: 0",
+        "e-posta kuralı -25",
+        "karar gerekçesi: sınırlı kanıt (uyarı)"
+      ]
+    }
+  ],
+  "top_scores": [
+    {
+      "id": "PAY-03_b2b_invoice_iban",
+      "band": "quarantine",
+      "score": 68.4,
+      "text_prob": 0.7236,
+      "url_score": 100,
+      "rule_delta": 25,
+      "policy": "metin + güçlü kural + URL",
+      "url_flags": []
+    },
+    {
+      "id": "BANK-02_isbank_password_reset",
+      "band": "warning",
+      "score": 64.7,
+      "text_prob": 0.9698,
+      "url_score": 43.7,
+      "rule_delta": -15,
+      "policy": "sınırlı kanıt (uyarı)",
+      "url_flags": []
+    },
+    {
+      "id": "ACC-04_trendyol_password_reset",
+      "band": "warning",
+      "score": 62.5,
+      "text_prob": 0.9509,
+      "url_score": 36.5,
+      "rule_delta": -25,
+      "policy": "sınırlı kanıt (uyarı)",
+      "url_flags": []
+    },
+    {
+      "id": "BANK-03_stripe_receipt_en",
+      "band": "safe",
+      "score": 58.3,
+      "text_prob": 0.8483,
+      "url_score": 49.4,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "URL-02_google_docs_share",
+      "band": "safe",
+      "score": 54.6,
+      "text_prob": 0.7845,
+      "url_score": 50,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "ACC-02_microsoft_password_reset",
+      "band": "safe",
+      "score": 51.8,
+      "text_prob": 0.6136,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "VER-01_getir_email_verification",
+      "band": "safe",
+      "score": 50.8,
+      "text_prob": 0.6563,
+      "url_score": 44.7,
+      "rule_delta": -25,
+      "policy": "",
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ]
+    },
+    {
+      "id": "VER-03_university_activation",
+      "band": "safe",
+      "score": 47.6,
+      "text_prob": 0.3678,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ]
+    },
+    {
+      "id": "PAY-02_enerjisa_bill",
+      "band": "safe",
+      "score": 45.8,
+      "text_prob": 0.3392,
+      "url_score": 99.9,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": [
+        "giriş/ödeme yolu"
+      ]
+    },
+    {
+      "id": "CORP-01_hr_payslip",
+      "band": "safe",
+      "score": 43.8,
+      "text_prob": 0.4804,
+      "url_score": 99.9,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "ACC-01_google_password_reset",
+      "band": "safe",
+      "score": 43.5,
+      "text_prob": 0.6009,
+      "url_score": 49.8,
+      "rule_delta": -25,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "VER-02_garanti_otp",
+      "band": "safe",
+      "score": 36.9,
+      "text_prob": 0.6152,
+      "url_score": 0,
+      "rule_delta": -25,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "ACC-03_forwarded_it_reset",
+      "band": "safe",
+      "score": 35.9,
+      "text_prob": 0.3479,
+      "url_score": 100,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "GOV-01_edevlet_result",
+      "band": "safe",
+      "score": 35.1,
+      "text_prob": 0.2723,
+      "url_score": 50,
+      "rule_delta": 15,
+      "policy": "",
+      "url_flags": [
+        "path'te marka"
+      ]
+    },
+    {
+      "id": "CORP-02_teams_meeting",
+      "band": "safe",
+      "score": 33.5,
+      "text_prob": 0.3218,
+      "url_score": 94.9,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "PAY-04_turkcell_bill",
+      "band": "safe",
+      "score": 25.2,
+      "text_prob": 0.3078,
+      "url_score": 44.7,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "PAY-01_trendyol_invoice",
+      "band": "safe",
+      "score": 24.3,
+      "text_prob": 0.3147,
+      "url_score": 36.3,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "URL-01_linkedin_tracking",
+      "band": "safe",
+      "score": 23.1,
+      "text_prob": 0.2636,
+      "url_score": 48.9,
+      "rule_delta": -25,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "BANK-01_garanti_card_alert",
+      "band": "safe",
+      "score": 23.1,
+      "text_prob": 0.3846,
+      "url_score": 0,
+      "rule_delta": 0,
+      "policy": "",
+      "url_flags": []
+    },
+    {
+      "id": "URL-03_yurticikargo_tracking",
+      "band": "safe",
+      "score": 21.9,
+      "text_prob": 0.2471,
+      "url_score": 47.5,
+      "rule_delta": -25,
+      "policy": "",
+      "url_flags": []
+    }
+  ]
+}

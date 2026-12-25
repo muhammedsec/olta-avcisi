@@ -1,0 +1,75 @@
+From: Google <drive-shares-dm-noreply@google.com>
+To: Merve =?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>
+Subject: "2027 =?utf-8?b?QsO8dMOnZSBUYXNsYcSfxLEiIHNpemlubGUgcGF5bGHFn8Sx?=
+ =?utf-8?q?ld=C4=B1?=
+Date: Fri, 25 Dec 2026 09:00:00 +0300
+Message-ID: <URL-02-google-docs-share@google.com>
+Return-Path: <bounce@google.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com
+ [209.85.220.41]) by mx.google.com with SMTPS id URL02_googl for <Merve 
+ =?utf-8?q?_?==?utf-8?q?=C3=96zt=C3=BCrk?= <kullanici@example.com>>; Fri, 25
+ Dec 2026 06:00:00 -0800 (PST)
+Authentication-Results: mx.google.com; dkim=pass header.i=@google.com
+ header.s=sel header.b=QwErTyUi; spf=pass (google.com: domain of
+ bounce@google.com designates 209.85.220.41 as permitted sender)
+ smtp.mailfrom=google.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=google.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=sel;
+ t=1798178400; bh=Q2xvdWRUZXN0RGtpbVNoYTI1NkJhc2U2NEJsb2NrRGlnZXN0;
+ b=ZmFrZWRraW1zaWduYXR1cmU
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4067663970057436717=="
+
+--===============4067663970057436717==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Merhaba Merve,
+
+Mehmet Kaya sizinle bir Google Docs belgesi payla=C5=9Ft=C4=B1:
+"2027 B=C3=BCt=C3=A7e Tasla=C4=9F=C4=B1"
+
+Belgeyi g=C3=B6r=C3=BCnt=C3=BClemek i=C3=A7in:
+https://docs.google.com/document/d/1vK8mN2pQ5rT9wX3yZ6aB0cD4eF7gH1jK5lM9nP2qR=
+6sT8uV3wX7yZ0aB4cD6eF/edit?usp=3Dsharing&ouid=3D109876543210987654321&rtpof=
+=3Dtrue&sd=3Dtrue
+
+Bu e-posta Google taraf=C4=B1ndan Mehmet Kaya ad=C4=B1na g=C3=B6nderilmi=C5=
+=9Ftir. Belgeye eri=C5=9Fiminiz yoksa Google hesab=C4=B1n=C4=B1zla giri=C5=9F=
+ yapman=C4=B1z istenebilir.
+
+Google Drive
+
+--===============4067663970057436717==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"tr"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"></head><body sty=
+le=3D"margin:0;padding:24px;background:#f4f5f7;font-family:Arial,Helvetica,sa=
+ns-serif;"><table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cell=
+spacing=3D"0"><tr><td align=3D"center"><table role=3D"presentation" width=3D"=
+600" cellpadding=3D"0" cellspacing=3D"0" style=3D"background:#ffffff;border-r=
+adius:8px;padding:28px;"><tr><td><p style=3D"margin:0 0 14px 0;font-size:14px=
+;line-height:1.65;color:#333;">Merhaba Merve,</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Me=
+hmet Kaya sizinle bir Google Docs belgesi payla=C5=9Ft=C4=B1:<br>
+&quot;2027 B=C3=BCt=C3=A7e Tasla=C4=9F=C4=B1&quot;</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Be=
+lgeyi g=C3=B6r=C3=BCnt=C3=BClemek i=C3=A7in:<br>
+<a href=3D"https://docs.google.com/document/d/1vK8mN2pQ5rT9wX3yZ6aB0cD4eF7gH1=
+jK5lM9nP2qR6sT8uV3wX7yZ0aB4cD6eF/edit?usp=3Dsharing&amp;ouid=3D10987654321098=
+7654321&amp;rtpof=3Dtrue&amp;sd=3Dtrue" style=3D"color:#1a73e8;text-decoratio=
+n:none;word-break:break-all;">https://docs.google.com/document/d/1vK8mN2pQ5rT=
+9wX3yZ6aB0cD4eF7gH1jK5lM9nP2qR6sT8uV3wX7yZ0aB4cD6eF/edit?usp=3Dsharing&amp;ou=
+id=3D109876543210987654321&amp;rtpof=3Dtrue&amp;sd=3Dtrue</a></p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Bu=
+ e-posta Google taraf=C4=B1ndan Mehmet Kaya ad=C4=B1na g=C3=B6nderilmi=C5=9Ft=
+ir. Belgeye eri=C5=9Fiminiz yoksa Google hesab=C4=B1n=C4=B1zla giri=C5=9F yap=
+man=C4=B1z istenebilir.</p>
+<p style=3D"margin:0 0 14px 0;font-size:14px;line-height:1.65;color:#333;">Go=
+ogle Drive</p></td></tr></table></td></tr></table></body></html>
+
+--===============4067663970057436717==--
