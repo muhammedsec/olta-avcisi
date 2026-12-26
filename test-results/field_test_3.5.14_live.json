@@ -2,265 +2,342 @@
   {
     "id": "T-01",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 85.7,
+    "band": "warning",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "T-01",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 85.7,
+    "band": "warning",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Trendyol Kargo"
   },
   {
     "id": "T-01",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 85.7,
+    "band": "warning",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "e-Devlet Kap?s?"
   },
   {
     "id": "T-02",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 28.1,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "T-02",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 28.1,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Mehmet Kaya"
   },
   {
     "id": "T-02",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 34.1,
+    "band": "safe",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "e-Devlet Kap?s?"
   },
   {
     "id": "T-03",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 69.3,
+    "band": "warning",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "T-03",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 69.3,
+    "band": "warning",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Selin Arslan"
   },
   {
     "id": "T-03",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 69.3,
+    "band": "warning",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "e-Devlet Kap?s?"
   },
   {
     "id": "FP-01",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 58.6,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "FP-01",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 58.6,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Powerlife Muhasebe"
   },
   {
     "id": "FP-01",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 58.6,
+    "band": "safe",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "e-Devlet Kap?s?"
   },
   {
     "id": "FP-02",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 37.7,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "FP-02",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 37.7,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Powerlife Finans"
   },
   {
     "id": "FP-02",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 37.7,
+    "band": "safe",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "FP-03",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 55.7,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "FP-03",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 55.7,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Powerlife"
   },
   {
     "id": "FP-03",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 55.7,
+    "band": "safe",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "K-01",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 94.6,
+    "band": "quarantine",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "K-01",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 94.6,
+    "band": "quarantine",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Akbank G?venlik"
   },
   {
     "id": "K-01",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 88.6,
+    "band": "quarantine",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "K-02",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 99.7,
+    "band": "quarantine",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "K-02",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 99.7,
+    "band": "quarantine",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "e-Devlet Kap?s?"
   },
   {
     "id": "K-02",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 99.7,
+    "band": "quarantine",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "K-03",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 81.8,
+    "band": "warning",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "K-03",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 81.8,
+    "band": "warning",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Binance TR"
   },
   {
     "id": "K-03",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 75.8,
+    "band": "warning",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "K-04",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 20.4,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "K-04",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 20.4,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Powerlife Kampanya"
   },
   {
     "id": "K-04",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 20.4,
+    "band": "safe",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "K-05",
     "provider": "gmail",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 17.3,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "folder": "inbox"
   },
   {
     "id": "K-05",
     "provider": "proton",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 17.3,
+    "band": "safe",
+    "status": "measured",
+    "extension_version": "3.5.14",
+    "adapter": "proton",
+    "observed_from": "Powerlife Sipari?"
   },
   {
     "id": "K-05",
     "provider": "outlook",
-    "score": null,
-    "band": null,
-    "status": "not_run",
-    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+    "score": 17.3,
+    "band": "safe",
+    "status": "measured",
+    "note": "Outlook generic adapt?r; g?nderen alan? g?zlemlenen alertte yanl?? okunmu? olabilir (10/11 ??pheli).",
+    "extension_version": "3.5.14",
+    "folder": "inbox",
+    "adapter": "generic",
+    "observed_from": "Powerlife Sipari?"
   }
 ]
