@@ -1,0 +1,266 @@
+[
+  {
+    "id": "T-01",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-01",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-01",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-02",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-02",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-02",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-03",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-03",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "T-03",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-01",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-01",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-01",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-02",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-02",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-02",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-03",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-03",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "FP-03",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-01",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-01",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-01",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-02",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-02",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-02",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-03",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-03",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-03",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-04",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-04",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-04",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-05",
+    "provider": "gmail",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-05",
+    "provider": "proton",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  },
+  {
+    "id": "K-05",
+    "provider": "outlook",
+    "score": null,
+    "band": null,
+    "status": "not_run",
+    "note": "Canli Gmail/Proton/Outlook hesap erisimi ve 3.5.14 eklentisi gerekiyor; bu ortamda calistirilmadi."
+  }
+]
